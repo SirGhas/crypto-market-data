@@ -1,27 +1,14 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-11-30T00:16:35.416765+00:00",
+  "generated_at_utc": "2026-11-30T08:33:57.025561+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [],
-  "pending_unconfirmed": [
-    {
-      "id": "LINK:4h_support_reclaim:1795982400",
-      "coin": "LINK",
-      "event_type": "4h_support_reclaim",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "AVAX:4h_support_reclaim:1795982400",
-      "coin": "AVAX",
-      "event_type": "4h_support_reclaim",
-      "reason": "positive_publication_gate_not_passed"
-    }
-  ],
+  "pending_unconfirmed": [],
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
     "new_publishable_events": 0,
-    "pending_unconfirmed": 2
+    "pending_unconfirmed": 0
   },
   "limitations": [
     "No external notification transport configured",
