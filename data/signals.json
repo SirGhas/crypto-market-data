@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-01T06:49:56.749100+00:00",
-  "source_generated_at_utc": "2026-12-01T06:49:21.552501+00:00",
+  "generated_at_utc": "2026-12-01T11:51:21.903195+00:00",
+  "source_generated_at_utc": "2026-12-01T11:50:52.198047+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 57.747238,
-      "USDT.D": 8.246598
+      "BTC.D": 58.775405,
+      "USDT.D": 8.259515
     },
-    "historical_samples": 313,
+    "historical_samples": 314,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -51,7 +51,7 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "no_closed_1h_breakout",
-        "15m_not_confirmed"
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -91,6 +91,7 @@
       "reasons": [
         "btc_4h_below_sma233",
         "4h_below_sma233",
+        "relative_strength_below_sma233",
         "no_closed_1h_breakout",
         "insufficient_real_usd_volume"
       ]
@@ -102,7 +103,6 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "relative_strength_below_sma233",
-        "no_closed_1h_breakout",
         "insufficient_real_usd_volume"
       ]
     }
@@ -112,5 +112,9 @@
     "new_events": 0,
     "blocked": 0,
     "rejected": 9
+  },
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
   }
 }

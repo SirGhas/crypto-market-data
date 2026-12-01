@@ -220,6 +220,9 @@
     "SUI:4h_resistance_rejection:1795752000",
     "AAVE:4h_closed_breakdown:1795924800",
     "BTC:4h_closed_breakdown:1796054400",
-    "ZEC:4h_resistance_rejection:1796054400"
+    "ZEC:4h_resistance_rejection:1796054400",
+    "BNB:4h_resistance_rejection:1796097600",
+    "AAVE:4h_resistance_rejection:1796097600",
+    "AAVE:approaching_resistance:1796097600"
   ]
 }
