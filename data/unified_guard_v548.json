@@ -1,17 +1,17 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2026-12-02T10:53:57.207488+00:00",
+  "generated_at_utc": "2026-12-03T13:26:57.148164+00:00",
   "coins": {
     "ETH": {
-      "score": 55,
+      "score": 45,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 5.299
+      "risk_reward": null
     },
     "BNB": {
       "score": 45,
@@ -21,17 +21,17 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.04
+      "risk_reward": null
     },
     "SOL": {
-      "score": 38,
+      "score": 45,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.484
+      "risk_reward": null
     },
     "LTC": {
       "score": 40,
@@ -41,73 +41,74 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.585
+      "risk_reward": null
     },
     "LINK": {
+      "score": 40,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": null
+    },
+    "XRP": {
       "score": 45,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 10.066
-    },
-    "XRP": {
-      "score": 68,
-      "color_band": "yellow_60_69",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
         "xrp_btc_liquidity_unconfirmed"
       ],
-      "risk_reward": 2.268
+      "risk_reward": null
     },
     "AVAX": {
-      "score": 60,
-      "color_band": "yellow_60_69",
-      "original_tier": "tier_2_conditional_watch",
-      "positive_publication_gate": "PASS",
-      "reason_codes": [],
-      "risk_reward": 82.8
+      "score": 40,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": null
     },
     "SUI": {
-      "score": 35,
+      "score": 40,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.121
+      "risk_reward": null
     },
     "AAVE": {
-      "score": 35,
+      "score": 40,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.103
+      "risk_reward": null
     },
     "ZEC": {
-      "score": 48,
-      "color_band": "gray_below_60",
+      "score": 63,
+      "color_band": "yellow_60_69",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "zec_btc_cross_not_verified_okx"
       ],
-      "risk_reward": 0.103
+      "risk_reward": 2.091
     }
   },
   "bands": {
     "green_80_100": [],
     "blue_70_79": [],
     "yellow_60_69": [
-      "XRP",
-      "AVAX"
+      "ZEC"
     ],
     "gray_below_60": [
       "ETH",
@@ -115,13 +116,235 @@
       "SOL",
       "LTC",
       "LINK",
+      "XRP",
+      "AVAX",
       "SUI",
-      "AAVE",
-      "ZEC"
+      "AAVE"
     ],
     "blocked_gray": []
   },
-  "eligible_positive_events": [],
+  "eligible_positive_events": [
+    {
+      "id": "BTC:4h_closed_breakdown:1796284800",
+      "coin": "BTC",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 55855.0,
+      "reference_price_usdt": 51428.3,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -7.925,
+      "volume_ratio_4h": 9.947,
+      "volume_ratio_1h": 4.174,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "ETH:4h_closed_breakdown:1796284800",
+      "coin": "ETH",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 1567.28,
+      "reference_price_usdt": 1509.96,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -3.657,
+      "volume_ratio_4h": 6.448,
+      "volume_ratio_1h": 5.383,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": true,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "BNB:4h_closed_breakdown:1796284800",
+      "coin": "BNB",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 534.42,
+      "reference_price_usdt": 503.96,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -5.7,
+      "volume_ratio_4h": 4.799,
+      "volume_ratio_1h": 4.14,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": true,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "SOL:4h_closed_breakdown:1796284800",
+      "coin": "SOL",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 66.2,
+      "reference_price_usdt": 63.38,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -4.26,
+      "volume_ratio_4h": 6.666,
+      "volume_ratio_1h": 5.088,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": true,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "LTC:4h_closed_breakdown:1796284800",
+      "coin": "LTC",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 39.93,
+      "reference_price_usdt": 39.05,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -2.204,
+      "volume_ratio_4h": 2.48,
+      "volume_ratio_1h": 6.358,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": false,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "LINK:4h_closed_breakdown:1796284800",
+      "coin": "LINK",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 8.553,
+      "reference_price_usdt": 8.339,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -2.502,
+      "volume_ratio_4h": 3.953,
+      "volume_ratio_1h": 5.652,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "XRP:4h_closed_breakdown:1796284800",
+      "coin": "XRP",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 0.8919,
+      "reference_price_usdt": 0.858,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -3.801,
+      "volume_ratio_4h": 5.762,
+      "volume_ratio_1h": 5.802,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": true,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "AVAX:4h_closed_breakdown:1796284800",
+      "coin": "AVAX",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 6.075,
+      "reference_price_usdt": 5.924,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -2.486,
+      "volume_ratio_4h": 4.64,
+      "volume_ratio_1h": 3.985,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "SUI:4h_closed_breakdown:1796284800",
+      "coin": "SUI",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 0.6253,
+      "reference_price_usdt": 0.6013,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -3.838,
+      "volume_ratio_4h": 3.637,
+      "volume_ratio_1h": 5.425,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "AAVE:4h_closed_breakdown:1796284800",
+      "coin": "AAVE",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 90.21,
+      "reference_price_usdt": 87.18,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -3.359,
+      "volume_ratio_4h": 6.363,
+      "volume_ratio_1h": 5.509,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    },
+    {
+      "id": "ZEC:4h_closed_breakdown:1796284800",
+      "coin": "ZEC",
+      "event_type": "4h_closed_breakdown",
+      "status": "technical_event_needs_context",
+      "level_usdt": 703.95,
+      "reference_price_usdt": 705.2,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": 0.178,
+      "volume_ratio_4h": 1.779,
+      "volume_ratio_1h": 1.765,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-03T12:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    }
+  ],
   "limitations": [
     "No verified BTC.D/USDT.D in scoring",
     "No alert delivery configured",
@@ -130,7 +353,7 @@
   "summary": {
     "green": 0,
     "blue": 0,
-    "yellow": 2,
-    "publishable_new_events": 0
+    "yellow": 1,
+    "publishable_new_events": 11
   }
 }

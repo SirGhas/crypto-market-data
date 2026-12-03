@@ -223,6 +223,17 @@
     "ZEC:4h_resistance_rejection:1796054400",
     "BNB:4h_resistance_rejection:1796097600",
     "AAVE:4h_resistance_rejection:1796097600",
-    "AAVE:approaching_resistance:1796097600"
+    "AAVE:approaching_resistance:1796097600",
+    "BTC:4h_closed_breakdown:1796284800",
+    "ETH:4h_closed_breakdown:1796284800",
+    "BNB:4h_closed_breakdown:1796284800",
+    "SOL:4h_closed_breakdown:1796284800",
+    "LTC:4h_closed_breakdown:1796284800",
+    "LINK:4h_closed_breakdown:1796284800",
+    "XRP:4h_closed_breakdown:1796284800",
+    "AVAX:4h_closed_breakdown:1796284800",
+    "SUI:4h_closed_breakdown:1796284800",
+    "AAVE:4h_closed_breakdown:1796284800",
+    "ZEC:4h_closed_breakdown:1796284800"
   ]
 }
