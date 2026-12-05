@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-05T14:18:35.711013+00:00",
-  "source_generated_at_utc": "2026-12-05T14:18:04.774641+00:00",
+  "generated_at_utc": "2026-12-05T17:59:30.369374+00:00",
+  "source_generated_at_utc": "2026-12-05T17:59:01.382621+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 53.04705,
-      "USDT.D": 10.573427
+      "BTC.D": 53.47413,
+      "USDT.D": 10.304158
     },
-    "historical_samples": 327,
+    "historical_samples": 328,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -20,7 +20,8 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "no_closed_1h_breakout",
-        "15m_not_confirmed"
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -41,21 +42,12 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "no_closed_1h_breakout",
-        "15m_not_confirmed"
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
       "coin": "LTC",
-      "status": "rejected",
-      "reasons": [
-        "btc_4h_below_sma233",
-        "4h_below_sma233",
-        "no_closed_1h_breakout",
-        "15m_not_confirmed"
-      ]
-    },
-    {
-      "coin": "LINK",
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
@@ -66,6 +58,16 @@
       ]
     },
     {
+      "coin": "LINK",
+      "status": "rejected",
+      "reasons": [
+        "btc_4h_below_sma233",
+        "4h_below_sma233",
+        "no_closed_1h_breakout",
+        "15m_not_confirmed"
+      ]
+    },
+    {
       "coin": "XRP",
       "status": "rejected",
       "reasons": [
@@ -73,7 +75,6 @@
         "4h_below_sma233",
         "no_closed_1h_breakout",
         "15m_not_confirmed",
-        "insufficient_real_usd_volume",
         "invalid_or_wide_stop"
       ]
     },
@@ -84,7 +85,8 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "no_closed_1h_breakout",
-        "15m_not_confirmed"
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -94,7 +96,8 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "no_closed_1h_breakout",
-        "15m_not_confirmed"
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -114,5 +117,9 @@
     "new_events": 0,
     "blocked": 0,
     "rejected": 9
+  },
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
   }
 }

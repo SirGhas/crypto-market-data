@@ -5750,6 +5750,29 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "ETH:4h_closed_breakdown:1796472000": {
+      "event": {
+        "id": "ETH:4h_closed_breakdown:1796472000",
+        "coin": "ETH",
+        "event_type": "4h_closed_breakdown",
+        "status": "technical_event_needs_context",
+        "level_usdt": 1322.96,
+        "reference_price_usdt": 1314.06,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -0.673,
+        "volume_ratio_4h": 3.471,
+        "volume_ratio_1h": 0.714,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-05T16:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
