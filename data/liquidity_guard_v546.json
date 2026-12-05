@@ -2,46 +2,51 @@
   "pair": "XRPBTC",
   "status": "BLOCK",
   "reason_codes": [
-    "5m:thin_market_nonzero_frequency"
+    "5m:thin_market_nonzero_frequency",
+    "5m:last_closed_candle_zero_volume",
+    "4h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796431800",
-      "last_closed_age_seconds": 235.7,
-      "nonzero_fraction": 0.5794,
-      "relative_volume": 0.3562,
+      "last_candle_id": "1796460900",
+      "last_closed_age_seconds": 305.2,
+      "nonzero_fraction": 0.6781,
+      "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
-        "thin_market_nonzero_frequency"
+        "thin_market_nonzero_frequency",
+        "last_closed_candle_zero_volume"
       ]
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796430600",
-      "last_closed_age_seconds": 835.7,
-      "nonzero_fraction": 0.7468,
-      "relative_volume": 0.1157,
+      "last_candle_id": "1796460300",
+      "last_closed_age_seconds": 305.2,
+      "nonzero_fraction": 0.8069,
+      "relative_volume": 0.498,
       "status": "PASS",
       "reasons": []
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796425200",
-      "last_closed_age_seconds": 3535.7,
+      "last_candle_id": "1796457600",
+      "last_closed_age_seconds": 305.2,
       "nonzero_fraction": 0.9785,
-      "relative_volume": 9.5992,
+      "relative_volume": 5.969,
       "status": "PASS",
       "reasons": []
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796414400",
-      "last_closed_age_seconds": 3535.7,
+      "last_candle_id": "1796443200",
+      "last_closed_age_seconds": 3905.2,
       "nonzero_fraction": 0.9914,
-      "relative_volume": 2.2666,
-      "status": "PASS",
-      "reasons": []
+      "relative_volume": 0.4067,
+      "status": "BLOCK",
+      "reasons": [
+        "relative_volume_not_confirmed"
+      ]
     }
   },
   "thresholds": {
@@ -50,6 +55,6 @@
     "minimum_relative_volume_1h_4h": 1.3
   },
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-05T00:58:55.734263+00:00",
+  "generated_at_utc": "2026-12-05T09:05:05.225315+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }
