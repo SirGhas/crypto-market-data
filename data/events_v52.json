@@ -1,7 +1,7 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-06T21:50:48.134949+00:00",
-  "source_generated_at_utc": "2026-12-06T21:50:01.706538+00:00",
+  "generated_at_utc": "2026-12-06T23:23:41.077153+00:00",
+  "source_generated_at_utc": "2026-12-06T23:22:45.018678+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
@@ -116,5 +116,9 @@
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ]
+  ],
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
+  }
 }
