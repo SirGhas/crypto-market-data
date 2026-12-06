@@ -1,97 +1,97 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-06T17:10:16.740766+00:00",
-  "source_generated_at_utc": "2026-12-06T17:09:36.886728+00:00",
+  "generated_at_utc": "2026-12-06T21:50:48.134949+00:00",
+  "source_generated_at_utc": "2026-12-06T21:50:01.706538+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
       "coin": "BTC",
       "status": "scanned",
       "4h_support": 40787.1,
-      "4h_resistance": 59454.2,
+      "4h_resistance": 56474.3,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.882,
+      "4h_volume_ratio": 0.403,
       "observations": 0
     },
     {
       "coin": "ETH",
       "status": "scanned",
       "4h_support": 1243.0,
-      "4h_resistance": 1666.53,
+      "4h_resistance": 1665.31,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.59,
+      "4h_volume_ratio": 0.612,
       "observations": 0
     },
     {
       "coin": "BNB",
       "status": "scanned",
       "4h_support": 399.17,
-      "4h_resistance": 563.67,
+      "4h_resistance": 538.37,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.596,
+      "4h_volume_ratio": 0.209,
       "observations": 0
     },
     {
       "coin": "SOL",
       "status": "scanned",
       "4h_support": 51.9,
-      "4h_resistance": 71.42,
+      "4h_resistance": 70.92,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.588,
+      "4h_volume_ratio": 0.3,
       "observations": 0
     },
     {
       "coin": "LTC",
       "status": "scanned",
       "4h_support": 31.08,
-      "4h_resistance": 41.68,
+      "4h_resistance": 41.26,
       "relative_strength_vs_btc": false,
-      "4h_volume_ratio": 0.94,
+      "4h_volume_ratio": 0.367,
       "observations": 0
     },
     {
       "coin": "LINK",
       "status": "scanned",
       "4h_support": 6.865,
-      "4h_resistance": 8.921,
+      "4h_resistance": 8.824,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.967,
+      "4h_volume_ratio": 0.286,
       "observations": 0
     },
     {
       "coin": "XRP",
       "status": "scanned",
       "4h_support": 0.646,
-      "4h_resistance": 0.9325,
+      "4h_resistance": 0.9061,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 1.0,
+      "4h_volume_ratio": 0.332,
       "observations": 0
     },
     {
       "coin": "AVAX",
       "status": "scanned",
       "4h_support": 4.993,
-      "4h_resistance": 6.452,
+      "4h_resistance": 6.39,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.54,
+      "4h_volume_ratio": 0.298,
       "observations": 0
     },
     {
       "coin": "SUI",
       "status": "scanned",
       "4h_support": 0.4972,
-      "4h_resistance": 0.668,
+      "4h_resistance": 0.6652,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.865,
+      "4h_volume_ratio": 0.364,
       "observations": 0
     },
     {
       "coin": "AAVE",
       "status": "scanned",
       "4h_support": 70.8,
-      "4h_resistance": 96.2,
+      "4h_resistance": 94.6,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.806,
+      "4h_volume_ratio": 0.223,
       "observations": 0
     },
     {
@@ -100,7 +100,7 @@
       "4h_support": 682.98,
       "4h_resistance": 984.26,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 1.387,
+      "4h_volume_ratio": 0.813,
       "observations": 0
     }
   ],
@@ -116,9 +116,5 @@
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ],
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
-  }
+  ]
 }
