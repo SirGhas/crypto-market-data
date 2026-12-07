@@ -1,16 +1,16 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-06T23:23:41.077153+00:00",
-  "source_generated_at_utc": "2026-12-06T23:22:45.018678+00:00",
+  "generated_at_utc": "2026-12-07T03:26:32.924499+00:00",
+  "source_generated_at_utc": "2026-12-07T03:25:50.827828+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
       "coin": "BTC",
       "status": "scanned",
       "4h_support": 40787.1,
-      "4h_resistance": 56474.3,
+      "4h_resistance": 55063.2,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.403,
+      "4h_volume_ratio": 0.266,
       "observations": 0
     },
     {
@@ -19,16 +19,16 @@
       "4h_support": 1243.0,
       "4h_resistance": 1665.31,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.612,
+      "4h_volume_ratio": 0.628,
       "observations": 0
     },
     {
       "coin": "BNB",
       "status": "scanned",
       "4h_support": 399.17,
-      "4h_resistance": 538.37,
+      "4h_resistance": 529.28,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.209,
+      "4h_volume_ratio": 0.205,
       "observations": 0
     },
     {
@@ -37,7 +37,7 @@
       "4h_support": 51.9,
       "4h_resistance": 70.92,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.3,
+      "4h_volume_ratio": 0.263,
       "observations": 0
     },
     {
@@ -46,7 +46,7 @@
       "4h_support": 31.08,
       "4h_resistance": 41.26,
       "relative_strength_vs_btc": false,
-      "4h_volume_ratio": 0.367,
+      "4h_volume_ratio": 0.533,
       "observations": 0
     },
     {
@@ -55,16 +55,16 @@
       "4h_support": 6.865,
       "4h_resistance": 8.824,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.286,
+      "4h_volume_ratio": 0.324,
       "observations": 0
     },
     {
       "coin": "XRP",
       "status": "scanned",
       "4h_support": 0.646,
-      "4h_resistance": 0.9061,
+      "4h_resistance": 0.8957,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.332,
+      "4h_volume_ratio": 0.235,
       "observations": 0
     },
     {
@@ -73,7 +73,7 @@
       "4h_support": 4.993,
       "4h_resistance": 6.39,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.298,
+      "4h_volume_ratio": 0.207,
       "observations": 0
     },
     {
@@ -82,7 +82,7 @@
       "4h_support": 0.4972,
       "4h_resistance": 0.6652,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.364,
+      "4h_volume_ratio": 0.227,
       "observations": 0
     },
     {
@@ -91,7 +91,7 @@
       "4h_support": 70.8,
       "4h_resistance": 94.6,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.223,
+      "4h_volume_ratio": 0.21,
       "observations": 0
     },
     {
@@ -100,7 +100,7 @@
       "4h_support": 682.98,
       "4h_resistance": 984.26,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.813,
+      "4h_volume_ratio": 0.323,
       "observations": 0
     }
   ],
@@ -116,9 +116,5 @@
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ],
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
-  }
+  ]
 }
