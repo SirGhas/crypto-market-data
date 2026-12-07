@@ -1253,6 +1253,7 @@
     "ZEC:4h_closed_breakdown:1795190400",
     "ZEC:4h_closed_breakdown:1795608000",
     "ZEC:4h_closed_breakdown:1796284800",
+    "ZEC:4h_closed_breakdown:1796659200",
     "ZEC:4h_closed_breakout:1792497600",
     "ZEC:4h_closed_breakout:1792526400",
     "ZEC:4h_closed_breakout:1792584000",
@@ -1325,6 +1326,7 @@
     "ZEC:approaching_support:1794686400",
     "ZEC:approaching_support:1795190400",
     "ZEC:approaching_support:1795204800",
-    "ZEC:approaching_support:1796284800"
+    "ZEC:approaching_support:1796284800",
+    "ZEC:approaching_support:1796659200"
   ]
 }
