@@ -3,36 +3,41 @@
   "status": "BLOCK",
   "reason_codes": [
     "5m:thin_market_nonzero_frequency",
+    "5m:last_closed_candle_zero_volume",
+    "15m:last_closed_candle_zero_volume",
     "1h:relative_volume_not_confirmed",
     "4h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796598900",
-      "last_closed_age_seconds": 221.2,
-      "nonzero_fraction": 0.5408,
-      "relative_volume": 3.478,
+      "last_candle_id": "1796630700",
+      "last_closed_age_seconds": 62.4,
+      "nonzero_fraction": 0.4721,
+      "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
-        "thin_market_nonzero_frequency"
+        "thin_market_nonzero_frequency",
+        "last_closed_candle_zero_volume"
       ]
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796598000",
-      "last_closed_age_seconds": 521.2,
-      "nonzero_fraction": 0.9227,
-      "relative_volume": 0.3646,
-      "status": "PASS",
-      "reasons": []
+      "last_candle_id": "1796629500",
+      "last_closed_age_seconds": 662.4,
+      "nonzero_fraction": 0.9013,
+      "relative_volume": 0.0,
+      "status": "BLOCK",
+      "reasons": [
+        "last_closed_candle_zero_volume"
+      ]
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796594400",
-      "last_closed_age_seconds": 1421.2,
+      "last_candle_id": "1796626800",
+      "last_closed_age_seconds": 662.4,
       "nonzero_fraction": 0.9785,
-      "relative_volume": 0.2782,
+      "relative_volume": 0.212,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -40,10 +45,10 @@
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1796572800",
-      "last_closed_age_seconds": 12221.2,
+      "last_candle_id": "1796616000",
+      "last_closed_age_seconds": 662.4,
       "nonzero_fraction": 0.9914,
-      "relative_volume": 0.0239,
+      "relative_volume": 0.1352,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -56,6 +61,6 @@
     "minimum_relative_volume_1h_4h": 1.3
   },
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-06T23:23:41.185387+00:00",
+  "generated_at_utc": "2026-12-07T08:11:02.426686+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }
