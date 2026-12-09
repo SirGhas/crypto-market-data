@@ -1,7 +1,7 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2026-12-08T20:28:09.139873+00:00",
+  "generated_at_utc": "2026-12-09T05:46:03.698897+00:00",
   "coins": {
     "ETH": {
       "score": 50,
@@ -11,7 +11,7 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 17.995
+      "risk_reward": 110.874
     },
     "BNB": {
       "score": 50,
@@ -21,40 +21,40 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 47.653
+      "risk_reward": 112.221
     },
     "SOL": {
-      "score": 25,
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": null
+      "risk_reward": 3.574
     },
     "LTC": {
-      "score": 32,
+      "score": 30,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.177
+      "risk_reward": 0.434
     },
     "LINK": {
-      "score": 45,
+      "score": 30,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 26.154
+      "risk_reward": 1.272
     },
     "XRP": {
-      "score": 27,
+      "score": 20,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -64,17 +64,17 @@
       "risk_reward": null
     },
     "AVAX": {
-      "score": 58,
+      "score": 30,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 5.003
+      "risk_reward": 1.748
     },
     "SUI": {
-      "score": 27,
+      "score": 15,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -84,14 +84,14 @@
       "risk_reward": null
     },
     "AAVE": {
-      "score": 51,
+      "score": 32,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 2.484
+      "risk_reward": 0.384
     },
     "ZEC": {
       "score": 30,
@@ -101,7 +101,7 @@
       "reason_codes": [
         "zec_btc_cross_not_verified_okx"
       ],
-      "risk_reward": 0.098
+      "risk_reward": 1.355
     }
   },
   "bands": {
