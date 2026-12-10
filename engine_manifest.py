@@ -16,6 +16,26 @@ FILES = {
 }
 
 
+REPORT_CONTRACTS = {
+    "screen": (53, "two_tier_research_only_no_orders_no_push_notifications"),
+    "guard": ("5.4.8", "research_only_no_orders_no_push"),
+    "delivery": ("5.5.0", "research_only_no_transport_no_orders"),
+}
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key}")
+        result[key] = value
+    return result
+
+
+def invalid_constant(value):
+    raise ValueError(f"non-JSON constant: {value}")
+
+
 def timestamp(value):
     if not isinstance(value, str):
         return None
@@ -24,26 +44,38 @@ def timestamp(value):
         if parsed.tzinfo is None:
             return None
         return parsed.astimezone(timezone.utc)
-    except ValueError:
+    except (ValueError, OverflowError):
         return None
 
 
 def build_manifest(root=ROOT):
-    records = {}
+    records, payloads, findings = {}, {}, []
     for name, relpath in FILES.items():
-        raw = (root / relpath).read_bytes()
-        payload = json.loads(raw)
-        records[name] = {
-            "path": relpath,
-            "sha256": hashlib.sha256(raw).hexdigest(),
-            "schema_version": payload.get("schema_version"),
-            "generated_at_utc": payload.get("generated_at_utc"),
-            "mode": payload.get("mode"),
-        }
-    screen = json.loads((root / FILES["screen"]).read_text())
-    guard = json.loads((root / FILES["guard"]).read_text())
-    health = json.loads((root / FILES["delivery"]).read_text())
-    findings = []
+        try:
+            raw = (root / relpath).read_bytes()
+        except OSError:
+            findings.append("REPORT_UNAVAILABLE:" + name)
+            continue
+        # The hash and all checks must describe the very same bytes.
+        records[name] = {"path": relpath, "sha256": hashlib.sha256(raw).hexdigest()}
+        try:
+            payload = json.loads(raw, object_pairs_hook=unique_object, parse_constant=invalid_constant)
+        except (ValueError, RecursionError):
+            findings.append("INVALID_REPORT_JSON:" + name)
+            continue
+        if not isinstance(payload, dict):
+            findings.append("INVALID_REPORT_OBJECT:" + name)
+            continue
+        payloads[name] = payload
+        records[name].update({key: payload.get(key) for key in ("schema_version", "generated_at_utc", "mode")})
+        schema, mode = REPORT_CONTRACTS[name]
+        if type(payload.get("schema_version")) is not type(schema) or payload["schema_version"] != schema:
+            findings.append("UNEXPECTED_REPORT_SCHEMA:" + name)
+        if payload.get("mode") != mode:
+            findings.append("UNEXPECTED_REPORT_MODE:" + name)
+    screen = payloads.get("screen", {})
+    guard = payloads.get("guard", {})
+    health = payloads.get("delivery", {})
     screen_at = timestamp(screen.get("generated_at_utc"))
     source_at = timestamp(screen.get("source_generated_at_utc"))
     guard_at = timestamp(guard.get("generated_at_utc"))
@@ -59,23 +91,31 @@ def build_manifest(root=ROOT):
         findings.append("DELIVERY_REPORT_TIME_MISMATCH_GT_5M")
     evaluations = screen.get("evaluations")
     coins = guard.get("coins")
-    if not isinstance(evaluations, list) or not isinstance(coins, dict):
+    if not isinstance(evaluations, list) or not evaluations or not isinstance(coins, dict) or not coins:
         findings.append("MISSING_EVALUATIONS_OR_GUARD")
     else:
-        names = [e.get("coin") for e in evaluations if isinstance(e, dict)]
-        if len(names) != len(evaluations) or any(not isinstance(name, str) or not name for name in names):
-            findings.append("INVALID_SCREEN_ASSET_ENTRY")
-        if len(names) != len(set(names)):
-            findings.append("DUPLICATE_SCREEN_ASSET")
-        if set(names) != set(coins):
-            findings.append("COIN_COVERAGE_MISMATCH")
+        entries = {}
         for entry in evaluations:
-            if not isinstance(entry, dict):
+            coin = entry.get("coin") if isinstance(entry, dict) else None
+            if not isinstance(coin, str) or not coin.strip():
+                findings.append("INVALID_SCREEN_ASSET_ENTRY")
                 continue
-            coin = entry.get("coin")
-            gate = coins.get(coin, {})
-            if gate.get("score") != entry.get("score") or gate.get("original_tier") != entry.get("tier"):
-                findings.append("SCORE_GUARD_MISMATCH:" + str(coin))
+            if coin in entries:
+                findings.append("DUPLICATE_SCREEN_ASSET")
+                continue
+            entries[coin] = entry
+        if set(entries) != set(coins):
+            findings.append("COIN_COVERAGE_MISMATCH")
+        for coin, entry in entries.items():
+            gate = coins.get(coin)
+            if not isinstance(gate, dict) or not {"score", "original_tier"} <= gate.keys():
+                findings.append("INVALID_GUARD_ASSET_ENTRY:" + coin)
+                continue
+            if not {"score", "tier"} <= entry.keys():
+                findings.append("INVALID_SCREEN_ASSET_ENTRY:" + coin)
+                continue
+            if gate["score"] != entry["score"] or gate["original_tier"] != entry["tier"]:
+                findings.append("SCORE_GUARD_MISMATCH:" + coin)
     return {
         "manifest_schema": 1,
         "purpose": "research_report_provenance_not_trade_authorization",

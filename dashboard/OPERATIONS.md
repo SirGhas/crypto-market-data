@@ -1,14 +1,15 @@
 # LAB dashboard — operating instructions
 
 ## What exists
-- `dashboard/index.html`: Persian RTL, read-only web dashboard; GitHub raw JSON for frozen stable vs moving main; GitHub Actions public run history; all displayed times converted to Asia/Tehran.
+- `dashboard/index.html`: Persian RTL, read-only web dashboard; defaults to the verified offline lab bundle, with separate GitHub views for frozen stable vs moving main; GitHub Actions public run history; all displayed times converted to Asia/Tehran.
 - `.github/workflows/lab-acceptance.yml`: integrated unit tests and downloadable dashboard preview.
-- `.github/workflows/lab-dashboard-pages.yml`: opt-in GitHub Pages deployment, gated by tests.
+- `.github/workflows/lab-dashboard-pages.yml`: manually triggered preview artifact, gated by tests; never deploys to Pages.
 
 ## Important limitations
 - The dashboard does NOT start a GitHub workflow directly. Its button opens GitHub Actions for authenticated manual execution.
-- GitHub Pages must be enabled in repository Settings → Pages → Build and deployment → Source: GitHub Actions. If the repository is private or the account does not permit Pages, deployment will not work until permissions/settings permit it.
-- A workflow newly added only on a feature branch may not appear in the manual Actions workflow list until it exists on the default branch. DO NOT merge experimental engine code to main to expose it. Instead first promote a reviewed *UI-only deployment workflow* to the default branch; keep the engine and tests isolated in lab.
+- Download and extract the complete `lab-dashboard-preview` artifact. Open a terminal at the extracted root, run `python -m http.server 8000 --bind 127.0.0.1`, then open `http://localhost:8000/dashboard/`. Opening the HTML directly via `file:` does not reliably let a browser read the report files. The lab reports work without internet; the optional GitHub run history and stable/main views do not.
+- The lab view displays reports only when all three files match the bundled manifest. This confirms bundle consistency, not an external signature, live data, or model performance.
+- A manual workflow may not appear in Actions unless it exists on the default branch. Do not merge experimental code to main merely to expose it; the same lab preview can be built locally with `python engine_manifest.py`.
 - The stable baseline is pinned at original commit 4177179207c48f3c6f13443ce723ba6e77711391; UI/documentation additions do not imply strategy revalidation.
 - GitHub public API requests can be rate limited and do not expose private repository data to anonymous browsers.
 - A successful GitHub Actions job does NOT prove signals are current, profitable or trade-authorized.
