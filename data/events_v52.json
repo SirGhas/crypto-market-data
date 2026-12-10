@@ -1,7 +1,7 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-10T06:50:35.428959+00:00",
-  "source_generated_at_utc": "2026-12-10T06:49:29.343348+00:00",
+  "generated_at_utc": "2026-12-10T09:38:05.041016+00:00",
+  "source_generated_at_utc": "2026-12-10T09:37:24.685217+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
@@ -10,7 +10,7 @@
       "4h_support": 45538.5,
       "4h_resistance": 51100.1,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.666,
+      "4h_volume_ratio": 0.617,
       "observations": 0
     },
     {
@@ -19,7 +19,7 @@
       "4h_support": 1402.5,
       "4h_resistance": 1541.98,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.533,
+      "4h_volume_ratio": 0.487,
       "observations": 0
     },
     {
@@ -27,8 +27,8 @@
       "status": "scanned",
       "4h_support": 436.82,
       "4h_resistance": 468.75,
-      "relative_strength_vs_btc": false,
-      "4h_volume_ratio": 0.702,
+      "relative_strength_vs_btc": true,
+      "4h_volume_ratio": 1.135,
       "observations": 0
     },
     {
@@ -37,16 +37,16 @@
       "4h_support": 58.59,
       "4h_resistance": 63.26,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.762,
+      "4h_volume_ratio": 0.86,
       "observations": 0
     },
     {
       "coin": "LTC",
       "status": "scanned",
-      "4h_support": 33.73,
+      "4h_support": 33.9,
       "4h_resistance": 36.66,
       "relative_strength_vs_btc": false,
-      "4h_volume_ratio": 0.264,
+      "4h_volume_ratio": 0.74,
       "observations": 0
     },
     {
@@ -55,7 +55,7 @@
       "4h_support": 7.109,
       "4h_resistance": 7.764,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.577,
+      "4h_volume_ratio": 0.714,
       "observations": 0
     },
     {
@@ -64,7 +64,7 @@
       "4h_support": 0.7624,
       "4h_resistance": 0.8343,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.502,
+      "4h_volume_ratio": 0.669,
       "observations": 0
     },
     {
@@ -73,7 +73,7 @@
       "4h_support": 5.544,
       "4h_resistance": 5.949,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.44,
+      "4h_volume_ratio": 0.45,
       "observations": 0
     },
     {
@@ -82,7 +82,7 @@
       "4h_support": 0.5735,
       "4h_resistance": 0.6145,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.763,
+      "4h_volume_ratio": 0.674,
       "observations": 0
     },
     {
@@ -91,16 +91,16 @@
       "4h_support": 83.01,
       "4h_resistance": 95.05,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.593,
+      "4h_volume_ratio": 0.666,
       "observations": 0
     },
     {
       "coin": "ZEC",
       "status": "scanned",
       "4h_support": 722.02,
-      "4h_resistance": 855.0,
+      "4h_resistance": 851.25,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 1.361,
+      "4h_volume_ratio": 1.205,
       "observations": 0
     }
   ],
@@ -116,5 +116,9 @@
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ]
+  ],
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
+  }
 }
