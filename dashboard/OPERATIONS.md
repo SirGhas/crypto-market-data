@@ -16,6 +16,10 @@
 - Historical stable reports do not auto-update; selecting main displays moving research snapshots, not a stable release.
 - No credentials or GitHub tokens should be pasted into the dashboard.
 
+## Archived replay check
+- Run `python -m unittest discover -s tests -p 'test_recovery_v55_archived_replay.py' -v`. The test uses six byte-pinned 17 November 2026 files in the lab checkout and reproduces the screen (including the XRP downgrade) and the publication guard at their original timestamps. It does not regenerate events, estimate prediction quality, or fetch live data.
+- If the working snapshots have moved, extract the six files listed in the test from commit `0a026598c2a9c22787ef8348070f53e11b06ea76` into a separate directory and point `MARKET_V55_ARCHIVE_DIR` at its `data` folder. Do not overwrite current reports. Missing files and mismatches fail the test rather than substituting today's market data.
+
 ## Safe promotion policy
 1. Run the combined suite in `lab/market-engine-next`.
 2. Review actual output parity, risk veto behavior, data provenance, fees/slippage, and the user-facing UI.
