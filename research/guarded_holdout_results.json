@@ -1,0 +1,478 @@
+{
+  "mode": "OKX-only guard-eligibility pilot; not event or live replay",
+  "start": "2026-11-22T00:00:00+00:00",
+  "end_exclusive": "2026-12-07T00:00:00+00:00",
+  "slots": 90,
+  "active_slots": 31,
+  "cash_return": 0,
+  "coverage": {
+    "ETH": {
+      "below_threshold_watch_only": 78,
+      "qualifies_gate": 12,
+      "not_a_qualified_candidate": 78,
+      "scored": 90,
+      "verified_btc_cross": 90,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 11,
+      "selected": 9,
+      "tier_1_priority_watch": 1
+    },
+    "BNB": {
+      "below_threshold_watch_only": 83,
+      "qualifies_gate": 0,
+      "price_parity_unconfirmed": 90,
+      "cross_source_not_gate": 90,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 7
+    },
+    "SOL": {
+      "below_threshold_watch_only": 89,
+      "qualifies_gate": 1,
+      "not_a_qualified_candidate": 89,
+      "scored": 90,
+      "verified_btc_cross": 90,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 1,
+      "selected": 1
+    },
+    "LTC": {
+      "below_threshold_watch_only": 84,
+      "qualifies_gate": 6,
+      "not_a_qualified_candidate": 84,
+      "scored": 90,
+      "verified_btc_cross": 90,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 6,
+      "selected": 2
+    },
+    "LINK": {
+      "below_threshold_watch_only": 83,
+      "qualifies_gate": 7,
+      "not_a_qualified_candidate": 83,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 5,
+      "selected": 5,
+      "tier_1_priority_watch": 2
+    },
+    "XRP": {
+      "below_threshold_watch_only": 90,
+      "qualifies_gate": 0,
+      "price_parity_unconfirmed": 90,
+      "xrp_btc_liquidity_unconfirmed": 90,
+      "cross_source_not_gate": 90,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0
+    },
+    "AVAX": {
+      "below_threshold_watch_only": 86,
+      "qualifies_gate": 4,
+      "not_a_qualified_candidate": 86,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_1_priority_watch": 1,
+      "selected": 3,
+      "tier_2_conditional_watch": 3
+    },
+    "SUI": {
+      "below_threshold_watch_only": 82,
+      "qualifies_gate": 8,
+      "not_a_qualified_candidate": 82,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 8,
+      "selected": 4
+    },
+    "AAVE": {
+      "below_threshold_watch_only": 78,
+      "qualifies_gate": 12,
+      "not_a_qualified_candidate": 78,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 12,
+      "selected": 7
+    },
+    "ZEC": {
+      "below_threshold_watch_only": 85,
+      "qualifies_gate": 0,
+      "zec_btc_cross_not_verified_okx": 90,
+      "scored": 90,
+      "verified_btc_cross": 0,
+      "missing_outcome": 0,
+      "tier_2_conditional_watch": 5
+    }
+  },
+  "costs_bp_per_side": {
+    "gross": [
+      0,
+      0
+    ],
+    "base_10b_fee_5b_slip": [
+      10,
+      5
+    ],
+    "high_10b_fee_15b_slip": [
+      10,
+      15
+    ]
+  },
+  "returns": {
+    "gross": {
+      "strategy": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.19930278317871208,
+        "mean_observed_slot_return": -0.0023687707106945432
+      },
+      "equal_weight_all": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.11020953278431389,
+        "mean_observed_slot_return": -0.0010670076947581152
+      },
+      "equal_weight_same_slots": {
+        "observed_slots": 31,
+        "missing_slots": 0,
+        "compounded_return": -0.2135279135977105,
+        "mean_observed_slot_return": -0.007430717444460062
+      }
+    },
+    "base_10b_fee_5b_slip": {
+      "strategy": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.270409917290207,
+        "mean_observed_slot_return": -0.0033934601853390207
+      },
+      "equal_weight_all": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.32075224892037424,
+        "mean_observed_slot_return": -0.004059316711993254
+      },
+      "equal_weight_same_slots": {
+        "observed_slots": 31,
+        "missing_slots": 0,
+        "compounded_return": -0.2833717633675005,
+        "mean_observed_slot_return": -0.010403963935766262
+      }
+    },
+    "high_10b_fee_15b_slip": {
+      "strategy": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.3142708129467823,
+        "mean_observed_slot_return": -0.004074881243864535
+      },
+      "equal_weight_all": {
+        "observed_slots": 90,
+        "missing_slots": 0,
+        "compounded_return": -0.4326446979895454,
+        "mean_observed_slot_return": -0.006049209678023082
+      },
+      "equal_weight_same_slots": {
+        "observed_slots": 31,
+        "missing_slots": 0,
+        "compounded_return": -0.3264534294377842,
+        "mean_observed_slot_return": -0.012381180274468391
+      }
+    }
+  },
+  "archive_manifest": {
+    "ETH-USDT__4H.json.gz": {
+      "sha256": "d6dc1caae8f5e7f4bef7e6661be845a2e12870eca1da1a3c3c12fbe324de488a",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "ETH-USDT__1H.json.gz": {
+      "sha256": "5496ec828aa6016a90214e1786e8552acbe6cbf8544119ac218e69f1b4d8e10e",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "ETH-USDT__15m.json.gz": {
+      "sha256": "5adf6f699459bd02f1091a81c1ac845ce3ac7e2a73faa1b590d438a9f67d945b",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "BNB-USDT__4H.json.gz": {
+      "sha256": "00ca1209df22ac661b93c9369c497ff71b3954cf0262349633344d704ec02fec",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "BNB-USDT__1H.json.gz": {
+      "sha256": "00ac02f6031b7f6da21cb66b5be7760ec6b1eb0279eabbe02c4d6486d793af81",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "BNB-USDT__15m.json.gz": {
+      "sha256": "fe50ee37cec628761e5ff5f818b004d6308fd876ffa17d44ff2a7123356504b4",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "SOL-USDT__4H.json.gz": {
+      "sha256": "1e4f4d85d844ffe91db44cfd86f15c3f1036f0dee439c59f97681355a7321111",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "SOL-USDT__1H.json.gz": {
+      "sha256": "0ab04dbd07d07e5f05194c1197c0461a20e1b702446c96f4993fee1be6329698",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "SOL-USDT__15m.json.gz": {
+      "sha256": "1d316ce527a6a5d8f66ff920a14892d252e0e648d423bce066f673edfee697e5",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "LTC-USDT__4H.json.gz": {
+      "sha256": "24ab735239202d98923adfdcdcf48f237a9cea5f8a66ffb07b0bb6ff829f3c41",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LTC-USDT__1H.json.gz": {
+      "sha256": "a83b24042a3c7b93719c2129025b97ddba516bf963122b850e3e5e9028354876",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LTC-USDT__15m.json.gz": {
+      "sha256": "9b64ebc2d7539efc13777c49b6f84b8a13470db5a211e361a3d5e2d5b3535d3e",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "LINK-USDT__4H.json.gz": {
+      "sha256": "b4926a4ba05a549e1f368b94840915b6b7ec7f71c8936ccac5fd2151f96bdc63",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LINK-USDT__1H.json.gz": {
+      "sha256": "6531c912b06f848ff1d4b779e22122340a9c10b036303b2229d5f918f846305e",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LINK-USDT__15m.json.gz": {
+      "sha256": "01177d98e200c977023d50177b7d78886fd2061da46c33c73e6489c4b29e6218",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "XRP-USDT__4H.json.gz": {
+      "sha256": "dcc31c9454c48bcbbdb6ec88e275f473352be16e621fc76b9b014e5a4b3f3efe",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "XRP-USDT__1H.json.gz": {
+      "sha256": "36d18028dd913b354aab9bb102d135153ee1d24e002d9a2e48670129c81bffc2",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "XRP-USDT__15m.json.gz": {
+      "sha256": "12697d0fe116556fb91847f8f55086ea707bf95cbe3657e1f36c469bc6932896",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "AVAX-USDT__4H.json.gz": {
+      "sha256": "d685a63128580996737880c1814256fd2f2da5a930a93cdc63fdb13aff9b0775",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "AVAX-USDT__1H.json.gz": {
+      "sha256": "4ad4ddae80b6f83b05a7fb0344f39b50fac6c3a21a6a1fc9a7177e9ac7b3267a",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "AVAX-USDT__15m.json.gz": {
+      "sha256": "a39f4ad0777b347b49df874710bcd428ea1a5526020cd689cbb7e222dbaf1c8a",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "SUI-USDT__4H.json.gz": {
+      "sha256": "3f951f3a67113cc6eedcf3113864d40f80816c9ea812a4a46a2fcaa0f24670a6",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "SUI-USDT__1H.json.gz": {
+      "sha256": "d7ab78d42ec85854963a42aa36e79298cea028ed3873ce0becc1a45f2a5223be",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "SUI-USDT__15m.json.gz": {
+      "sha256": "3ca7c56cae63d7c683887ff72712ac735af673263a76793c34ed9a0cba92e273",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "AAVE-USDT__4H.json.gz": {
+      "sha256": "8806f0c7cd5c4035bbf41748e37b33ddafd776d608b068b99d489d0c125a2693",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "AAVE-USDT__1H.json.gz": {
+      "sha256": "f1f55909446c3ca978204e2b01442ad90acaafeecf809aab746ca921b4cd172a",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "AAVE-USDT__15m.json.gz": {
+      "sha256": "b026e29cc8f21cf28d5a147fdfed7c50d592c2c198ca4e33c8fbe61f109bd52f",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "ZEC-USDT__4H.json.gz": {
+      "sha256": "c789f9db18d162f6bd1573eb873da29cbc12d139a8133815fcd387de337047ee",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "ZEC-USDT__1H.json.gz": {
+      "sha256": "896302a27e23a7ad6fce79637bff089d3ab2d4529af216cb9fb55a80d2d3d3a1",
+      "closed_candles": 600,
+      "first_open": "2026-11-12T01:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "ZEC-USDT__15m.json.gz": {
+      "sha256": "47c703d4a9172de2aa1c0debac538fab4d704128e9bc429fa2882eabf0860682",
+      "closed_candles": 1800,
+      "first_open": "2026-11-18T06:30:00+00:00",
+      "last_open": "2026-12-07T00:15:00+00:00",
+      "error": null
+    },
+    "BTC-USDT__4H.json.gz": {
+      "sha256": "6075940308357390a8da81e44a9b78280d180d19f3580994c0b1d6285f4ff3d2",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "ETH-BTC__4H.json.gz": {
+      "sha256": "4731ecb2a79afb414b91cdd54f118f5c2ccbd342b410d281962b14a6d78e4d0a",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "BNB-BTC__4H.json.gz": {
+      "sha256": "cc0e3e67d5713c34507c45abb1a7d05a26564586bab1741120a2e7ea4956025c",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "SOL-BTC__4H.json.gz": {
+      "sha256": "3ee37d1d4c6fe621eb921250598f4b73964a66adf9d48f4876cfc191225db2d9",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LTC-BTC__4H.json.gz": {
+      "sha256": "f032033f0bb47561b5daa1d85240ffa5fe238f0ccf140a5897cd67014495b025",
+      "closed_candles": 600,
+      "first_open": "2026-08-29T04:00:00+00:00",
+      "last_open": "2026-12-07T00:00:00+00:00",
+      "error": null
+    },
+    "LINK-BTC__4H.json.gz": {
+      "sha256": "63069bf39f47999d0350c0cbbf9df54533a649ded743e4b4fa23d2b366016c5d",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "XRP-BTC__4H.json.gz": {
+      "sha256": "31b598851532c97c1d5db3f10a4f33c282303f52b4052600a059d7e7149d5b22",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "AVAX-BTC__4H.json.gz": {
+      "sha256": "3044481b62802509bbabd86656d99200236b44e5acbab86cb6bc679ac524b055",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "SUI-BTC__4H.json.gz": {
+      "sha256": "6340298fe27fe3df09021f50d5fa282b5d3af808bd7f24f568e80a3435fc8a17",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "AAVE-BTC__4H.json.gz": {
+      "sha256": "d2e16eec70c7f8b2ee6ee0d4195b132467b011341f8549779c9d248eb6655e57",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    },
+    "ZEC-BTC__4H.json.gz": {
+      "sha256": "16212ca881d6ee6f8b2dc2e784ffed66d6136dddc57be09bd0724c162a92e54d",
+      "closed_candles": 0,
+      "first_open": null,
+      "last_open": null,
+      "error": "51001: Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    }
+  },
+  "full_replay_sha256": "94c39f4ec30b85ec487a0b0e2d5e21f4b35ea70b29a90206c9ffd831ffbb111f"
+}
