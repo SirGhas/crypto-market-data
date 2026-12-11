@@ -253,6 +253,8 @@
     "ETH:4h_closed_breakdown:1796472000",
     "ZEC:4h_closed_breakdown:1796659200",
     "BTC:4h_resistance_rejection:1796832000",
-    "LTC:4h_resistance_rejection:1796832000"
+    "LTC:4h_resistance_rejection:1796832000",
+    "SOL:4h_closed_breakdown:1796932800",
+    "SUI:4h_closed_breakdown:1796932800"
   ]
 }
