@@ -797,6 +797,7 @@
     "LTC:4h_closed_breakout:1795737600",
     "LTC:4h_closed_breakout:1795809600",
     "LTC:4h_closed_breakout:1796817600",
+    "LTC:4h_closed_breakout:1797004800",
     "LTC:4h_resistance_rejection:1792497600",
     "LTC:4h_resistance_rejection:1792540800",
     "LTC:4h_resistance_rejection:1792598400",
@@ -1018,6 +1019,7 @@
     "SOL:approaching_support:1795939200",
     "SOL:approaching_support:1796932800",
     "SOL:approaching_support:1796976000",
+    "SOL:approaching_support:1797004800",
     "SUI:4h_closed_breakdown:1792339200",
     "SUI:4h_closed_breakdown:1792785600",
     "SUI:4h_closed_breakdown:1792843200",
@@ -1277,6 +1279,7 @@
     "XRP:approaching_support:1796385600",
     "XRP:approaching_support:1796932800",
     "XRP:approaching_support:1796976000",
+    "XRP:approaching_support:1797004800",
     "ZEC:4h_closed_breakdown:1792339200",
     "ZEC:4h_closed_breakdown:1792828800",
     "ZEC:4h_closed_breakdown:1793635200",
@@ -1363,6 +1366,7 @@
     "ZEC:approaching_support:1795204800",
     "ZEC:approaching_support:1796284800",
     "ZEC:approaching_support:1796659200",
-    "ZEC:approaching_support:1796976000"
+    "ZEC:approaching_support:1796976000",
+    "ZEC:approaching_support:1797004800"
   ]
 }
