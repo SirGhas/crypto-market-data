@@ -28,11 +28,11 @@ button:hover{background:#34527f}.bar{background:#2b354a;border-radius:9px;height
 <div class="card"><small>بررسی مشروط سطح ۲</small><div class="metric" id="tier2">—</div></div>
 <div class="card"><small>مسدودشده</small><div class="metric" id="blocked">—</div></div>
 </div>
-<section class="card"><div class="top"><h2>وضعیت اعتبار گزارش</h2><span id="freshness" class="pill warn">در انتظار داده</span></div>
+<section class="card"><div class="top"><h2>وضعیت اعتبار گزارش</h2><span id="freshness" class="pill warn" aria-live="polite">در انتظار داده</span></div><p id="freshness-detail" class="muted">—</p>
 <div class="row"><span class="muted">زمان تولید امتیازها: <b id="scored-at">—</b></span><span class="muted">آخرین بررسی محافظ: <b id="guard-at">—</b></span></div></section>
 <section class="card"><div class="top"><h2>آخرین اجراهای موتور و آزمایشگاه</h2><button id="reload-runs" type="button">بازخوانی اجراها</button></div><div id="runs" class="tablewrap"><p>در انتظار دریافت تاریخچه اجراها…</p></div><p class="muted">وضعیت اجراها از GitHub Actions خوانده می‌شود؛ موفقیت یک اجرا لزوماً به معنی تازگی قیمت‌ها یا اعتبار معاملاتی سیگنال‌ها نیست.</p></section><section class="card"><h2>رتبه‌بندی و محدودیت انتشار دارایی‌ها</h2><div class="tablewrap"><table><thead><tr><th>دارایی</th><th>امتیاز پژوهشی</th><th>سطح</th><th>محافظ انتشار</th><th>قیمت مرجع USDT</th><th>ریسک به بازده</th><th>علت‌های محدودیت</th></tr></thead><tbody id="assets"><tr><td colspan="7">در حال خواندن داده‌ها…</td></tr></tbody></table></div></section>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-<section class="card"><h2>کیفیت دریافت داده</h2><p id="feed-health">در انتظار گزارش سلامت</p></section>
+<section class="card"><h2>کیفیت دریافت داده</h2><p id="feed-health">در انتظار گزارش سلامت</p><p id="feed-coverage" class="muted">—</p></section>
 <section class="card"><h2>صف اعلان‌ها</h2><p id="delivery">در انتظار گزارش ارسال</p></section>
 <section class="card"><h2>محدودیت‌های تحلیل</h2><p>تأیید نشده: اعتبار پیش‌بینی، هزینه و لغزش معامله، بازده خارج از نمونه و ریسک کل سبد. بازار ایران، فلزات و اخبار کلان هنوز در این نمای پژوهشی یکپارچه نشده‌اند.</p></section>
 </div><footer><small>RECOVERY-UI-001 · نمایش فقط‌خواندنی · بدون اتصال به سفارش‌گذاری</small></footer>
@@ -42,7 +42,37 @@ const $=id=>document.getElementById(id);
 const fmt=new Intl.DateTimeFormat("fa-IR",{timeZone:"Asia/Tehran",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});
 const num=v=>typeof v==="number"?new Intl.NumberFormat("fa-IR",{maximumFractionDigits:3}).format(v):"—";
 const time=v=>{const d=new Date(v);return Number.isFinite(d.getTime())?fmt.format(d):"نامشخص"};
-const age=v=>{const ms=Date.now()-Date.parse(v);return Number.isFinite(ms)&&ms>=0?ms:Infinity};
+const freshnessLimit=90*60*1000;
+const reportSkewLimit=5*60*1000;
+const reportTimestamp=v=>typeof v==="string"&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|\+00:00)$/.test(v)?Date.parse(v):NaN;
+let currentTimeline=null;
+function reportTimeline(dual,guard,health){
+ const [source,screen,gate,delivery]=[dual.source_generated_at_utc,dual.generated_at_utc,guard.generated_at_utc,health.generated_at_utc].map(reportTimestamp);
+ if(![source,screen,gate,delivery].every(Number.isFinite)||source>screen||
+    Math.abs(gate-screen)>reportSkewLimit||Math.abs(delivery-screen)>reportSkewLimit)
+  throw Error("زمان گزارش‌ها نامعتبر یا ناسازگار است");
+ return {source,oldest:Math.min(source,screen,gate,delivery),newest:Math.max(source,screen,gate,delivery)};
+}
+function showFreshness(timeline,ref){
+ const now=Date.now(), archived=ref!=="main", future=timeline.newest>now, stale=now-timeline.oldest>freshnessLimit;
+ $("freshness").textContent=future?"زمان گزارش جلوتر از ساعت دستگاه است":archived?"گزارش آرشیوی (غیرزنده)":stale?"گزارش قدیمی (غیرزنده)":"زمان گزارش اخیر است (غیرزنده)";
+ $("freshness").className="pill "+(future||stale?"bad":"warn");
+ $("freshness-detail").textContent=future?"ساعت دستگاه و زمان ثبت گزارش را بررسی کنید.":archived?"این منبع ثابت است و با بازار به‌روز نمی‌شود.":stale?
+   "دست‌کم یکی از زمان‌های دادهٔ منبع، امتیازها، محافظ یا سلامت بیش از ۹۰ دقیقه پیش ثبت شده است.":
+   "هر چهار زمان در ۹۰ دقیقهٔ اخیر ثبت شده‌اند؛ این وضعیت به معنی اعتبار همهٔ داده‌ها نیست.";
+}
+function showCoverage(fs){
+ const keys=["PASS","UNVERIFIED","STALE","UNCHANGED_EXPECTED"];
+ if(!keys.every(k=>Number.isSafeInteger(fs[k])&&fs[k]>=0)){
+  $("feed-health").textContent="خلاصهٔ سلامت ناقص یا ناموجود";
+  $("feed-coverage").textContent="پوشش جریان‌های داده نامشخص است.";
+  return;
+ }
+ $("feed-health").textContent="سالم: "+num(fs.PASS)+" | تأییدنشده: "+num(fs.UNVERIFIED)+" | قدیمی: "+num(fs.STALE)+" | بدون تغییر موردانتظار: "+num(fs.UNCHANGED_EXPECTED);
+ const total=keys.reduce((sum,k)=>sum+fs[k],0);
+ $("feed-coverage").textContent=!total?"جریان داده‌ای در این گزارش ثبت نشده است.":
+  fs.UNVERIFIED||fs.STALE?"پوشش ناقص: "+num(fs.UNVERIFIED+fs.STALE)+" از "+num(total)+" جریان، قدیمی یا تأییدنشده است.":"هیچ جریان قدیمی یا تأییدنشده‌ای در این گزارش ثبت نشده است.";
+}
 const tier=t=>({tier_1_priority_watch:"اولویت بررسی ۱",tier_2_conditional_watch:"بررسی مشروط ۲",below_threshold_watch_only:"فقط پایش",blocked:"مسدود"})[t]||"نامشخص";
 const reportFiles={
  screen:"data/dual_screen_v53.json",
@@ -73,29 +103,30 @@ async function previewReports(){
  return {reports,manifest};
 }
 function cell(tr,value){const td=document.createElement("td");td.textContent=String(value);tr.append(td);return td}
-function render(dual,guard,health){
+function render(dual,guard,health,ref){
 if(!Array.isArray(dual.evaluations)||!guard.coins||!dual.summary)throw Error("ساختار گزارش موتور نامعتبر است");
+const timeline=reportTimeline(dual,guard,health);
 $("schema-version").textContent=String(dual.schema_version??"نامشخص");$("engine-mode").textContent=String(dual.mode??"نامشخص");$("source-at").textContent=time(dual.source_generated_at_utc);const lag=Date.parse(dual.generated_at_utc)-Date.parse(dual.source_generated_at_utc);$("source-lag").textContent=Number.isFinite(lag)&&lag>=0?Math.round(lag/60000)+" دقیقه":"نامشخص";
 $("scanned").textContent=num(dual.summary.scanned);$("tier1").textContent=num(dual.summary.tier_1);$("tier2").textContent=num(dual.summary.tier_2);$("blocked").textContent=num(dual.summary.blocked);
 $("scored-at").textContent=time(dual.generated_at_utc);$("guard-at").textContent=time(guard.generated_at_utc);
-const stale=Math.max(age(dual.generated_at_utc),age(guard.generated_at_utc))>90*60*1000;
-$("freshness").textContent=stale?"گزارش قدیمی — غیرقابل اتکا برای تصمیم جاری":"گزارش اخیر — صرفاً پژوهشی";
-$("freshness").className="pill "+(stale?"bad":"warn");
+showFreshness(timeline,ref);
+currentTimeline={timeline,ref};
 const body=$("assets");body.replaceChildren();
 const evaluations=[...dual.evaluations].sort((a,b)=>(b.score??-1)-(a.score??-1));
 for(const e of evaluations){const tr=document.createElement("tr");const g=guard.coins[e.coin];const blocked=!g||g.positive_publication_gate!=="PASS";
 cell(tr,e.coin);const score=cell(tr,num(e.score));if(typeof e.score==="number"){const bar=document.createElement("span");bar.className="bar";const fill=document.createElement("i");fill.style.width=Math.max(0,Math.min(100,e.score))+"%";bar.append(fill);score.prepend(bar)}
-cell(tr,tier(e.tier));cell(tr,blocked?"مسدود":"واجد شرایط انتشار پژوهشی");
+cell(tr,tier(e.tier));cell(tr,blocked?"مسدود در زمان گزارش":"عبور پژوهشی در زمان گزارش");
 cell(tr,num(e.reference_price_usdt));cell(tr,num(e.risk_reward_validated_levels));
 cell(tr,[...(e.reasons||[]),...(g?.reason_codes||[])].join("، ")||"—");body.append(tr)}
 const freshness=health.freshness||{};const outbox=health.outbox||{};
-const fs=freshness.summary||{};$("feed-health").textContent="سالم: "+num(fs.PASS)+" | تأییدنشده: "+num(fs.UNVERIFIED)+" | قدیمی: "+num(fs.STALE)+" | بدون تغییر موردانتظار: "+num(fs.UNCHANGED_EXPECTED);
+showCoverage(freshness.summary||{});
 $("delivery").textContent="در انتظار ارسال: "+num(outbox.pending_delivery)+" | ارسال‌شده در این اجرا: "+num(outbox.delivered_in_this_run)+" | رویداد جدید: "+num(outbox.new_events_in_lifecycle);
 }
 let loadId=0;
 function resetReport(){
+ currentTimeline=null;
  for(const id of ["manifest-assets","manifest-hash","schema-version","engine-mode","source-at","source-lag",
-  "scanned","tier1","tier2","blocked","scored-at","guard-at","feed-health","delivery"])$(id).textContent="—";
+  "scanned","tier1","tier2","blocked","scored-at","guard-at","feed-health","feed-coverage","freshness-detail","delivery"])$(id).textContent="—";
  $("freshness").textContent="داده‌ای نمایش داده نشده";
  $("freshness").className="pill warn";
  $("assets").replaceChildren();
@@ -110,16 +141,21 @@ async function load(){
   if(isPreview){
    const {reports,manifest}=await previewReports();
    if(request!==loadId)return;
-   render(...reports);
+   render(...reports,ref);
    status.textContent="سازگاری گزارش‌های بسته تأیید شد (پژوهشی)";
    $("manifest-assets").textContent=num(manifest.asset_count);
    $("manifest-hash").textContent=manifest.files.screen.sha256.slice(0,16);
    findings.textContent="اثر انگشت هر سه گزارش با فایل اعتبارسنجی مطابق است؛ این نتیجه به معنی تازگی داده یا مجوز معامله نیست.";
   }else{
-   const base="https://raw.githubusercontent.com/SirGhas/crypto-market-data/"+ref+"/";
+   const branch=await (await read("https://api.github.com/repos/SirGhas/crypto-market-data/branches/"+encodeURIComponent(ref))).json();
+   if(request!==loadId)return;
+   const commit=branch.commit?.sha;
+   if(typeof commit!=="string"||!(/^[a-f0-9]{40}$/).test(commit))throw Error("شناسهٔ نسخهٔ گزارش پیدا نشد");
+   const base="https://raw.githubusercontent.com/SirGhas/crypto-market-data/"+commit+"/";
    const reports=await Promise.all(Object.values(reportFiles).map(async path=>(await read(base+path)).json()));
    if(request!==loadId)return;
-   render(...reports);
+   render(...reports,ref);
+   findings.textContent="هر سه گزارش از یک نسخهٔ گیت‌هاب خوانده شدند ("+commit.slice(0,7)+").";
   }
  }catch(e){
   if(request!==loadId)return;
@@ -154,5 +190,6 @@ async function loadRuns(){
 }
 $("reload-runs").addEventListener("click",loadRuns);
 loadRuns();
+setInterval(()=>{if(currentTimeline)showFreshness(currentTimeline.timeline,currentTimeline.ref)},30000);
 $("refresh").addEventListener("click",()=>{load();loadRuns()});$("source").addEventListener("change",load);$("run").addEventListener("click",()=>window.open("https://github.com/SirGhas/crypto-market-data/actions","_blank","noopener,noreferrer"));load();
 </script></body></html>

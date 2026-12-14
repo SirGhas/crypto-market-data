@@ -16,6 +16,12 @@
 - Historical stable reports do not auto-update; selecting main displays moving research snapshots, not a stable release.
 - No credentials or GitHub tokens should be pasted into the dashboard.
 
+## Report recency and feed coverage
+- The bundled preview and pinned stable source are marked archival even when generated recently.
+- Main resolves one GitHub commit per refresh, then reads all three files at that commit. If the branch cannot be resolved, or report timestamps are invalid/incoherent, no rows are shown.
+- A recent main report means source, screen, guard, and health timestamps are all within 90 minutes of the local device time. It does not imply live prices or good feed coverage. A valid but old snapshot remains visible as historical research. An ahead-of-clock timestamp is shown separately.
+- Feed coverage is evaluated separately. Incomplete counts are reported as unknown, never silently rendered as zero issues.
+
 ## Archived replay check
 - Run `python -m unittest discover -s tests -p 'test_recovery_v55_archived_replay.py' -v`. The test uses six byte-pinned 17 November 2026 files in the lab checkout and reproduces the screen (including the XRP downgrade) and the publication guard at their original timestamps. It does not regenerate events, estimate prediction quality, or fetch live data.
 - If the working snapshots have moved, extract the six files listed in the test from commit `0a026598c2a9c22787ef8348070f53e11b06ea76` into a separate directory and point `MARKET_V55_ARCHIVE_DIR` at its `data` folder. Do not overwrite current reports. Missing files and mismatches fail the test rather than substituting today's market data.

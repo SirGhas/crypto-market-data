@@ -31,36 +31,46 @@ function element() {
   };
 }
 
-function launch({corrupt, omit, replaceManifest, holdPreview}={}) {
+const pinned = "a".repeat(40);
+function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, invalidCommit}={}) {
   const elements = new Map(), requests = [], pending = [];
+  let tick;
+  let now=Date.parse("2026-12-14T05:42:00Z");
+  class Clock extends Date { static now(){return now} }
   const node = id => {
     if (!elements.has(id)) elements.set(id, element());
     return elements.get(id);
   };
   node("source").value = "lab-preview";
   const ctx = vm.createContext({
-    crypto: crypto.webcrypto, TextDecoder, Intl, Date,
+    crypto: crypto.webcrypto, TextDecoder, Intl, Date:Clock, setInterval:fn=>{tick=fn},
     document:{getElementById:node, createElement:element},
     fetch: async url => {
       requests.push(url);
+      if (url.includes("/branches/")) return {ok:true,json:async()=>({commit:{sha:invalidCommit?"bad":pinned}})};
       if (url.startsWith("https://api.github.com/")) return {ok:true,json:async()=>({workflow_runs:[]})};
       if (url === omit) return {ok:false,status:404};
       if (url === "./engine-manifest.json") {
         if (holdPreview) await new Promise(resolve=>pending.push(resolve));
         return {ok:true,json:async()=>replaceManifest || JSON.parse(manifest)};
       }
-      const file = url.startsWith("../") ? url.slice(3) : url.split("/main/").at(-1);
+      const file = url.startsWith("../") ? url.slice(3) : url.split("/"+pinned+"/").at(-1);
       const bytes = fs.readFileSync(path.join(root, file));
       const served = url === corrupt ? Buffer.concat([bytes, Buffer.from(" ")]) : bytes;
       return {
         ok:true,
         arrayBuffer:async()=>served.buffer.slice(served.byteOffset, served.byteOffset+served.byteLength),
-        json:async()=>JSON.parse(served)
+        json:async()=>{
+          const obj=JSON.parse(served);
+          if(dates)Object.assign(obj,dates[file]||{});
+          if(file.includes("delivery_health")&&coverage!==undefined)obj.freshness={summary:coverage};
+          return obj;
+        }
       };
     }
   });
   vm.runInContext(code, ctx);
-  return {node, requests, pending, load:()=>vm.runInContext("load()",ctx)};
+  return {node, requests, pending, advance:ms=>{now+=ms;tick()}, load:()=>vm.runInContext("load()",ctx)};
 }
 
 test("actual dashboard renders the generated offline bundle only after verifying all files", async () => {
@@ -68,7 +78,8 @@ test("actual dashboard renders the generated offline bundle only after verifying
   await app.load();
   assert.match(app.node("manifest-status").textContent, /تأیید شد/);
   assert.equal(app.node("assets").children.length, manifestData.asset_count);
-  assert.match(app.node("freshness").textContent, /قدیمی/);
+  assert.match(app.node("freshness").textContent, /آرشیوی/);
+  assert.match(app.node("feed-coverage").textContent, /پوشش ناقص/);
   assert(!app.requests.some(url=>url.includes("raw.githubusercontent")));
 });
 
@@ -99,4 +110,44 @@ test("late LAB response cannot mark main reports as verified", async () => {
   assert.equal(app.node("manifest-hash").textContent, "—");
   assert.equal(app.node("manifest-status").textContent, "جدا از اعتبارسنجی آزمایشگاه");
   assert.equal(app.node("assets").children.length, manifestData.asset_count);
+});
+
+const recentDates={
+  "data/dual_screen_v53.json": {generated_at_utc:"2026-12-14T05:40:00Z",source_generated_at_utc:"2026-12-14T05:39:00Z"},
+  "data/unified_guard_v548.json": {generated_at_utc:"2026-12-14T05:40:10Z"},
+  "data/delivery_health_v550.json": {generated_at_utc:"2026-12-14T05:40:20Z"}
+};
+async function mainReports(options){
+  const app=launch(options);
+  app.node("source").value="main";
+  await app.load();
+  return app;
+}
+test("remote files are read at one commit and age while the view stays open", async()=>{
+  const app=await mainReports({dates:recentDates});
+  const urls=app.requests.filter(u=>u.includes("raw.githubusercontent.com"));
+  assert.equal(urls.length,3);
+  assert(urls.every(u=>u.includes("/"+pinned+"/")));
+  assert.match(app.node("freshness").textContent,/اخیر/);
+  assert.match(app.node("feed-coverage").textContent,/پوشش ناقص/);
+  app.advance(91*60*1000);
+  assert.match(app.node("freshness").textContent,/قدیمی/);
+});
+test("recent processing cannot conceal old market input; missing coverage remains unknown",async()=>{
+  const dates={...recentDates,"data/dual_screen_v53.json":{...recentDates["data/dual_screen_v53.json"],
+    source_generated_at_utc:"2026-12-14T03:00:00Z"}};
+  const app=await mainReports({dates,coverage:{}});
+  assert.match(app.node("freshness").textContent,/قدیمی/);
+  assert.match(app.node("feed-coverage").textContent,/نامشخص/);
+});
+test("remote read fails closed without a resolved commit",async()=>{
+  const app=await mainReports({invalidCommit:true});
+  assert.equal(app.node("assets").children.length,0);
+  assert(!app.requests.some(url=>url.includes("raw.githubusercontent")));
+});
+test("reports with mismatched creation times are not rendered",async()=>{
+  const dates={...recentDates,"data/delivery_health_v550.json":{generated_at_utc:"2026-12-14T05:00:00Z"}};
+  const app=await mainReports({dates});
+  assert.equal(app.node("assets").children.length,0);
+  assert.match(app.node("error").textContent,/ناسازگار/);
 });
