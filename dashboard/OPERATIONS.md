@@ -20,6 +20,7 @@
 - The bundled preview and pinned stable source are marked archival even when generated recently.
 - Main resolves one GitHub commit per refresh, then reads all three files at that commit. If the branch cannot be resolved, or report timestamps are invalid/incoherent, no rows are shown.
 - A recent main report means source, screen, guard, and health timestamps are all within 90 minutes of the local device time. It does not imply live prices or good feed coverage. A valid but old snapshot remains visible as historical research. An ahead-of-clock timestamp is shown separately.
+- Before rendering any view, validate the research report modes, one-to-one asset/guard membership, matching score and tier, and summary counts. A queue recorded in a no-transport report is a research queue, not evidence of failed delivery.
 - Feed coverage is evaluated separately. Incomplete counts are reported as unknown, never silently rendered as zero issues.
 
 ## Archived replay check

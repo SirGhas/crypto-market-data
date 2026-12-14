@@ -102,9 +102,37 @@ async function previewReports(){
   throw Error("تعداد دارایی‌ها با فایل اعتبارسنجی مطابقت ندارد");
  return {reports,manifest};
 }
+function validateReports(screen,guard,delivery){
+ const expected=[[53,"two_tier_research_only_no_orders_no_push_notifications"],
+  ["5.4.8","research_only_no_orders_no_push"],["5.5.0","research_only_no_transport_no_orders"]];
+ if(![screen,guard,delivery].every((r,i)=>r?.schema_version===expected[i][0]&&r.mode===expected[i][1]))
+  throw Error("نوع یا نسخهٔ گزارش با نمای پژوهشی مطابقت ندارد");
+ if(!Array.isArray(screen.evaluations)||!screen.evaluations.length||!screen.summary||
+    !guard.coins||typeof guard.coins!=="object"||Array.isArray(guard.coins))
+  throw Error("ساختار گزارش موتور نامعتبر است");
+ const seen=new Set(), totals={scanned:0,blocked:0,tier_1:0,tier_2:0};
+ for(const e of screen.evaluations){
+  if(typeof e?.coin!=="string"||!e.coin.trim()||seen.has(e.coin)||
+     !["blocked","tier_1_priority_watch","tier_2_conditional_watch","below_threshold_watch_only"].includes(e.tier)||
+     !(e.tier==="blocked"?e.score===null:Number.isFinite(e.score)&&e.score>=0&&e.score<=100))
+   throw Error("ردیف نامعتبر یا دارایی تکراری در گزارش امتیازها");
+  seen.add(e.coin);
+  totals.scanned++;
+  if(e.tier==="blocked")totals.blocked++;
+  else if(e.tier==="tier_1_priority_watch")totals.tier_1++;
+  else if(e.tier==="tier_2_conditional_watch")totals.tier_2++;
+  const g=Object.hasOwn(guard.coins,e.coin)?guard.coins[e.coin]:null;
+  if(!g||g.score!==e.score||g.original_tier!==e.tier||
+     !["PASS","BLOCK"].includes(g.positive_publication_gate)||
+     (g.positive_publication_gate==="PASS"&&!["tier_1_priority_watch","tier_2_conditional_watch"].includes(e.tier)))
+   throw Error("گزارش امتیاز و محافظ برای "+e.coin+" سازگار نیست");
+ }
+ if(Object.keys(guard.coins).length!==seen.size||Object.entries(totals).some(([k,v])=>screen.summary[k]!==v))
+  throw Error("تعداد دارایی‌ها یا خلاصهٔ امتیازها با گزارش‌ها مطابقت ندارد");
+}
 function cell(tr,value){const td=document.createElement("td");td.textContent=String(value);tr.append(td);return td}
 function render(dual,guard,health,ref){
-if(!Array.isArray(dual.evaluations)||!guard.coins||!dual.summary)throw Error("ساختار گزارش موتور نامعتبر است");
+validateReports(dual,guard,health);
 const timeline=reportTimeline(dual,guard,health);
 $("schema-version").textContent=String(dual.schema_version??"نامشخص");$("engine-mode").textContent=String(dual.mode??"نامشخص");$("source-at").textContent=time(dual.source_generated_at_utc);const lag=Date.parse(dual.generated_at_utc)-Date.parse(dual.source_generated_at_utc);$("source-lag").textContent=Number.isFinite(lag)&&lag>=0?Math.round(lag/60000)+" دقیقه":"نامشخص";
 $("scanned").textContent=num(dual.summary.scanned);$("tier1").textContent=num(dual.summary.tier_1);$("tier2").textContent=num(dual.summary.tier_2);$("blocked").textContent=num(dual.summary.blocked);
@@ -120,7 +148,8 @@ cell(tr,num(e.reference_price_usdt));cell(tr,num(e.risk_reward_validated_levels)
 cell(tr,[...(e.reasons||[]),...(g?.reason_codes||[])].join("، ")||"—");body.append(tr)}
 const freshness=health.freshness||{};const outbox=health.outbox||{};
 showCoverage(freshness.summary||{});
-$("delivery").textContent="در انتظار ارسال: "+num(outbox.pending_delivery)+" | ارسال‌شده در این اجرا: "+num(outbox.delivered_in_this_run)+" | رویداد جدید: "+num(outbox.new_events_in_lifecycle);
+$("delivery").textContent="ارسال اعلان در موتور فعال نیست. صف پژوهشی: "+num(outbox.pending_delivery)+
+ " | ارسال‌شده در این اجرا: "+num(outbox.delivered_in_this_run)+" | رویداد جدید: "+num(outbox.new_events_in_lifecycle);
 }
 let loadId=0;
 function resetReport(){

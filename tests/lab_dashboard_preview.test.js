@@ -32,7 +32,7 @@ function element() {
 }
 
 const pinned = "a".repeat(40);
-function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, invalidCommit}={}) {
+function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, invalidCommit, mutate}={}) {
   const elements = new Map(), requests = [], pending = [];
   let tick;
   let now=Date.parse("2026-12-14T05:42:00Z");
@@ -55,7 +55,8 @@ function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, i
         return {ok:true,json:async()=>replaceManifest || JSON.parse(manifest)};
       }
       const file = url.startsWith("../") ? url.slice(3) : url.split("/"+pinned+"/").at(-1);
-      const bytes = fs.readFileSync(path.join(root, file));
+      const remoteRoot=process.env.MARKET_REAL_REPORT_ROOT;
+      const bytes = fs.readFileSync(path.join(url.includes("raw.githubusercontent.com")&&remoteRoot?remoteRoot:root, file));
       const served = url === corrupt ? Buffer.concat([bytes, Buffer.from(" ")]) : bytes;
       return {
         ok:true,
@@ -64,6 +65,7 @@ function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, i
           const obj=JSON.parse(served);
           if(dates)Object.assign(obj,dates[file]||{});
           if(file.includes("delivery_health")&&coverage!==undefined)obj.freshness={summary:coverage};
+          if(mutate)mutate(file,obj);
           return obj;
         }
       };
@@ -150,4 +152,24 @@ test("reports with mismatched creation times are not rendered",async()=>{
   const app=await mainReports({dates});
   assert.equal(app.node("assets").children.length,0);
   assert.match(app.node("error").textContent,/ناسازگار/);
+});
+
+for(const [name,mutate] of Object.entries({
+  duplicate:(file,obj)=>{if(file.includes("dual_screen"))obj.evaluations[1]=obj.evaluations[0]},
+  guardMismatch:(file,obj)=>{if(file.includes("unified_guard"))Object.values(obj.coins)[0].score=101},
+  missingGuard:(file,obj)=>{if(file.includes("unified_guard"))delete obj.coins[Object.keys(obj.coins)[0]]},
+  summaryMismatch:(file,obj)=>{if(file.includes("dual_screen"))obj.summary.scanned++},
+  wrongMode:(file,obj)=>{if(file.includes("delivery_health"))obj.mode="live_transport"},
+  falsePass:(file,obj)=>{if(file.includes("unified_guard"))Object.values(obj.coins).find(c=>c.original_tier==="below_threshold_watch_only").positive_publication_gate="PASS"}
+})){
+  test("remote bundle rejects "+name,async()=>{
+    const app=await mainReports({mutate});
+    assert.equal(app.node("assets").children.length,0);
+    assert.equal(app.node("scanned").textContent,"—");
+    assert.match(app.node("error").textContent,/ناموفق/);
+  });
+}
+test("a research queue is not labelled as a transport",async()=>{
+  const app=await mainReports({});
+  assert.match(app.node("delivery").textContent,/ارسال اعلان در موتور فعال نیست/);
 });
