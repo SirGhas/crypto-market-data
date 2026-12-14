@@ -32,7 +32,7 @@ function element() {
 }
 
 const pinned = "a".repeat(40);
-function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, invalidCommit, mutate}={}) {
+function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, invalidCommit, mutate, workflowRuns=[]}={}) {
   const elements = new Map(), requests = [], pending = [];
   let tick;
   let now=Date.parse("2026-12-14T05:42:00Z");
@@ -48,7 +48,7 @@ function launch({corrupt, omit, replaceManifest, holdPreview, dates, coverage, i
     fetch: async url => {
       requests.push(url);
       if (url.includes("/branches/")) return {ok:true,json:async()=>({commit:{sha:invalidCommit?"bad":pinned}})};
-      if (url.startsWith("https://api.github.com/")) return {ok:true,json:async()=>({workflow_runs:[]})};
+      if (url.startsWith("https://api.github.com/")) return {ok:true,json:async()=>({workflow_runs:workflowRuns})};
       if (url === omit) return {ok:false,status:404};
       if (url === "./engine-manifest.json") {
         if (holdPreview) await new Promise(resolve=>pending.push(resolve));
@@ -172,4 +172,23 @@ for(const [name,mutate] of Object.entries({
 test("a research queue is not labelled as a transport",async()=>{
   const app=await mainReports({});
   assert.match(app.node("delivery").textContent,/ارسال اعلان در موتور فعال نیست/);
+});
+
+test("workflow history distinguishes identical display names without claiming publication", async()=>{
+  const base={name:"Update crypto data",head_branch:"main",status:"completed",conclusion:"success",
+    created_at:"2026-12-14T05:00:00Z"};
+  const app=launch({workflowRuns:[
+    {...base,id:49216168699,workflow_id:386572258,path:".github/workflows/update_v521.yml"},
+    {...base,id:49239072982,workflow_id:386449577,path:".github/workflows/update.yml"},
+    {...base,workflow_id:386449577,path:".github/workflows/update_v521.yml"},
+    {...base,path:".github/workflows/update.yml"},
+    {...base}
+  ]});
+  await app.load();
+  const [,body]=app.node("runs").children[0].children;
+  assert.deepEqual(body.children.map(r=>r.children[1].textContent),[
+    "به‌روزرسانی پایه (بدون گزارش کامل)","سازندهٔ گزارش کامل","سایر / نامشخص",
+    "سازندهٔ گزارش کامل","سایر / نامشخص"
+  ]);
+  assert(body.children.every(r=>r.children[3].textContent==="موفق"));
 });
