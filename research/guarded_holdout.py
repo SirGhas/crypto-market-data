@@ -9,6 +9,7 @@ import json
 import math
 from pathlib import Path
 import sys
+from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import dual_screen_v53 as screen
@@ -56,6 +57,12 @@ def load_feed(path, inst, tf):
         raise ValueError(f'wrong feed in {path.name}')
     candles = {}
     for page in doc['pages']:
+        url = urlparse(page['url'])
+        params = parse_qs(url.query, keep_blank_values=True)
+        if ((url.scheme, url.netloc, url.path) != ('https', 'www.okx.com', '/api/v5/market/history-candles')
+                or params.get('instId') != [inst] or params.get('bar') != [BAR_NAMES[tf]]
+                or page['response'].get('code') != '0'):
+            raise ValueError(f'wrong source or unsuccessful OKX response in {path.name}')
         for a in page['response']['data']:
             if a[8] != '1':
                 continue

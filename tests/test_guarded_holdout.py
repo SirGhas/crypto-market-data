@@ -1,4 +1,7 @@
+import gzip
+import json
 import unittest
+from unittest.mock import Mock
 
 from research import guarded_holdout as replay
 
@@ -34,3 +37,29 @@ class GuardedHoldoutTest(unittest.TestCase):
     def test_entry_is_delayed_and_does_not_use_decision_bar(self):
         feed = replay.Feed([{'t': 0, 'o': 999}, {'t': 900, 'o': 100}, {'t': 15300, 'o': 105}], 900)
         self.assertEqual(replay.outcome(feed, 0), (100, 105))
+
+    def test_archive_pages_must_match_successful_okx_pair_and_timeframe(self):
+        valid = 'https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=15m&after=900000&limit=300'
+        path = Mock()
+        path.name = 'ETH-USDT__15m.json.gz'
+        path.is_file.return_value = True
+
+        def load(url, response_code):
+            doc = {'pair': 'ETH-USDT', 'bar': '15m', 'error': None, 'pages': [
+                {'url': url, 'response': {'code': response_code, 'data': [
+                    ['0', '100', '101', '99', '100', '10', '0', '0', '1']]}}]}
+            path.read_bytes.return_value = gzip.compress(json.dumps(doc).encode())
+            return replay.load_feed(path, 'ETH-USDT', '15m')[0]
+
+        self.assertEqual(load(valid, '0').open(0), 100)
+        bad_pages = [
+            (valid.replace('ETH-USDT', 'BTC-USDT'), '0'),
+            (valid.replace('bar=15m', 'bar=4H'), '0'),
+            (valid.replace('www.okx.com', 'other.invalid'), '0'),
+            (valid + '&instId=BTC-USDT', '0'),
+            (valid, '51001'),
+        ]
+        for url, response_code in bad_pages:
+            with self.subTest(url=url, response_code=response_code):
+                with self.assertRaisesRegex(ValueError, 'wrong source or unsuccessful'):
+                    load(url, response_code)
