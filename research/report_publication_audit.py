@@ -13,6 +13,7 @@ HEALTH = "data/delivery_health_v550.json"
 REPORTS = (SCREEN, GUARD, HEALTH)
 PATHS = (RAW, *REPORTS)
 LIMIT = timedelta(minutes=90)
+REPORT_SKEW_LIMIT = timedelta(minutes=5)
 # Git committer timestamps truncate to whole seconds.
 COMMIT_CLOCK_TOLERANCE = timedelta(seconds=1)
 
@@ -45,7 +46,7 @@ def classify(changed, published_at, read):
         if (
             source != stamps[RAW]
             or source > min(report_times)
-            or max(report_times) - min(report_times) > LIMIT
+            or any(abs(t - stamps[SCREEN]) > REPORT_SKEW_LIMIT for t in report_times)
             or max(report_times) > published_at + COMMIT_CLOCK_TOLERANCE
         ):
             return "incoherent_reports", None

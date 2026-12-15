@@ -84,6 +84,15 @@ class PublicationAuditTests(unittest.TestCase):
             "incoherent_reports": 1, "reports_without_raw_change": 1,
         })
 
+
+    def test_dashboard_skew_limit_matches_publication_audit(self):
+        snapshot = self.snapshot("2026-12-14T02:00:00Z", "2026-12-14T02:05:00Z")
+        snapshot[lab.HEALTH]["generated_at_utc"] = "2026-12-14T02:11:00Z"
+        sha = self.commit("2026-12-14T02:12:00Z", snapshot)
+        result = self.cli(sha)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["counts"], {"incoherent_reports": 1})
+
     def test_symbolic_ref_refused(self):
         result = self.cli("main")
         self.assertEqual(result.returncode, 2)
