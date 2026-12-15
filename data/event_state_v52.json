@@ -1043,6 +1043,7 @@
     "SOL:approaching_support:1796976000",
     "SOL:approaching_support:1797004800",
     "SOL:approaching_support:1797264000",
+    "SOL:approaching_support:1797336000",
     "SUI:4h_closed_breakdown:1792339200",
     "SUI:4h_closed_breakdown:1792785600",
     "SUI:4h_closed_breakdown:1792843200",
@@ -1161,6 +1162,7 @@
     "SUI:approaching_support:1796976000",
     "SUI:approaching_support:1797264000",
     "SUI:approaching_support:1797292800",
+    "SUI:approaching_support:1797336000",
     "XRP:4h_closed_breakdown:1792339200",
     "XRP:4h_closed_breakdown:1792785600",
     "XRP:4h_closed_breakdown:1792828800",
@@ -1355,6 +1357,7 @@
     "ZEC:4h_support_reclaim:1794657600",
     "ZEC:4h_support_reclaim:1794686400",
     "ZEC:4h_support_reclaim:1795204800",
+    "ZEC:4h_support_reclaim:1797336000",
     "ZEC:approaching_resistance:1792497600",
     "ZEC:approaching_resistance:1792569600",
     "ZEC:approaching_resistance:1792598400",
@@ -1396,6 +1399,7 @@
     "ZEC:approaching_support:1796284800",
     "ZEC:approaching_support:1796659200",
     "ZEC:approaching_support:1796976000",
-    "ZEC:approaching_support:1797004800"
+    "ZEC:approaching_support:1797004800",
+    "ZEC:approaching_support:1797336000"
   ]
 }
