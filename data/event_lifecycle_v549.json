@@ -1,95 +1,51 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-15T05:08:16.860219+00:00",
+  "generated_at_utc": "2026-12-16T01:12:34.759020+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "SUI:4h_closed_breakdown:1797292800",
+      "id": "SUI:4h_closed_breakdown:1797364800",
       "coin": "SUI",
       "event_type": "4h_closed_breakdown",
-      "status": "forming_watch",
-      "level_usdt": 0.5449,
-      "reference_price_usdt": 0.5439,
+      "status": "technical_event_needs_context",
+      "level_usdt": 0.5321,
+      "reference_price_usdt": 0.5303,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.184,
-      "volume_ratio_4h": 1.142,
-      "volume_ratio_1h": 1.35,
-      "volume_confirmed_4h": false,
+      "distance_from_level_percent": -0.338,
+      "volume_ratio_4h": 1.923,
+      "volume_ratio_1h": 0.924,
+      "volume_confirmed_4h": true,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": false,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-15T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "AAVE:4h_closed_breakdown:1797292800",
-      "coin": "AAVE",
-      "event_type": "4h_closed_breakdown",
-      "status": "forming_watch",
-      "level_usdt": 85.52,
-      "reference_price_usdt": 85.38,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.164,
-      "volume_ratio_4h": 1.122,
-      "volume_ratio_1h": 0.928,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-15T04:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-16T00:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "BTC:approaching_support:1797292800",
-      "coin": "BTC",
+      "id": "SOL:approaching_support:1797364800",
+      "coin": "SOL",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "ETH:approaching_support:1797292800",
-      "coin": "ETH",
-      "event_type": "approaching_support",
+      "id": "LTC:approaching_resistance:1797364800",
+      "coin": "LTC",
+      "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "BNB:approaching_support:1797292800",
-      "coin": "BNB",
-      "event_type": "approaching_support",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "LINK:approaching_support:1797292800",
-      "coin": "LINK",
-      "event_type": "approaching_support",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "XRP:approaching_support:1797292800",
+      "id": "XRP:approaching_support:1797364800",
       "coin": "XRP",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AVAX:approaching_support:1797292800",
-      "coin": "AVAX",
-      "event_type": "approaching_support",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "SUI:approaching_support:1797292800",
+      "id": "SUI:approaching_support:1797364800",
       "coin": "SUI",
-      "event_type": "approaching_support",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "AAVE:approaching_support:1797292800",
-      "coin": "AAVE",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     }
@@ -97,8 +53,8 @@
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 2,
-    "pending_unconfirmed": 8
+    "new_publishable_events": 1,
+    "pending_unconfirmed": 4
   },
   "limitations": [
     "No external notification transport configured",
