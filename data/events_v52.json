@@ -1,7 +1,7 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-17T00:56:20.482753+00:00",
-  "source_generated_at_utc": "2026-12-17T00:55:21.268046+00:00",
+  "generated_at_utc": "2026-12-17T02:25:49.814577+00:00",
+  "source_generated_at_utc": "2026-12-17T02:24:47.433646+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
@@ -74,7 +74,7 @@
       "4h_resistance": 5.843,
       "relative_strength_vs_btc": null,
       "4h_volume_ratio": 1.069,
-      "observations": 0
+      "observations": 1
     },
     {
       "coin": "SUI",
@@ -104,17 +104,42 @@
       "observations": 0
     }
   ],
-  "new_events": [],
+  "new_events": [
+    {
+      "id": "AVAX:approaching_resistance:1797451200",
+      "coin": "AVAX",
+      "event_type": "approaching_resistance",
+      "status": "forming_watch",
+      "level_usdt": 5.843,
+      "reference_price_usdt": 5.804,
+      "reference_price_kind": "last_closed_1h_not_live",
+      "distance_from_level_percent": -0.667,
+      "volume_ratio_4h": 1.069,
+      "volume_ratio_1h": 1.208,
+      "volume_confirmed_4h": false,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": true,
+      "relative_strength_vs_btc": null,
+      "source_4h": "OKX Spot",
+      "source_1h": "OKX Spot",
+      "closed_4h_at_utc": "2026-12-17T00:00:00+00:00",
+      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+    }
+  ],
   "summary": {
     "scanned": 11,
     "blocked": 0,
-    "new_events": 0,
-    "forming": 0
+    "new_events": 1,
+    "forming": 1
   },
   "limitations": [
     "Levels are prior 20 4h high/low, not multi-touch validated",
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ]
+  ],
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
+  }
 }
