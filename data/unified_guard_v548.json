@@ -1,10 +1,38 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2026-12-17T09:50:57.645108+00:00",
+  "generated_at_utc": "2026-12-17T16:35:41.340681+00:00",
   "coins": {
     "ETH": {
-      "score": 37,
+      "score": 70,
+      "color_band": "blue_70_79",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 0.21
+    },
+    "BNB": {
+      "score": 67,
+      "color_band": "yellow_60_69",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 1.954
+    },
+    "SOL": {
+      "score": 82,
+      "color_band": "green_80_100",
+      "original_tier": "tier_1_priority_watch",
+      "positive_publication_gate": "PASS",
+      "reason_codes": [],
+      "risk_reward": 4.486
+    },
+    "LTC": {
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -13,46 +41,18 @@
       ],
       "risk_reward": null
     },
-    "BNB": {
-      "score": 52,
-      "color_band": "gray_below_60",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 1.089
-    },
-    "SOL": {
-      "score": 47,
-      "color_band": "gray_below_60",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 0.702
-    },
-    "LTC": {
-      "score": 48,
-      "color_band": "gray_below_60",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 1.096
-    },
     "LINK": {
-      "score": 72,
-      "color_band": "blue_70_79",
-      "original_tier": "tier_2_conditional_watch",
-      "positive_publication_gate": "PASS",
-      "reason_codes": [],
-      "risk_reward": 2.882
+      "score": 65,
+      "color_band": "yellow_60_69",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 0.041
     },
     "XRP": {
-      "score": 38,
+      "score": 52,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -62,105 +62,106 @@
       "risk_reward": null
     },
     "AVAX": {
-      "score": 55,
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.445
+      "risk_reward": null
     },
     "SUI": {
-      "score": 52,
-      "color_band": "gray_below_60",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 1.025
-    },
-    "AAVE": {
-      "score": 60,
+      "score": 62,
       "color_band": "yellow_60_69",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.658
+      "risk_reward": 0.439
+    },
+    "AAVE": {
+      "score": 40,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 0.357
     },
     "ZEC": {
-      "score": 70,
+      "score": 77,
       "color_band": "blue_70_79",
       "original_tier": "tier_2_conditional_watch",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "zec_btc_cross_not_verified_okx"
       ],
-      "risk_reward": 3.24
+      "risk_reward": 3.129
     }
   },
   "bands": {
-    "green_80_100": [],
+    "green_80_100": [
+      "SOL"
+    ],
     "blue_70_79": [
-      "LINK",
+      "ETH",
       "ZEC"
     ],
     "yellow_60_69": [
-      "AAVE"
+      "BNB",
+      "LINK",
+      "SUI"
     ],
     "gray_below_60": [
-      "ETH",
-      "BNB",
-      "SOL",
       "LTC",
       "XRP",
       "AVAX",
-      "SUI"
+      "AAVE"
     ],
     "blocked_gray": []
   },
   "eligible_positive_events": [
     {
-      "id": "LINK:4h_closed_breakout:1797480000",
-      "coin": "LINK",
-      "event_type": "4h_closed_breakout",
+      "id": "ETH:4h_resistance_rejection:1797508800",
+      "coin": "ETH",
+      "event_type": "4h_resistance_rejection",
       "status": "technical_event_needs_context",
-      "level_usdt": 7.35,
-      "reference_price_usdt": 7.402,
+      "level_usdt": 1490.27,
+      "reference_price_usdt": 1466.77,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.707,
-      "volume_ratio_4h": 1.643,
-      "volume_ratio_1h": 1.166,
+      "distance_from_level_percent": -1.577,
+      "volume_ratio_4h": 2.621,
+      "volume_ratio_1h": 2.918,
       "volume_confirmed_4h": true,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": true,
-      "relative_strength_vs_btc": null,
+      "relative_strength_vs_btc": true,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-17T08:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-17T16:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     },
     {
-      "id": "LINK:approaching_resistance:1797480000",
-      "coin": "LINK",
-      "event_type": "approaching_resistance",
+      "id": "AAVE:4h_resistance_rejection:1797508800",
+      "coin": "AAVE",
+      "event_type": "4h_resistance_rejection",
       "status": "forming_watch",
-      "level_usdt": 7.35,
-      "reference_price_usdt": 7.402,
+      "level_usdt": 93.63,
+      "reference_price_usdt": 92.79,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.707,
-      "volume_ratio_4h": 1.643,
-      "volume_ratio_1h": 1.166,
-      "volume_confirmed_4h": true,
+      "distance_from_level_percent": -0.897,
+      "volume_ratio_4h": 0.75,
+      "volume_ratio_1h": 0.727,
+      "volume_confirmed_4h": false,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": true,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-17T08:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-17T16:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
@@ -170,9 +171,9 @@
     "Scores are not probabilities or buy authorizations"
   ],
   "summary": {
-    "green": 0,
+    "green": 1,
     "blue": 2,
-    "yellow": 1,
+    "yellow": 3,
     "publishable_new_events": 2
   }
 }
