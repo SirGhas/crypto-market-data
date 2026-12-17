@@ -265,6 +265,11 @@
     "LINK:4h_closed_breakout:1797480000",
     "LINK:approaching_resistance:1797480000",
     "ETH:4h_resistance_rejection:1797508800",
-    "AAVE:4h_resistance_rejection:1797508800"
+    "AAVE:4h_resistance_rejection:1797508800",
+    "ETH:4h_resistance_rejection:1797523200",
+    "SOL:4h_resistance_rejection:1797523200",
+    "LINK:4h_resistance_rejection:1797523200",
+    "AVAX:4h_resistance_rejection:1797523200",
+    "AAVE:4h_resistance_rejection:1797523200"
   ]
 }
