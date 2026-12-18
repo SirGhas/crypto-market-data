@@ -6233,6 +6233,52 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "XRP:4h_resistance_rejection:1797537600": {
+      "event": {
+        "id": "XRP:4h_resistance_rejection:1797537600",
+        "coin": "XRP",
+        "event_type": "4h_resistance_rejection",
+        "status": "technical_event_needs_context",
+        "level_usdt": 0.7835,
+        "reference_price_usdt": 0.7623,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -2.706,
+        "volume_ratio_4h": 1.443,
+        "volume_ratio_1h": 0.717,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-18T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "AAVE:4h_resistance_rejection:1797537600": {
+      "event": {
+        "id": "AAVE:4h_resistance_rejection:1797537600",
+        "coin": "AAVE",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 94.82,
+        "reference_price_usdt": 91.7,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -3.29,
+        "volume_ratio_4h": 0.624,
+        "volume_ratio_1h": 1.578,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-18T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
