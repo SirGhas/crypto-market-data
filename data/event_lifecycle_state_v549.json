@@ -272,6 +272,8 @@
     "AVAX:4h_resistance_rejection:1797523200",
     "AAVE:4h_resistance_rejection:1797523200",
     "XRP:4h_resistance_rejection:1797537600",
-    "AAVE:4h_resistance_rejection:1797537600"
+    "AAVE:4h_resistance_rejection:1797537600",
+    "LINK:4h_closed_breakout:1797595200",
+    "LINK:approaching_resistance:1797595200"
   ]
 }
