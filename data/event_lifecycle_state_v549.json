@@ -274,6 +274,9 @@
     "XRP:4h_resistance_rejection:1797537600",
     "AAVE:4h_resistance_rejection:1797537600",
     "LINK:4h_closed_breakout:1797595200",
-    "LINK:approaching_resistance:1797595200"
+    "LINK:approaching_resistance:1797595200",
+    "ETH:4h_resistance_rejection:1797609600",
+    "BNB:approaching_resistance:1797609600",
+    "LINK:4h_resistance_rejection:1797609600"
   ]
 }

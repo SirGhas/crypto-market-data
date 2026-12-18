@@ -6325,6 +6325,75 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "ETH:4h_resistance_rejection:1797609600": {
+      "event": {
+        "id": "ETH:4h_resistance_rejection:1797609600",
+        "coin": "ETH",
+        "event_type": "4h_resistance_rejection",
+        "status": "technical_event_needs_context",
+        "level_usdt": 1508.4,
+        "reference_price_usdt": 1528.14,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 1.309,
+        "volume_ratio_4h": 1.311,
+        "volume_ratio_1h": 1.881,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-18T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "BNB:approaching_resistance:1797609600": {
+      "event": {
+        "id": "BNB:approaching_resistance:1797609600",
+        "coin": "BNB",
+        "event_type": "approaching_resistance",
+        "status": "forming_watch",
+        "level_usdt": 447.9,
+        "reference_price_usdt": 446.45,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -0.324,
+        "volume_ratio_4h": 0.698,
+        "volume_ratio_1h": 1.366,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-18T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "LINK:4h_resistance_rejection:1797609600": {
+      "event": {
+        "id": "LINK:4h_resistance_rejection:1797609600",
+        "coin": "LINK",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 7.782,
+        "reference_price_usdt": 7.83,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.617,
+        "volume_ratio_4h": 1.065,
+        "volume_ratio_1h": 1.608,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-18T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
