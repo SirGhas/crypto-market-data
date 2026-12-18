@@ -1,16 +1,16 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2026-12-18T00:37:39.553253+00:00",
-  "source_generated_at_utc": "2026-12-18T00:36:57.019937+00:00",
+  "generated_at_utc": "2026-12-18T05:15:30.498249+00:00",
+  "source_generated_at_utc": "2026-12-18T05:14:34.428006+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
       "coin": "BTC",
       "status": "scanned",
       "4h_support": 42511.6,
-      "4h_resistance": 47302.8,
+      "4h_resistance": 47270.9,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.643,
+      "4h_volume_ratio": 0.693,
       "observations": 0
     },
     {
@@ -19,16 +19,16 @@
       "4h_support": 1304.61,
       "4h_resistance": 1508.4,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.806,
+      "4h_volume_ratio": 1.003,
       "observations": 0
     },
     {
       "coin": "BNB",
       "status": "scanned",
       "4h_support": 416.1,
-      "4h_resistance": 450.77,
+      "4h_resistance": 448.69,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 0.614,
+      "4h_volume_ratio": 0.515,
       "observations": 0
     },
     {
@@ -37,7 +37,7 @@
       "4h_support": 52.97,
       "4h_resistance": 58.66,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 1.082,
+      "4h_volume_ratio": 0.929,
       "observations": 0
     },
     {
@@ -46,7 +46,7 @@
       "4h_support": 38.41,
       "4h_resistance": 42.94,
       "relative_strength_vs_btc": false,
-      "4h_volume_ratio": 0.672,
+      "4h_volume_ratio": 0.357,
       "observations": 0
     },
     {
@@ -55,17 +55,17 @@
       "4h_support": 6.712,
       "4h_resistance": 7.676,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.822,
+      "4h_volume_ratio": 0.827,
       "observations": 0
     },
     {
       "coin": "XRP",
       "status": "scanned",
       "4h_support": 0.7153,
-      "4h_resistance": 0.7835,
+      "4h_resistance": 0.7923,
       "relative_strength_vs_btc": true,
-      "4h_volume_ratio": 1.443,
-      "observations": 1
+      "4h_volume_ratio": 0.613,
+      "observations": 0
     },
     {
       "coin": "AVAX",
@@ -73,93 +73,48 @@
       "4h_support": 5.417,
       "4h_resistance": 6.078,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.55,
+      "4h_volume_ratio": 0.598,
       "observations": 0
     },
     {
       "coin": "SUI",
       "status": "scanned",
       "4h_support": 0.5129,
-      "4h_resistance": 0.5839,
+      "4h_resistance": 0.5826,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 1.124,
+      "4h_volume_ratio": 0.843,
       "observations": 0
     },
     {
       "coin": "AAVE",
       "status": "scanned",
       "4h_support": 83.18,
-      "4h_resistance": 94.82,
+      "4h_resistance": 94.92,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.624,
-      "observations": 1
+      "4h_volume_ratio": 0.598,
+      "observations": 0
     },
     {
       "coin": "ZEC",
       "status": "scanned",
       "4h_support": 592.11,
-      "4h_resistance": 712.73,
+      "4h_resistance": 708.23,
       "relative_strength_vs_btc": null,
-      "4h_volume_ratio": 0.861,
+      "4h_volume_ratio": 0.857,
       "observations": 0
     }
   ],
-  "new_events": [
-    {
-      "id": "XRP:4h_resistance_rejection:1797537600",
-      "coin": "XRP",
-      "event_type": "4h_resistance_rejection",
-      "status": "technical_event_needs_context",
-      "level_usdt": 0.7835,
-      "reference_price_usdt": 0.7623,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -2.706,
-      "volume_ratio_4h": 1.443,
-      "volume_ratio_1h": 0.717,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": true,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-18T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "AAVE:4h_resistance_rejection:1797537600",
-      "coin": "AAVE",
-      "event_type": "4h_resistance_rejection",
-      "status": "forming_watch",
-      "level_usdt": 94.82,
-      "reference_price_usdt": 91.7,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -3.29,
-      "volume_ratio_4h": 0.624,
-      "volume_ratio_1h": 1.578,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": true,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-18T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    }
-  ],
+  "new_events": [],
   "summary": {
     "scanned": 11,
     "blocked": 0,
-    "new_events": 2,
-    "forming": 1
+    "new_events": 0,
+    "forming": 0
   },
   "limitations": [
     "Levels are prior 20 4h high/low, not multi-touch validated",
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ],
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
-  }
+  ]
 }
