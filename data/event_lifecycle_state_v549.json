@@ -284,6 +284,14 @@
     "SUI:4h_resistance_rejection:1797624000",
     "XRP:4h_resistance_rejection:1797638400",
     "AAVE:4h_resistance_rejection:1797638400",
-    "ZEC:4h_resistance_rejection:1797638400"
+    "ZEC:4h_resistance_rejection:1797638400",
+    "BTC:4h_resistance_rejection:1797667200",
+    "ETH:4h_resistance_rejection:1797667200",
+    "BNB:4h_resistance_rejection:1797667200",
+    "SOL:4h_resistance_rejection:1797667200",
+    "LTC:4h_resistance_rejection:1797667200",
+    "XRP:4h_resistance_rejection:1797667200",
+    "AVAX:4h_resistance_rejection:1797667200",
+    "SUI:4h_resistance_rejection:1797667200"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 53,
-  "generated_at_utc": "2026-12-19T07:55:45.649582+00:00",
-  "source_generated_at_utc": "2026-12-19T07:54:49.884616+00:00",
+  "generated_at_utc": "2026-12-19T14:12:01.615190+00:00",
+  "source_generated_at_utc": "2026-12-19T14:11:04.699929+00:00",
   "mode": "two_tier_research_only_no_orders_no_push_notifications",
   "weights": {
     "static_levels": 30,
@@ -16,16 +16,16 @@
   "tier_2_top_three": [],
   "closest_three_below_threshold_not_buy_signals": [
     {
-      "coin": "SOL",
+      "coin": "ZEC",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 54,
       "score_components": {
         "static_levels": 30,
-        "volume": 10,
+        "volume": 5,
         "trend_4h": 5,
-        "risk_reward": 0,
-        "relative_btc": 5,
-        "lower_timeframes": 5,
+        "risk_reward": 12,
+        "relative_btc": 0,
+        "lower_timeframes": 2,
         "btc_and_dominance": 0
       },
       "weights": {
@@ -37,27 +37,27 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 60.12,
+      "reference_price_usdt": 669.77,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
-        "support": 58.64,
+        "support": 593.67,
         "support_touches": 2,
-        "resistance": 63.0766666667,
-        "resistance_touches": 3
+        "resistance": 863.65,
+        "resistance_touches": 2
       },
       "provisional_20x4h_bounds_not_validated": {
-        "support": 52.97,
-        "resistance": 58.66
+        "support": 592.11,
+        "resistance": 694.76
       },
-      "risk_reward_validated_levels": 1.998,
-      "relative_volume_1h": 0.334,
-      "relative_volume_4h": 2.376,
-      "relative_strength_btc": true,
+      "risk_reward_validated_levels": 2.548,
+      "relative_volume_1h": 0.829,
+      "relative_volume_4h": 0.332,
+      "relative_strength_btc": null,
       "reasons": [
         "volume_below_first_tier_minimum",
-        "dominance_trend_unverified",
-        "risk_reward_below_2"
+        "btc_cross_missing_or_stale",
+        "dominance_trend_unverified"
       ],
       "sources": {
         "4h": "OKX Spot",
@@ -69,10 +69,10 @@
     {
       "coin": "BNB",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 53,
       "score_components": {
         "static_levels": 30,
-        "volume": 10,
+        "volume": 8,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -88,9 +88,9 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 454.59,
+      "reference_price_usdt": 455.26,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 445.4633333333,
         "support_touches": 3,
@@ -99,11 +99,11 @@
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 416.1,
-        "resistance": 448.27
+        "resistance": 457.49
       },
-      "risk_reward_validated_levels": 1.454,
-      "relative_volume_1h": 0.636,
-      "relative_volume_4h": 2.932,
+      "risk_reward_validated_levels": 1.286,
+      "relative_volume_1h": 0.833,
+      "relative_volume_4h": 0.838,
       "relative_strength_btc": true,
       "reasons": [
         "volume_below_first_tier_minimum",
@@ -118,12 +118,12 @@
       "notes": "Heuristic static pivots, not verified order book; excludes fees/slippage. No trade instruction."
     },
     {
-      "coin": "ETH",
+      "coin": "SOL",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 48,
       "score_components": {
-        "static_levels": 15,
-        "volume": 25,
+        "static_levels": 30,
+        "volume": 3,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -139,25 +139,27 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 1566.01,
+      "reference_price_usdt": 60.29,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
-        "support": 1444.94,
-        "support_touches": 2
+        "support": 58.64,
+        "support_touches": 2,
+        "resistance": 63.0766666667,
+        "resistance_touches": 3
       },
       "provisional_20x4h_bounds_not_validated": {
-        "support": 1304.61,
-        "resistance": 1540.0
+        "support": 52.97,
+        "resistance": 60.55
       },
-      "risk_reward_validated_levels": null,
-      "relative_volume_1h": 2.164,
-      "relative_volume_4h": 1.582,
+      "risk_reward_validated_levels": 1.689,
+      "relative_volume_1h": 0.609,
+      "relative_volume_4h": 0.896,
       "relative_strength_btc": true,
       "reasons": [
-        "validated_multitouch_support_or_resistance_missing",
+        "volume_below_first_tier_minimum",
         "dominance_trend_unverified",
-        "risk_reward_not_valid_without_both_validated_levels"
+        "risk_reward_below_2"
       ],
       "sources": {
         "4h": "OKX Spot",
@@ -171,10 +173,10 @@
     {
       "coin": "ETH",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 33,
       "score_components": {
         "static_levels": 15,
-        "volume": 25,
+        "volume": 3,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -190,23 +192,24 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 1566.01,
+      "reference_price_usdt": 1563.28,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 1444.94,
         "support_touches": 2
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 1304.61,
-        "resistance": 1540.0
+        "resistance": 1582.46
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 2.164,
-      "relative_volume_4h": 1.582,
+      "relative_volume_1h": 0.323,
+      "relative_volume_4h": 0.86,
       "relative_strength_btc": true,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
+        "volume_below_first_tier_minimum",
         "dominance_trend_unverified",
         "risk_reward_not_valid_without_both_validated_levels"
       ],
@@ -220,10 +223,10 @@
     {
       "coin": "BNB",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 53,
       "score_components": {
         "static_levels": 30,
-        "volume": 10,
+        "volume": 8,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -239,9 +242,9 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 454.59,
+      "reference_price_usdt": 455.26,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 445.4633333333,
         "support_touches": 3,
@@ -250,11 +253,11 @@
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 416.1,
-        "resistance": 448.27
+        "resistance": 457.49
       },
-      "risk_reward_validated_levels": 1.454,
-      "relative_volume_1h": 0.636,
-      "relative_volume_4h": 2.932,
+      "risk_reward_validated_levels": 1.286,
+      "relative_volume_1h": 0.833,
+      "relative_volume_4h": 0.838,
       "relative_strength_btc": true,
       "reasons": [
         "volume_below_first_tier_minimum",
@@ -271,10 +274,10 @@
     {
       "coin": "SOL",
       "tier": "below_threshold_watch_only",
-      "score": 55,
+      "score": 48,
       "score_components": {
         "static_levels": 30,
-        "volume": 10,
+        "volume": 3,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -290,9 +293,9 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 60.12,
+      "reference_price_usdt": 60.29,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 58.64,
         "support_touches": 2,
@@ -301,11 +304,11 @@
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 52.97,
-        "resistance": 58.66
+        "resistance": 60.55
       },
-      "risk_reward_validated_levels": 1.998,
-      "relative_volume_1h": 0.334,
-      "relative_volume_4h": 2.376,
+      "risk_reward_validated_levels": 1.689,
+      "relative_volume_1h": 0.609,
+      "relative_volume_4h": 0.896,
       "relative_strength_btc": true,
       "reasons": [
         "volume_below_first_tier_minimum",
@@ -322,10 +325,10 @@
     {
       "coin": "LTC",
       "tier": "below_threshold_watch_only",
-      "score": 53,
+      "score": 46,
       "score_components": {
         "static_levels": 15,
-        "volume": 18,
+        "volume": 11,
         "trend_4h": 15,
         "risk_reward": 0,
         "relative_btc": 0,
@@ -341,23 +344,24 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 43.41,
+      "reference_price_usdt": 43.33,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 39.9,
         "support_touches": 2
       },
       "provisional_20x4h_bounds_not_validated": {
-        "support": 39.04,
-        "resistance": 42.94
+        "support": 39.69,
+        "resistance": 43.49
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 1.397,
-      "relative_volume_4h": 0.844,
+      "relative_volume_1h": 0.832,
+      "relative_volume_4h": 1.118,
       "relative_strength_btc": false,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
+        "volume_below_first_tier_minimum",
         "dominance_trend_unverified",
         "risk_reward_not_valid_without_both_validated_levels"
       ],
@@ -371,10 +375,10 @@
     {
       "coin": "LINK",
       "tier": "below_threshold_watch_only",
-      "score": 35,
+      "score": 30,
       "score_components": {
         "static_levels": 15,
-        "volume": 10,
+        "volume": 5,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 0,
@@ -390,20 +394,20 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 7.974,
+      "reference_price_usdt": 8.021,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 7.3753333333,
         "support_touches": 3
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 6.712,
-        "resistance": 7.867
+        "resistance": 8.089
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 0.706,
-      "relative_volume_4h": 1.618,
+      "relative_volume_1h": 0.877,
+      "relative_volume_4h": 0.701,
       "relative_strength_btc": null,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
@@ -422,10 +426,10 @@
     {
       "coin": "XRP",
       "tier": "below_threshold_watch_only",
-      "score": 40,
+      "score": 35,
       "score_components": {
         "static_levels": 15,
-        "volume": 10,
+        "volume": 5,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 5,
@@ -441,20 +445,20 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 0.7942,
+      "reference_price_usdt": 0.7947,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 0.77635,
         "support_touches": 4
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 0.7153,
-        "resistance": 0.7923
+        "resistance": 0.8009
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 0.401,
-      "relative_volume_4h": 1.854,
+      "relative_volume_1h": 0.989,
+      "relative_volume_4h": 0.752,
       "relative_strength_btc": true,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
@@ -474,10 +478,10 @@
     {
       "coin": "AVAX",
       "tier": "below_threshold_watch_only",
-      "score": 50,
+      "score": 28,
       "score_components": {
         "static_levels": 15,
-        "volume": 25,
+        "volume": 3,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 0,
@@ -493,23 +497,24 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 6.157,
+      "reference_price_usdt": 6.154,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 5.812,
         "support_touches": 2
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 5.448,
-        "resistance": 6.103
+        "resistance": 6.198
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 2.375,
-      "relative_volume_4h": 1.459,
+      "relative_volume_1h": 0.179,
+      "relative_volume_4h": 0.963,
       "relative_strength_btc": null,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
+        "volume_below_first_tier_minimum",
         "btc_cross_missing_or_stale",
         "dominance_trend_unverified",
         "risk_reward_not_valid_without_both_validated_levels"
@@ -524,10 +529,10 @@
     {
       "coin": "SUI",
       "tier": "below_threshold_watch_only",
-      "score": 35,
+      "score": 28,
       "score_components": {
         "static_levels": 15,
-        "volume": 10,
+        "volume": 3,
         "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 0,
@@ -543,20 +548,20 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 0.6132,
+      "reference_price_usdt": 0.6128,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 0.57592,
         "support_touches": 5
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 0.5129,
-        "resistance": 0.5962
+        "resistance": 0.6186
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 0.664,
-      "relative_volume_4h": 1.758,
+      "relative_volume_1h": 0.598,
+      "relative_volume_4h": 0.996,
       "relative_strength_btc": null,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
@@ -575,11 +580,11 @@
     {
       "coin": "AAVE",
       "tier": "below_threshold_watch_only",
-      "score": 45,
+      "score": 25,
       "score_components": {
         "static_levels": 15,
-        "volume": 10,
-        "trend_4h": 15,
+        "volume": 0,
+        "trend_4h": 5,
         "risk_reward": 0,
         "relative_btc": 0,
         "lower_timeframes": 5,
@@ -594,20 +599,20 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 96.39,
+      "reference_price_usdt": 96.06,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 91.14,
         "support_touches": 2
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 83.18,
-        "resistance": 97.58
+        "resistance": 100.0
       },
       "risk_reward_validated_levels": null,
-      "relative_volume_1h": 0.782,
-      "relative_volume_4h": 2.587,
+      "relative_volume_1h": 0.173,
+      "relative_volume_4h": 0.764,
       "relative_strength_btc": null,
       "reasons": [
         "validated_multitouch_support_or_resistance_missing",
@@ -626,12 +631,12 @@
     {
       "coin": "ZEC",
       "tier": "below_threshold_watch_only",
-      "score": 48,
+      "score": 54,
       "score_components": {
         "static_levels": 30,
-        "volume": 3,
+        "volume": 5,
         "trend_4h": 5,
-        "risk_reward": 8,
+        "risk_reward": 12,
         "relative_btc": 0,
         "lower_timeframes": 2,
         "btc_and_dominance": 0
@@ -645,9 +650,9 @@
         "lower_timeframes": 5,
         "btc_and_dominance": 5
       },
-      "reference_price_usdt": 683.38,
+      "reference_price_usdt": 669.77,
       "reference_price_kind": "last_closed_1h_not_live",
-      "closed_1h_at_utc": "2026-12-19T07:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-19T14:00:00+00:00",
       "static_levels": {
         "support": 593.67,
         "support_touches": 2,
@@ -656,11 +661,11 @@
       },
       "provisional_20x4h_bounds_not_validated": {
         "support": 592.11,
-        "resistance": 690.07
+        "resistance": 694.76
       },
-      "risk_reward_validated_levels": 2.009,
-      "relative_volume_1h": 0.287,
-      "relative_volume_4h": 0.867,
+      "risk_reward_validated_levels": 2.548,
+      "relative_volume_1h": 0.829,
+      "relative_volume_4h": 0.332,
       "relative_strength_btc": null,
       "reasons": [
         "volume_below_first_tier_minimum",
