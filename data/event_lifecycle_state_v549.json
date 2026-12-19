@@ -277,6 +277,10 @@
     "LINK:approaching_resistance:1797595200",
     "ETH:4h_resistance_rejection:1797609600",
     "BNB:approaching_resistance:1797609600",
-    "LINK:4h_resistance_rejection:1797609600"
+    "LINK:4h_resistance_rejection:1797609600",
+    "BNB:4h_resistance_rejection:1797624000",
+    "LINK:4h_resistance_rejection:1797624000",
+    "AVAX:4h_resistance_rejection:1797624000",
+    "SUI:4h_resistance_rejection:1797624000"
   ]
 }

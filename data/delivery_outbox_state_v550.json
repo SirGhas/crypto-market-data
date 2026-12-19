@@ -6394,6 +6394,98 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "BNB:4h_resistance_rejection:1797624000": {
+      "event": {
+        "id": "BNB:4h_resistance_rejection:1797624000",
+        "coin": "BNB",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 447.9,
+        "reference_price_usdt": 452.27,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.976,
+        "volume_ratio_4h": 0.696,
+        "volume_ratio_1h": 3.414,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "LINK:4h_resistance_rejection:1797624000": {
+      "event": {
+        "id": "LINK:4h_resistance_rejection:1797624000",
+        "coin": "LINK",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 7.845,
+        "reference_price_usdt": 8.043,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 2.524,
+        "volume_ratio_4h": 0.922,
+        "volume_ratio_1h": 2.114,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "AVAX:4h_resistance_rejection:1797624000": {
+      "event": {
+        "id": "AVAX:4h_resistance_rejection:1797624000",
+        "coin": "AVAX",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 6.078,
+        "reference_price_usdt": 6.159,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 1.333,
+        "volume_ratio_4h": 1.047,
+        "volume_ratio_1h": 2.127,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "SUI:4h_resistance_rejection:1797624000": {
+      "event": {
+        "id": "SUI:4h_resistance_rejection:1797624000",
+        "coin": "SUI",
+        "event_type": "4h_resistance_rejection",
+        "status": "forming_watch",
+        "level_usdt": 0.5909,
+        "reference_price_usdt": 0.6089,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 3.046,
+        "volume_ratio_4h": 1.072,
+        "volume_ratio_1h": 2.546,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
