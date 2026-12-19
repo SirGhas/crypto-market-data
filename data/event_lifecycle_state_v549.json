@@ -281,6 +281,9 @@
     "BNB:4h_resistance_rejection:1797624000",
     "LINK:4h_resistance_rejection:1797624000",
     "AVAX:4h_resistance_rejection:1797624000",
-    "SUI:4h_resistance_rejection:1797624000"
+    "SUI:4h_resistance_rejection:1797624000",
+    "XRP:4h_resistance_rejection:1797638400",
+    "AAVE:4h_resistance_rejection:1797638400",
+    "ZEC:4h_resistance_rejection:1797638400"
   ]
 }

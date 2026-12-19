@@ -1,134 +1,156 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-19T02:11:21.257813+00:00",
+  "generated_at_utc": "2026-12-19T07:55:45.781983+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "BNB:4h_resistance_rejection:1797624000",
-      "coin": "BNB",
+      "id": "XRP:4h_resistance_rejection:1797638400",
+      "coin": "XRP",
       "event_type": "4h_resistance_rejection",
-      "status": "forming_watch",
-      "level_usdt": 447.9,
-      "reference_price_usdt": 452.27,
+      "status": "technical_event_needs_context",
+      "level_usdt": 0.7923,
+      "reference_price_usdt": 0.7942,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.976,
-      "volume_ratio_4h": 0.696,
-      "volume_ratio_1h": 3.414,
-      "volume_confirmed_4h": false,
+      "distance_from_level_percent": 0.24,
+      "volume_ratio_4h": 1.854,
+      "volume_ratio_1h": 0.401,
+      "volume_confirmed_4h": true,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": true,
       "relative_strength_vs_btc": true,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-19T04:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     },
     {
-      "id": "LINK:4h_resistance_rejection:1797624000",
-      "coin": "LINK",
+      "id": "AAVE:4h_resistance_rejection:1797638400",
+      "coin": "AAVE",
       "event_type": "4h_resistance_rejection",
-      "status": "forming_watch",
-      "level_usdt": 7.845,
-      "reference_price_usdt": 8.043,
+      "status": "technical_event_needs_context",
+      "level_usdt": 97.58,
+      "reference_price_usdt": 96.39,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 2.524,
-      "volume_ratio_4h": 0.922,
-      "volume_ratio_1h": 2.114,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
+      "distance_from_level_percent": -1.22,
+      "volume_ratio_4h": 2.587,
+      "volume_ratio_1h": 0.782,
+      "volume_confirmed_4h": true,
+      "trend_4h_above_sma233": true,
       "lower_tf_confirmed": true,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-19T04:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     },
     {
-      "id": "AVAX:4h_resistance_rejection:1797624000",
-      "coin": "AVAX",
+      "id": "ZEC:4h_resistance_rejection:1797638400",
+      "coin": "ZEC",
       "event_type": "4h_resistance_rejection",
       "status": "forming_watch",
-      "level_usdt": 6.078,
-      "reference_price_usdt": 6.159,
+      "level_usdt": 690.07,
+      "reference_price_usdt": 683.38,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.333,
-      "volume_ratio_4h": 1.047,
-      "volume_ratio_1h": 2.127,
+      "distance_from_level_percent": -0.969,
+      "volume_ratio_4h": 0.867,
+      "volume_ratio_1h": 0.287,
       "volume_confirmed_4h": false,
       "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": true,
+      "lower_tf_confirmed": false,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "SUI:4h_resistance_rejection:1797624000",
-      "coin": "SUI",
-      "event_type": "4h_resistance_rejection",
-      "status": "forming_watch",
-      "level_usdt": 0.5909,
-      "reference_price_usdt": 0.6089,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 3.046,
-      "volume_ratio_4h": 1.072,
-      "volume_ratio_1h": 2.546,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": true,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-19T00:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-19T04:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "BTC:approaching_resistance:1797624000",
+      "id": "BTC:4h_closed_breakout:1797638400",
+      "coin": "BTC",
+      "event_type": "4h_closed_breakout",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "BTC:approaching_resistance:1797638400",
       "coin": "BTC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "ETH:4h_closed_breakout:1797624000",
+      "id": "ETH:4h_closed_breakout:1797638400",
       "coin": "ETH",
       "event_type": "4h_closed_breakout",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "BNB:approaching_resistance:1797624000",
+      "id": "BNB:4h_closed_breakout:1797638400",
+      "coin": "BNB",
+      "event_type": "4h_closed_breakout",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "BNB:approaching_resistance:1797638400",
       "coin": "BNB",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "LTC:approaching_resistance:1797624000",
+      "id": "SOL:4h_closed_breakout:1797638400",
+      "coin": "SOL",
+      "event_type": "4h_closed_breakout",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "LTC:approaching_resistance:1797638400",
       "coin": "LTC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "XRP:approaching_resistance:1797624000",
+      "id": "LINK:4h_closed_breakout:1797638400",
+      "coin": "LINK",
+      "event_type": "4h_closed_breakout",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "LINK:approaching_resistance:1797638400",
+      "coin": "LINK",
+      "event_type": "approaching_resistance",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "XRP:approaching_resistance:1797638400",
       "coin": "XRP",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AVAX:approaching_resistance:1797624000",
+      "id": "AVAX:4h_closed_breakout:1797638400",
+      "coin": "AVAX",
+      "event_type": "4h_closed_breakout",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "AVAX:approaching_resistance:1797638400",
       "coin": "AVAX",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AAVE:4h_closed_breakout:1797624000",
-      "coin": "AAVE",
+      "id": "SUI:4h_closed_breakout:1797638400",
+      "coin": "SUI",
       "event_type": "4h_closed_breakout",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "ZEC:approaching_resistance:1797624000",
+      "id": "AAVE:approaching_resistance:1797638400",
+      "coin": "AAVE",
+      "event_type": "approaching_resistance",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "ZEC:approaching_resistance:1797638400",
       "coin": "ZEC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
@@ -137,8 +159,8 @@
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 4,
-    "pending_unconfirmed": 8
+    "new_publishable_events": 3,
+    "pending_unconfirmed": 15
   },
   "limitations": [
     "No external notification transport configured",
