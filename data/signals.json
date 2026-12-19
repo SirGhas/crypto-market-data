@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-18T22:47:34.612245+00:00",
-  "source_generated_at_utc": "2026-12-18T22:47:04.003608+00:00",
+  "generated_at_utc": "2026-12-19T01:15:16.684267+00:00",
+  "source_generated_at_utc": "2026-12-19T01:14:47.296571+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 53.076304,
-      "USDT.D": 9.883877
+      "BTC.D": 53.205337,
+      "USDT.D": 9.713527
     },
-    "historical_samples": 388,
+    "historical_samples": 389,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -18,7 +18,8 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233"
+        "4h_below_sma233",
+        "invalid_or_wide_stop"
       ]
     },
     {
@@ -27,6 +28,7 @@
       "reasons": [
         "btc_4h_below_sma233",
         "4h_below_sma233",
+        "no_closed_1h_breakout",
         "insufficient_real_usd_volume"
       ]
     },
@@ -43,7 +45,8 @@
       "coin": "LTC",
       "status": "rejected",
       "reasons": [
-        "btc_4h_below_sma233"
+        "btc_4h_below_sma233",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -51,8 +54,7 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233",
-        "no_closed_1h_breakout"
+        "4h_below_sma233"
       ]
     },
     {
@@ -60,7 +62,9 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233"
+        "4h_below_sma233",
+        "no_closed_1h_breakout",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -76,8 +80,7 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233",
-        "insufficient_real_usd_volume"
+        "4h_below_sma233"
       ]
     },
     {
@@ -85,7 +88,8 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233"
+        "4h_below_sma233",
+        "invalid_or_wide_stop"
       ]
     }
   ],
@@ -94,9 +98,5 @@
     "new_events": 0,
     "blocked": 0,
     "rejected": 9
-  },
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
   }
 }
