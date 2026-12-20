@@ -295,6 +295,8 @@
     "SUI:4h_resistance_rejection:1797667200",
     "SOL:4h_resistance_rejection:1797681600",
     "LTC:4h_resistance_rejection:1797696000",
-    "LTC:4h_resistance_rejection:1797710400"
+    "LTC:4h_resistance_rejection:1797710400",
+    "SOL:4h_resistance_rejection:1797768000",
+    "ZEC:4h_resistance_rejection:1797768000"
   ]
 }
