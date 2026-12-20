@@ -1,69 +1,63 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-19T22:09:38.274034+00:00",
+  "generated_at_utc": "2026-12-20T00:58:47.862193+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "LTC:4h_resistance_rejection:1797696000",
+      "id": "LTC:4h_resistance_rejection:1797710400",
       "coin": "LTC",
       "event_type": "4h_resistance_rejection",
       "status": "forming_watch",
-      "level_usdt": 43.86,
-      "reference_price_usdt": 43.82,
+      "level_usdt": 43.87,
+      "reference_price_usdt": 43.86,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.091,
-      "volume_ratio_4h": 0.848,
-      "volume_ratio_1h": 0.856,
+      "distance_from_level_percent": -0.023,
+      "volume_ratio_4h": 0.731,
+      "volume_ratio_1h": 0.348,
       "volume_confirmed_4h": false,
       "trend_4h_above_sma233": true,
       "lower_tf_confirmed": true,
       "relative_strength_vs_btc": false,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-19T20:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-20T00:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "BTC:approaching_resistance:1797696000",
+      "id": "BTC:approaching_resistance:1797710400",
       "coin": "BTC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "BNB:approaching_resistance:1797696000",
+      "id": "BNB:approaching_resistance:1797710400",
       "coin": "BNB",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "SOL:approaching_resistance:1797696000",
+      "id": "SOL:approaching_resistance:1797710400",
       "coin": "SOL",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "LTC:approaching_resistance:1797696000",
+      "id": "LTC:approaching_resistance:1797710400",
       "coin": "LTC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "XRP:approaching_resistance:1797696000",
+      "id": "XRP:approaching_resistance:1797710400",
       "coin": "XRP",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AVAX:approaching_resistance:1797696000",
+      "id": "AVAX:approaching_resistance:1797710400",
       "coin": "AVAX",
-      "event_type": "approaching_resistance",
-      "reason": "positive_publication_gate_not_passed"
-    },
-    {
-      "id": "ZEC:approaching_resistance:1797696000",
-      "coin": "ZEC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     }
@@ -72,7 +66,7 @@
     "scanned_coins": 11,
     "blocked_scans": 0,
     "new_publishable_events": 1,
-    "pending_unconfirmed": 7
+    "pending_unconfirmed": 6
   },
   "limitations": [
     "No external notification transport configured",
