@@ -3,26 +3,29 @@
   "status": "BLOCK",
   "reason_codes": [
     "5m:thin_market_nonzero_frequency",
+    "5m:last_closed_candle_zero_volume",
     "15m:thin_market_nonzero_frequency",
-    "15m:last_closed_candle_zero_volume"
+    "15m:last_closed_candle_zero_volume",
+    "1h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797790500",
-      "last_closed_age_seconds": 221.4,
+      "last_candle_id": "1797804900",
+      "last_closed_age_seconds": 285.0,
       "nonzero_fraction": 0.206,
-      "relative_volume": 3.6525,
+      "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
-        "thin_market_nonzero_frequency"
+        "thin_market_nonzero_frequency",
+        "last_closed_candle_zero_volume"
       ]
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797789600",
-      "last_closed_age_seconds": 521.4,
-      "nonzero_fraction": 0.5193,
+      "last_candle_id": "1797804000",
+      "last_closed_age_seconds": 585.0,
+      "nonzero_fraction": 0.5236,
       "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
@@ -32,19 +35,21 @@
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797786000",
-      "last_closed_age_seconds": 1421.4,
+      "last_candle_id": "1797800400",
+      "last_closed_age_seconds": 1485.0,
       "nonzero_fraction": 0.9356,
-      "relative_volume": 6.4278,
-      "status": "PASS",
-      "reasons": []
+      "relative_volume": 0.4708,
+      "status": "BLOCK",
+      "reasons": [
+        "relative_volume_not_confirmed"
+      ]
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797768000",
-      "last_closed_age_seconds": 8621.4,
+      "last_candle_id": "1797782400",
+      "last_closed_age_seconds": 8685.0,
       "nonzero_fraction": 1.0,
-      "relative_volume": 9.5504,
+      "relative_volume": 3.4215,
       "status": "PASS",
       "reasons": []
     }
@@ -55,6 +60,6 @@
     "minimum_relative_volume_1h_4h": 1.3
   },
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-20T18:23:41.427380+00:00",
+  "generated_at_utc": "2026-12-20T22:24:45.023363+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }
