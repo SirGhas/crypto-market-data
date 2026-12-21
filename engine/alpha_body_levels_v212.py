@@ -2,6 +2,7 @@
 Research only; no trading authorization. Distinguish candidates from validated levels.
 """
 from decimal import Decimal as D, InvalidOperation
+from engine.alpha_body_levels_v168 import parse
 from engine.alpha_risk_v15 import atr14
 from statistics import median
 
@@ -16,30 +17,9 @@ def number(v):
 
 def fmt(v):return format(v.quantize(D('.00000001')).normalize(),'f')
 
-def parse(rows,tf,now):
-    interval=TIMEFRAMES[tf][1]; out=[];seen=set()
-    for r in rows:
-        if len(r)<9 or str(r[8])!='1':continue
-        t=int(r[0])//1000
-        if t in seen:raise ValueError('DUPLICATE_CLOSED_CANDLE')
-        seen.add(t)
-        o,h,l,c,v=[number(r[i]) for i in (1,2,3,4,5)]
-        if any(x is None for x in (o,h,l,c,v)) or min(o,h,l,c)<=0 or v<0 or h<max(o,c,l) or l>min(o,c,h):
-            raise ValueError('INVALID_OHLCV')
-        if t%interval or t+interval>now:raise ValueError('INVALID_CLOSED_CANDLE_TIME')
-        out.append((t,o,h,l,c,v))
-    out.sort()
-    if len(out)<60 or any(b[0]-a[0]!=interval for a,b in zip(out,out[1:])):
-        raise ValueError('GAPPED_HISTORY')
-    return out
-
 def extract(tf,bars):
     if len(bars)<60:raise ValueError('INSUFFICIENT_HISTORY')
     closes=[x[4] for x in bars]; last=closes[-1]
-    tr=[]
-    for i,b in enumerate(bars):
-        prev=bars[i-1][4] if i else b[4]
-        tr.append(max(b[2]-b[3],abs(b[2]-prev),abs(b[3]-prev)))
     atr=atr14([b[:5] for b in bars])
     tol=max(last*D('0.0005'),atr*D('0.15'))
     # Body extremes (not wicks) produce candidate pivot prices.

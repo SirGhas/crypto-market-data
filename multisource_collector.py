@@ -1,6 +1,7 @@
 """Public spot OHLCV: OKX primary; controlled Gate.io BTC-pair fallback.
 No Binance. No synthetic OHLCV. Existing Bybit fallback retained for other feeds.
 """
+import math
 import datetime as dt, json, time, urllib.request, urllib.parse
 from pathlib import Path
 COINS=('BTC','ETH','BNB','SOL','LTC','LINK','XRP','AVAX','SUI','AAVE','ZEC')
@@ -55,14 +56,24 @@ def validate(rows,frame,now):
     clean={}
     for a in rows:
         if a['t']+seconds>now-2 or a.get('confirmed',True) is False: continue
-        if not (a['l']>0 and a['l']<=min(a['o'],a['c'])<=max(a['o'],a['c'])<=a['h'] and a['v']>=0): continue
+        if type(a['t']) is not int or a['t'] % seconds:
+            raise ValueError('gap_or_unaligned_timestamp')
+        if not all(math.isfinite(a[k]) for k in ('o', 'h', 'l', 'c', 'v')):
+            raise ValueError('nonfinite_closed_candle')
+        if not (a['l']>0 and a['l']<=min(a['o'],a['c'])<=max(a['o'],a['c'])<=a['h'] and a['v']>=0): raise ValueError('invalid_closed_candle')
+        if a['t'] in clean and clean[a['t']] != a:
+            raise ValueError('conflicting_closed_candle')
         clean[a['t']]=a
     candles=[clean[k] for k in sorted(clean)]
     if len(candles)<233: raise ValueError('insufficient_closed_candles:'+str(len(candles)))
     if any(b['t']-a['t']!=seconds for a,b in zip(candles[-233:],candles[-232:])):
         raise ValueError('gap_in_last_233_candles')
     if now-(candles[-1]['t']+seconds)>seconds+180: raise ValueError('stale_closed_candle')
-    return candles[-250:]
+    # Earlier gaps must not enter longer lookbacks as consecutive observations.
+    start = len(candles) - 233
+    while start > 0 and len(candles) - start < 250 and candles[start]['t'] - candles[start-1]['t'] == seconds:
+        start -= 1
+    return candles[start:]
 
 def collect_silver_price_only():
     from engine.phemex_slvon_probe import probe

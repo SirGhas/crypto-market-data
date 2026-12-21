@@ -1,6 +1,7 @@
 """Event-only watchlist report. No buy orders, no notification transport."""
 import datetime as dt,json,math
 from pathlib import Path
+from engine.price_history import has_history
 ROOT=Path('data')
 def read(name,default):
     try:return json.loads((ROOT/name).read_text(encoding='utf-8'))
@@ -12,6 +13,9 @@ def analyze(coin,pairs,now):
     if any(frames.get(f,{}).get('status')!='available' for f in need):return {'coin':coin,'status':'blocked','reason':'missing_Binance_closed_candles'}
     h4=frames['4h']['candles'];h1=frames['1h']['candles'];m15=frames['15m']['candles']
     if any(not x for x in (h4,h1,m15)):return {'coin':coin,'status':'blocked','reason':'empty_candles'}
+    if not all(has_history(rows, step, count, 'start_ms') for rows, step, count in
+               ((h4, 14400000, 233), (h1, 3600000, 21))):
+        return {'coin': coin, 'status': 'blocked', 'reason': 'insufficient_contiguous_history'}
     # Binance close_ms is the last millisecond of a closed candle.
     if any(now-a[-1]['close_ms']>max_age for a,max_age in ((h4,5*3600000),(h1,2*3600000),(m15,3600000))):return {'coin':coin,'status':'blocked','reason':'stale_closed_candles'}
     price=p.get('last_trade_price');live_ok=price is not None and now-dt.datetime.fromisoformat(p['last_trade_price_time_utc']).timestamp()*1000<30*60000
@@ -25,7 +29,7 @@ def analyze(coin,pairs,now):
     # Previous closed candle levels, never including the breakout candle.
     prior1=h1[-21:-1];breakout=bool(prior1 and h1[-1]['close']>max(x['high'] for x in prior1))
     cross=pairs.get(coin+'BTC',{}).get('frames',{}).get('4h',{})
-    cross_ok=cross.get('status')=='available' and len(cross.get('candles',[]))>=233
+    cross_ok=cross.get('status')=='available' and has_history(cross.get('candles'), 14400000, 233, 'start_ms')
     relative_positive=(cross['candles'][-1]['close']>sum(x['close'] for x in cross['candles'][-233:])/233) if cross_ok else None
     stop=support;target=resistance;risk=price-stop;reward=target-price
     rr=reward/risk if risk>0 and reward>0 else None

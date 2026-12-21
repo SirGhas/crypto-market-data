@@ -31,7 +31,9 @@ def find_spot_product(payload):
     if len(matches) != 1:
         raise ValueError("SLVON_SPOT_PRODUCT_NOT_UNAMBIGUOUS")
     product = matches[0]
-    if str(product.get("status", "Listed")).lower() in ("delisted", "disabled", "suspended"):
+    if (product.get("baseCurrency"), product.get("quoteCurrency")) != ("SLVON", "USDT"):
+        raise ValueError("SLVON_SPOT_CURRENCY_MISMATCH")
+    if str(product.get("status")).lower() != "listed":
         raise ValueError("SLVON_SPOT_PRODUCT_NOT_ACTIVE")
     return product
 

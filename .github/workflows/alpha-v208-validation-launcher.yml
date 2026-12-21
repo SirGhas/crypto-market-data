@@ -1,9 +1,19 @@
 name: Alpha v2.0.8 Cross-Run Validation Launcher
 on:
   workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: "شناسهٔ اجرای موفق v2.0.7 روی main با فایل شواهد موجود"
+        required: true
+        type: string
+concurrency:
+  group: alpha-v208-validation-index
+  cancel-in-progress: false
 permissions:
-  contents: write
+  contents: read
   actions: read
+env:
+  SOURCE_RUN_ID: ${{ inputs.source_run_id }}
 jobs:
   verify:
     runs-on: ubuntu-24.04
@@ -23,13 +33,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/"${{ github.repository }}"/actions/runs/42835221306 --jq '. | select(.status == "completed" and .conclusion == "success" and .head_branch == "main" and .path == ".github/workflows/alpha-swing-v207.yml") | .id' | grep -qx '42835221306'
+          [[ "$SOURCE_RUN_ID" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN_ID" \
+            --jq 'select(.status == "completed" and .conclusion == "success" and .head_branch == "main" and .path == ".github/workflows/alpha-swing-v207.yml") | .id' | grep -Fx "$SOURCE_RUN_ID"
       - name: Download independent v2.0.7 snapshot
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p cross_run_input
-          gh run download 42835221306 --repo "${{ github.repository }}" --name alpha-v207-btc-offline-replay --dir cross_run_input
+          gh run download "$SOURCE_RUN_ID" --repo "${{ github.repository }}" --name alpha-v207-btc-offline-replay --dir cross_run_input
       - name: Replay frozen snapshot without exchange fetch
         env:
           CURRENT_RUN_ID: ${{ github.run_id }}
@@ -43,55 +55,74 @@ jobs:
           result=verify(root/'alpha_swing_v206_btc_4h_snapshot.json',
                         root/'alpha_swing_v206_btc_snapshot_report.json',
                         source['snapshot_file_sha256'],
-                        '42835221306',os.environ['CURRENT_RUN_ID'],
+                        os.environ['SOURCE_RUN_ID'],os.environ['CURRENT_RUN_ID'],
                         root/'alpha_swing_v207_btc_offline_replay.json')
           out=Path('artifacts/alpha_swing_v208_cross_run_replay.json')
           out.parent.mkdir(parents=True,exist_ok=True)
           out.write_text(json.dumps(result,indent=2)+'\n')
           print('ALPHA_V208',json.dumps(result))
           PY
-      - name: Publish run pointer on dedicated validation branch
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RUN_ID: ${{ github.run_id }}
-          RUN_ATTEMPT: ${{ github.run_attempt }}
-          JOB_STATUS: ${{ job.status }}
-          REPO: ${{ github.repository }}
-          WORKFLOW_PATH: .github/workflows/alpha-v208-validation-launcher.yml
-        run: |
-          python - <<'PY'
-          import json,os
-          from pathlib import Path
-          p=Path('/tmp/alpha-v208-latest-run.json')
-          p.write_text(json.dumps({
-              'run_id': int(os.environ['RUN_ID']),
-              'run_attempt': int(os.environ['RUN_ATTEMPT']),
-              'workflow_path': os.environ['WORKFLOW_PATH'],
-              'result_of_prior_steps': os.environ['JOB_STATUS'],
-              'source_run_id': 42835221306,
-              'candidate_commit': '02a90b7a6158c29000a385c596d8d3f23cfacc71',
-              'run_url': 'https://github.com/'+os.environ['REPO']+'/actions/runs/'+os.environ['RUN_ID'],
-              'note': 'job status before artifact upload and pointer commit; verify final run via Actions API'
-          },indent=2)+'\\n')
-          PY
-          git fetch origin refs/heads/research/alpha-v208-run-index:refs/remotes/origin/research/alpha-v208-run-index || true
-          if git show-ref --verify --quiet refs/remotes/origin/research/alpha-v208-run-index; then
-            git checkout -B research/alpha-v208-run-index refs/remotes/origin/research/alpha-v208-run-index
-          else
-            git checkout --orphan research/alpha-v208-run-index
-            git rm -rf . >/dev/null 2>&1 || true
-          fi
-          mkdir -p artifacts
-          cp /tmp/alpha-v208-latest-run.json artifacts/alpha_v208_latest_run.json
-          git add artifacts/alpha_v208_latest_run.json
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Record alpha v2.0.8 validation run ${RUN_ID}" || true
-          git push origin HEAD:refs/heads/research/alpha-v208-run-index
       - name: Upload verification report
-        if: always()
+        id: evidence
         uses: actions/upload-artifact@v4
         with:
           name: alpha-v208-cross-run-verification
           path: artifacts/alpha_swing_v208_cross_run_replay.json
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
+          overwrite: true
+    outputs:
+      artifact_id: ${{ steps.evidence.outputs.artifact-id }}
+      artifact_digest: ${{ steps.evidence.outputs.artifact-digest }}
+
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record retained verification evidence
+        env:
+          ARTIFACT_ID: ${{ needs.verify.outputs.artifact_id }}
+          ARTIFACT_DIGEST: ${{ needs.verify.outputs.artifact_digest }}
+        run: |
+          set -euo pipefail
+          branch=research/alpha-v208-run-index
+          existing=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [[ -n "$existing" ]]; then
+            git fetch --depth=1 origin "refs/heads/$branch"
+            git checkout --detach FETCH_HEAD
+          else
+            git switch --orphan validation-index
+          fi
+          mkdir -p artifacts
+          python - <<'PYTHON'
+          import json, os
+          from pathlib import Path
+          import re
+          env = os.environ
+          artifact_id = int(env["ARTIFACT_ID"])
+          digest = env["ARTIFACT_DIGEST"].removeprefix("sha256:")
+          if artifact_id <= 0 or not re.fullmatch(r"[a-fA-F0-9]{64}", digest):
+              raise ValueError("MISSING_ARTIFACT_IDENTITY")
+          pointer = {"run_id": int(env["GITHUB_RUN_ID"]), "run_attempt": int(env["GITHUB_RUN_ATTEMPT"]),
+                     "workflow_path": ".github/workflows/alpha-v208-validation-launcher.yml",
+                     "workflow_commit": env["GITHUB_SHA"], "artifact_id": artifact_id,
+                     "artifact_sha256": digest, "source_run_id": int(env["SOURCE_RUN_ID"]),
+                     "candidate_commit": "02a90b7a6158c29000a385c596d8d3f23cfacc71",
+                     "verify_job": "success",
+                     "run_url": f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}",
+                     "note": "وضعیت نهایی کل اجرا باید از GitHub Actions خوانده شود."}
+          path = Path("artifacts/alpha_v208_latest_run.json")
+          if path.exists():
+              prior = json.loads(path.read_text())
+              if (prior["run_id"], prior["run_attempt"]) > (pointer["run_id"], pointer["run_attempt"]):
+                  raise SystemExit("NEWER_POINTER_EXISTS")
+          path.write_text(json.dumps(pointer, indent=2, ensure_ascii=False) + "\n")
+          PYTHON
+          git add -- artifacts/alpha_v208_latest_run.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Record verified replay $GITHUB_RUN_ID"
+            git push origin "HEAD:refs/heads/$branch"
+          fi

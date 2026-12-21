@@ -10,7 +10,7 @@ from engine.alpha_body_levels_v168 import extract,number,parse
 
 def history_4h(pages=5,transport=None,now=None):
     now=int(time.time()) if now is None else int(now)
-    raw=[];cursor=None;seen=set()
+    raw=[];cursor=None;seen={}
     for _ in range(pages):
         args={'instId':'BTC-USDT','bar':'4H','limit':'100'}
         if cursor is not None:args['after']=str(cursor)
@@ -27,8 +27,13 @@ def history_4h(pages=5,transport=None,now=None):
         for row in rows:
             if len(row)<9:raise ValueError('BAD_HISTORY_ROW')
             stamp=int(row[0])
-            if stamp not in seen:
-                seen.add(stamp);raw.append(row);new+=1
+            if stamp in seen:
+                if row != seen[stamp]:
+                    raise ValueError('CONFLICTING_HISTORY_OVERLAP')
+                continue
+            seen[stamp] = row
+            raw.append(row)
+            new += 1
         older=min(int(r[0]) for r in rows)
         if cursor is not None and older>=cursor:raise ValueError('HISTORY_PAGINATION_STALLED')
         cursor=older

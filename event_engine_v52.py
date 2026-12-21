@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 from pathlib import Path
+from engine.price_history import has_history
 
 ROOT = Path('data')
 SYMBOLS = ('BTC','ETH','BNB','SOL','LTC','LINK','XRP','AVAX','SUI','AAVE','ZEC')
@@ -17,12 +18,12 @@ def scan(coin, pairs, now):
     if any(frames.get(k,{}).get('status')!='available' for k in ('4h','1h','15m')):
         return {'coin':coin,'status':'blocked','reason':'missing_required_closed_candles'},[]
     four,one,fifteen = [frames[k]['candles'] for k in ('4h','1h','15m')]
-    if min(len(four),len(one),len(fifteen))<233:
+    if not all(has_history(rows, step, 233) for rows, step in ((four, 14400), (one, 3600), (fifteen, 900))):
         return {'coin':coin,'status':'blocked','reason':'insufficient_candles'},[]
     end4=four[-1]['t']+14400
     end1=one[-1]['t']+3600
     end15=fifteen[-1]['t']+900
-    if any(x>now+120 for x in (end4,end1,end15)) or now-end4>14400+300 or now-end1>3900 or now-end15>1200:
+    if any(x>now for x in (end4,end1,end15)) or now-end4>14400+300 or now-end1>3900 or now-end15>1200:
         return {'coin':coin,'status':'blocked','reason':'stale_or_future_candle'},[]
     last=four[-1]; previous=four[-21:-1]
     high=max(x['h'] for x in previous); low=min(x['l'] for x in previous)
@@ -36,7 +37,7 @@ def scan(coin, pairs, now):
     price=one[-1]['c']
     cross= pairs.get(coin+'BTC',{}).get('frames',{}).get('4h',{}) if coin!='BTC' else None
     rel=None
-    if cross and cross.get('status')=='available' and len(cross.get('candles',[]))>=233:
+    if cross and cross.get('status')=='available' and has_history(cross.get('candles'), 14400, 233):
         cs=cross['candles']; crossend=cs[-1]['t']+14400
         if 0<=now-crossend<=14700:
             rel=cs[-1]['c']>sum(x['c'] for x in cs[-233:])/233

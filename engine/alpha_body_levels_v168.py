@@ -18,7 +18,12 @@ def fmt(v):return format(v.quantize(D('.00000001')).normalize(),'f')
 def parse(rows,tf,now):
     interval=TIMEFRAMES[tf][1]; out=[];seen=set()
     for r in rows:
-        if len(r)<9 or str(r[8])!='1':continue
+        if not isinstance(r, (list, tuple)) or len(r) < 9:
+            raise ValueError('BAD_HISTORY_ROW')
+        if str(r[8]) != '1':
+            continue
+        if not str(r[0]).isascii() or not str(r[0]).isdecimal() or int(r[0]) % (1000 * interval):
+            raise ValueError('INVALID_CLOSED_CANDLE_TIME')
         t=int(r[0])//1000
         if t in seen:raise ValueError('DUPLICATE_CLOSED_CANDLE')
         seen.add(t)

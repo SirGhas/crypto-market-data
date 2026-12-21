@@ -2,6 +2,8 @@
 import datetime as dt
 import json
 from pathlib import Path
+from engine.price_history import has_history
+from engine.silver_price_observation import observe
 
 ROOT = Path('data')
 COINS = ('ETH', 'BNB', 'SOL', 'LTC', 'LINK', 'XRP', 'AVAX', 'SUI', 'AAVE','ZEC')
@@ -18,7 +20,7 @@ def fresh(frame, seconds, now):
     if frame.get('status') != 'available':
         return False
     candles = frame.get('candles', [])
-    if len(candles) < 234:
+    if not has_history(candles, seconds, 234):
         return False
     end = candles[-1]['t'] + seconds
     return 0 <= now - end <= seconds + 300
@@ -144,9 +146,7 @@ def evaluate(coin, market, legacy, now):
             'notes': 'Heuristic static pivots, not verified order book; excludes fees/slippage. No trade instruction.'}
 
 
-def main():
-    market = load(ROOT/'multisource_market.json')
-    now = dt.datetime.now(dt.timezone.utc)
+def build_report(market, now):
     generated = dt.datetime.fromisoformat(market['generated_at_utc'].replace('Z', '+00:00'))
     if not 0 <= (now-generated).total_seconds() <= 5400:
         raise RuntimeError('Source snapshot is stale; refusing to publish new report')
@@ -165,6 +165,12 @@ def main():
            'limitations': ['Score is not win probability', 'Multi-touch pivot heuristic needs backtesting',
                            'No verified BTC.D/USDT.D candle trend', 'No live prices or trade execution',
                            'Partial BTC crosses are not assumed bullish']}
+    out['price_only_assets'] = {'SLVONUSDT': observe(market, now.timestamp())}
+    return out
+
+
+def main():
+    out = build_report(load(ROOT/'multisource_market.json'), dt.datetime.now(dt.timezone.utc))
     path = ROOT/'dual_screen_v53.json'
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding='utf-8')

@@ -5,9 +5,9 @@ import multisource_collector as m
 
 class ControlledGateTests(unittest.TestCase):
     def test_approved_pairs_only(self):
-        self.assertEqual(m.GATE_APPROVED,{'BNBBTC','XRPBTC'})
+        self.assertEqual(m.GATE_APPROVED,{'BNBBTC','XRPBTC','AAVEBTC','AVAXBTC','LINKBTC','SUIBTC'})
         with self.assertRaisesRegex(ValueError,'not_approved'):
-            m.gate('SUIBTC','4h')
+            m.gate('ZECBTC','4h')
     def test_gate_mapping_and_volume(self):
         sample=[["1792152000","0.00003","0.008903","0.009","0.0088","0.0089","2.321"]]
         with patch.object(m,'get',return_value=sample) as mocked:

@@ -1,6 +1,7 @@
 """Conservative market-entry ranking, not trade signals."""
 import datetime as dt,json,math
 from pathlib import Path
+from engine.price_history import has_history
 ROOT=Path('data')
 COINS=('BTC','ETH','BNB','SOL','LTC','LINK','XRP','AVAX','SUI','AAVE','ZEC')
 def pct(x): return round(x*100,3)
@@ -9,6 +10,9 @@ def analyze(coin, pairs):
     required=('4h','1h','15m')
     if any(p.get(f,{}).get('status')!='available' for f in required):
         return {'coin':coin,'status':'blocked','reasons':['missing_spot_closed_candles'],'sources':{f:p.get(f,{}).get('source') for f in required}}
+    if not all(has_history(p[tf].get('candles'), step, minimum)
+               for tf, step, minimum in (('4h', 14400, 233), ('1h', 3600, 21), ('15m', 900, 233))):
+        return {'coin': coin, 'status': 'blocked', 'reasons': ['insufficient_contiguous_history']}
     h=p['4h']['candles']; h1=p['1h']['candles']; m15=p['15m']['candles']
     price=h1[-1]['c']; prior=h[-21:-1]
     support=min(x['l'] for x in prior); resistance=max(x['h'] for x in prior)
@@ -18,7 +22,7 @@ def analyze(coin, pairs):
     volratio=h1[-1]['v']/volavg if volavg>0 else None
     cross=pairs.get(coin+'BTC',{}).get('frames',{}).get('4h',{}) if coin!='BTC' else None
     relgood=None
-    if cross and cross.get('status')=='available':
+    if cross and cross.get('status')=='available' and has_history(cross.get('candles'), 14400, 233):
         c=cross['candles']; relgood=c[-1]['c']>sum(x['c'] for x in c[-233:])/233
     risk=price-support; reward=resistance-price
     rr=round(reward/risk,3) if risk>0 and reward>0 else None
