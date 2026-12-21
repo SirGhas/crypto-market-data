@@ -298,6 +298,9 @@
     "LTC:4h_resistance_rejection:1797710400",
     "SOL:4h_resistance_rejection:1797768000",
     "ZEC:4h_resistance_rejection:1797768000",
-    "LTC:4h_resistance_rejection:1797782400"
+    "LTC:4h_resistance_rejection:1797782400",
+    "AVAX:4h_closed_breakdown:1797854400",
+    "SUI:approaching_support:1797854400",
+    "ZEC:4h_closed_breakdown:1797854400"
   ]
 }
