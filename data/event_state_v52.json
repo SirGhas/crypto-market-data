@@ -131,6 +131,7 @@
     "AAVE:approaching_support:1797264000",
     "AAVE:approaching_support:1797292800",
     "AAVE:approaching_support:1797422400",
+    "AAVE:approaching_support:1797840000",
     "AVAX:4h_closed_breakdown:1792339200",
     "AVAX:4h_closed_breakdown:1792656000",
     "AVAX:4h_closed_breakdown:1792843200",
@@ -146,6 +147,7 @@
     "AVAX:4h_closed_breakdown:1795939200",
     "AVAX:4h_closed_breakdown:1796284800",
     "AVAX:4h_closed_breakdown:1796414400",
+    "AVAX:4h_closed_breakdown:1797840000",
     "AVAX:4h_closed_breakout:1794225600",
     "AVAX:4h_closed_breakout:1796083200",
     "AVAX:4h_closed_breakout:1796817600",
@@ -255,6 +257,7 @@
     "AVAX:approaching_support:1796932800",
     "AVAX:approaching_support:1797292800",
     "AVAX:approaching_support:1797422400",
+    "AVAX:approaching_support:1797840000",
     "BNB:4h_closed_breakdown:1792339200",
     "BNB:4h_closed_breakdown:1792843200",
     "BNB:4h_closed_breakdown:1793304000",
@@ -1511,6 +1514,7 @@
     "XRP:approaching_support:1797364800",
     "XRP:approaching_support:1797408000",
     "XRP:approaching_support:1797436800",
+    "XRP:approaching_support:1797840000",
     "ZEC:4h_closed_breakdown:1792339200",
     "ZEC:4h_closed_breakdown:1792828800",
     "ZEC:4h_closed_breakdown:1793635200",
@@ -1608,6 +1612,7 @@
     "ZEC:approaching_support:1796659200",
     "ZEC:approaching_support:1796976000",
     "ZEC:approaching_support:1797004800",
-    "ZEC:approaching_support:1797336000"
+    "ZEC:approaching_support:1797336000",
+    "ZEC:approaching_support:1797840000"
   ]
 }
