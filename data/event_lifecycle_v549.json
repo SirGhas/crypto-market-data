@@ -1,91 +1,81 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-21T18:58:23.613904+00:00",
+  "generated_at_utc": "2026-12-22T01:26:16.961705+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "AVAX:4h_closed_breakdown:1797854400",
-      "coin": "AVAX",
+      "id": "ZEC:4h_closed_breakdown:1797883200",
+      "coin": "ZEC",
       "event_type": "4h_closed_breakdown",
-      "status": "technical_event_needs_context",
-      "level_usdt": 5.777,
-      "reference_price_usdt": 5.738,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.675,
-      "volume_ratio_4h": 1.868,
-      "volume_ratio_1h": 0.204,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-21T16:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "SUI:approaching_support:1797854400",
-      "coin": "SUI",
-      "event_type": "approaching_support",
       "status": "forming_watch",
-      "level_usdt": 0.5561,
-      "reference_price_usdt": 0.5614,
+      "level_usdt": 617.28,
+      "reference_price_usdt": 608.83,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.953,
-      "volume_ratio_4h": 0.631,
-      "volume_ratio_1h": 1.619,
+      "distance_from_level_percent": -1.369,
+      "volume_ratio_4h": 0.895,
+      "volume_ratio_1h": 0.568,
       "volume_confirmed_4h": false,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": false,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-21T16:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "ZEC:4h_closed_breakdown:1797854400",
-      "coin": "ZEC",
-      "event_type": "4h_closed_breakdown",
-      "status": "technical_event_needs_context",
-      "level_usdt": 633.71,
-      "reference_price_usdt": 621.77,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -1.884,
-      "volume_ratio_4h": 2.287,
-      "volume_ratio_1h": 0.747,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-21T16:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-22T00:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "XRP:4h_support_reclaim:1797854400",
+      "id": "XRP:4h_support_reclaim:1797883200",
       "coin": "XRP",
       "event_type": "4h_support_reclaim",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "XRP:approaching_support:1797854400",
+      "id": "XRP:approaching_support:1797883200",
       "coin": "XRP",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AVAX:approaching_support:1797854400",
+      "id": "AVAX:4h_support_reclaim:1797883200",
+      "coin": "AVAX",
+      "event_type": "4h_support_reclaim",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "AVAX:approaching_support:1797883200",
       "coin": "AVAX",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AAVE:approaching_support:1797854400",
+      "id": "SUI:4h_support_reclaim:1797883200",
+      "coin": "SUI",
+      "event_type": "4h_support_reclaim",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "SUI:approaching_support:1797883200",
+      "coin": "SUI",
+      "event_type": "approaching_support",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "AAVE:4h_support_reclaim:1797883200",
       "coin": "AAVE",
+      "event_type": "4h_support_reclaim",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "AAVE:approaching_support:1797883200",
+      "coin": "AAVE",
+      "event_type": "approaching_support",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "ZEC:approaching_support:1797883200",
+      "coin": "ZEC",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     }
@@ -93,8 +83,8 @@
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 3,
-    "pending_unconfirmed": 4
+    "new_publishable_events": 1,
+    "pending_unconfirmed": 9
   },
   "limitations": [
     "No external notification transport configured",
