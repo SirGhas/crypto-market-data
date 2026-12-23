@@ -5,14 +5,15 @@
     "5m:thin_market_nonzero_frequency",
     "5m:last_closed_candle_zero_volume",
     "15m:thin_market_nonzero_frequency",
-    "1h:relative_volume_not_confirmed"
+    "1h:relative_volume_not_confirmed",
+    "4h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797992100",
-      "last_closed_age_seconds": 87.0,
-      "nonzero_fraction": 0.3519,
+      "last_candle_id": "1798019400",
+      "last_closed_age_seconds": 315.6,
+      "nonzero_fraction": 0.3004,
       "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
@@ -22,10 +23,10 @@
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797991200",
-      "last_closed_age_seconds": 387.0,
-      "nonzero_fraction": 0.6052,
-      "relative_volume": 0.1638,
+      "last_candle_id": "1798018200",
+      "last_closed_age_seconds": 915.6,
+      "nonzero_fraction": 0.5665,
+      "relative_volume": 0.0202,
       "status": "BLOCK",
       "reasons": [
         "thin_market_nonzero_frequency"
@@ -33,10 +34,10 @@
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797987600",
-      "last_closed_age_seconds": 1287.0,
-      "nonzero_fraction": 0.9442,
-      "relative_volume": 0.3357,
+      "last_candle_id": "1798012800",
+      "last_closed_age_seconds": 3615.6,
+      "nonzero_fraction": 0.9356,
+      "relative_volume": 0.1235,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -44,12 +45,14 @@
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1797969600",
-      "last_closed_age_seconds": 8487.0,
+      "last_candle_id": "1797998400",
+      "last_closed_age_seconds": 7215.6,
       "nonzero_fraction": 1.0,
-      "relative_volume": 2.8009,
-      "status": "PASS",
-      "reasons": []
+      "relative_volume": 0.0441,
+      "status": "BLOCK",
+      "reasons": [
+        "relative_volume_not_confirmed"
+      ]
     }
   },
   "thresholds": {
@@ -58,6 +61,6 @@
     "minimum_relative_volume_1h_4h": 1.3
   },
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-23T02:21:27.005016+00:00",
+  "generated_at_utc": "2026-12-23T10:00:15.554091+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }
