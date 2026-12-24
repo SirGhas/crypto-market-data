@@ -5,15 +5,16 @@
     "5m:thin_market_nonzero_frequency",
     "5m:last_closed_candle_zero_volume",
     "15m:thin_market_nonzero_frequency",
+    "15m:last_closed_candle_zero_volume",
     "1h:relative_volume_not_confirmed",
     "4h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798062600",
-      "last_closed_age_seconds": 281.2,
-      "nonzero_fraction": 0.2318,
+      "last_candle_id": "1798079400",
+      "last_closed_age_seconds": 272.9,
+      "nonzero_fraction": 0.2489,
       "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
@@ -23,21 +24,22 @@
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798061400",
-      "last_closed_age_seconds": 881.2,
-      "nonzero_fraction": 0.5837,
-      "relative_volume": 0.4741,
+      "last_candle_id": "1798078500",
+      "last_closed_age_seconds": 572.9,
+      "nonzero_fraction": 0.5579,
+      "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
-        "thin_market_nonzero_frequency"
+        "thin_market_nonzero_frequency",
+        "last_closed_candle_zero_volume"
       ]
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798056000",
-      "last_closed_age_seconds": 3581.2,
-      "nonzero_fraction": 0.9399,
-      "relative_volume": 0.0473,
+      "last_candle_id": "1798074000",
+      "last_closed_age_seconds": 2372.9,
+      "nonzero_fraction": 0.9485,
+      "relative_volume": 0.0123,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -45,10 +47,10 @@
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798041600",
-      "last_closed_age_seconds": 7181.2,
+      "last_candle_id": "1798056000",
+      "last_closed_age_seconds": 9572.9,
       "nonzero_fraction": 1.0,
-      "relative_volume": 0.1372,
+      "relative_volume": 0.2119,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -61,6 +63,6 @@
     "minimum_relative_volume_1h_4h": 1.3
   },
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-23T21:59:41.239624+00:00",
+  "generated_at_utc": "2026-12-24T02:39:32.917223+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }
