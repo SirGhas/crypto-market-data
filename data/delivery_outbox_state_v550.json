@@ -7268,6 +7268,75 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "BTC:4h_resistance_rejection:1798113600": {
+      "event": {
+        "id": "BTC:4h_resistance_rejection:1798113600",
+        "coin": "BTC",
+        "event_type": "4h_resistance_rejection",
+        "status": "technical_event_needs_context",
+        "level_usdt": 49599.9,
+        "reference_price_usdt": 49799.6,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.403,
+        "volume_ratio_4h": 2.51,
+        "volume_ratio_1h": 2.873,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-24T16:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "ETH:4h_resistance_rejection:1798113600": {
+      "event": {
+        "id": "ETH:4h_resistance_rejection:1798113600",
+        "coin": "ETH",
+        "event_type": "4h_resistance_rejection",
+        "status": "technical_event_needs_context",
+        "level_usdt": 1585.0,
+        "reference_price_usdt": 1582.32,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -0.169,
+        "volume_ratio_4h": 2.11,
+        "volume_ratio_1h": 1.281,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": true,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-24T16:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "AAVE:4h_resistance_rejection:1798113600": {
+      "event": {
+        "id": "AAVE:4h_resistance_rejection:1798113600",
+        "coin": "AAVE",
+        "event_type": "4h_resistance_rejection",
+        "status": "technical_event_needs_context",
+        "level_usdt": 95.92,
+        "reference_price_usdt": 95.22,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -0.73,
+        "volume_ratio_4h": 1.573,
+        "volume_ratio_1h": 0.619,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": true,
+        "lower_tf_confirmed": true,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-24T16:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
