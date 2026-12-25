@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-25T03:06:58.612590+00:00",
-  "source_generated_at_utc": "2026-12-25T03:06:30.268416+00:00",
+  "generated_at_utc": "2026-12-25T05:54:38.334038+00:00",
+  "source_generated_at_utc": "2026-12-25T05:54:01.974148+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 54.455935,
-      "USDT.D": 9.311414
+      "BTC.D": 54.551931,
+      "USDT.D": 9.251553
     },
-    "historical_samples": 440,
+    "historical_samples": 441,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -89,7 +89,8 @@
       "reasons": [
         "btc_4h_below_sma233",
         "4h_below_sma233",
-        "no_closed_1h_breakout"
+        "no_closed_1h_breakout",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -107,9 +108,5 @@
     "new_events": 0,
     "blocked": 0,
     "rejected": 9
-  },
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
   }
 }
