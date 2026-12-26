@@ -80,3 +80,9 @@ Validation Debt Log — ۱۴۰۵/۰۹/۰۴ (Asia/Tehran)
 فایل شواهد [alpha-v214-integrated-audit](https://github.com/SirGhas/crypto-market-data/actions/runs/50752268382/artifacts/17417550560) با شناسهٔ `17417550560` و اثرانگشت آرشیو اعلام‌شده در GitHub برابر `sha256:e9f832ff84a57d24e2e25b5b6e1697046010013c52dc2aaf1c909ce9f31f8f39` ثبت شد.
 
 شرط اجرای عمومی برای C-001 و I-002 در دامنهٔ مسیر قیمت نقره، برای I-006، I-007، I-008 و I-012 در دامنهٔ آزمون‌های ممیزی و برای I-009 در مرز تاریخچهٔ قیمت محقق شد. پذیرش C-003 به اجرای مستقل زنجیرهٔ v207 و v208 و تطبیق اشاره‌گر آن وابسته است.
+
+## پذیرش C-003 در شاخهٔ آزمایشگاهی — ۵ دی ۱۴۰۵
+
+**وضعیت C-003 بسته شد.** [اجرای دستی v2.0.8](https://github.com/SirGhas/crypto-market-data/actions/runs/51949508790) در تلاش ۱، تصویر ذخیره‌شدهٔ BTC را از [اجرای v2.0.7 روی main](https://github.com/SirGhas/crypto-market-data/actions/runs/51318188603) دریافت و بدون دریافت مجدد داده از صرافی بازپخش کرد. در لاگ verify، ۲۸۵ آزمون موفق و `cross_run_verified=true` برای ۶۶۷ مشاهده در ۹۲ پنجره ثبت شد. هر دو job با نام‌های verify و publish موفق بودند.
+
+[رکورد انتشار](https://github.com/SirGhas/crypto-market-data/blob/research/alpha-v208-run-index/artifacts/alpha_v208_latest_run.json) با اجرای 51949508790، کامیت `c71e9441d0966e9e686c7fcbcd8661e0d0e94ce7` و [فایل خروجی 17912253446](https://github.com/SirGhas/crypto-market-data/actions/runs/51949508790/artifacts/17912253446) در Actions تطبیق داده شد. اثرانگشت آرشیو در هر دو محل `sha256:0abfa0723548392db88d41ed538f598499fe509a26bc1a3868a46b1d6194f04c` بود. این پذیرش به بازتولید خروجی میان دو اجرا و ثبت شواهد آن مربوط است.
