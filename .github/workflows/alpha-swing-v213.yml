@@ -32,3 +32,23 @@ jobs:
           name: alpha-v214-integrated-audit
           path: artifacts/alpha_v214_audit.json
           if-no-files-found: error
+
+  zone-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay zones on the frozen BTC snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 51318188603 --repo "$GITHUB_REPOSITORY" --name alpha-v207-btc-offline-replay --dir "$RUNNER_TEMP/zone-input"
+          python -m engine.alpha_zone_replay_v215 --snapshot "$RUNNER_TEMP/zone-input/alpha_swing_v206_btc_4h_snapshot.json" --sha256 79c45895eb4e5e18aae24a7399a26d69043ec7d5322e89bc4b769e984ad0b2a9 > "$RUNNER_TEMP/zone-replay.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alpha-v215-zone-replay
+          path: ${{ runner.temp }}/zone-replay.json
+          if-no-files-found: error
