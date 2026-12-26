@@ -1,0 +1,13 @@
+{
+  "run_id": 51949508790,
+  "run_attempt": 1,
+  "workflow_path": ".github/workflows/alpha-v208-validation-launcher.yml",
+  "workflow_commit": "c71e9441d0966e9e686c7fcbcd8661e0d0e94ce7",
+  "artifact_id": 17912253446,
+  "artifact_sha256": "0abfa0723548392db88d41ed538f598499fe509a26bc1a3868a46b1d6194f04c",
+  "source_run_id": 51318188603,
+  "candidate_commit": "02a90b7a6158c29000a385c596d8d3f23cfacc71",
+  "verify_job": "success",
+  "run_url": "https://github.com/SirGhas/crypto-market-data/actions/runs/51949508790",
+  "note": "وضعیت نهایی کل اجرا باید از GitHub Actions خوانده شود."
+}
