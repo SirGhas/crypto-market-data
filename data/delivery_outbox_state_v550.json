@@ -7452,6 +7452,29 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "LTC:approaching_support:1798387200": {
+      "event": {
+        "id": "LTC:approaching_support:1798387200",
+        "coin": "LTC",
+        "event_type": "approaching_support",
+        "status": "forming_watch",
+        "level_usdt": 41.38,
+        "reference_price_usdt": 41.68,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.725,
+        "volume_ratio_4h": 0.603,
+        "volume_ratio_1h": 1.29,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": true,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": false,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-27T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
