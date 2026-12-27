@@ -1,9 +1,19 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2026-12-27T07:16:04.880895+00:00",
+  "generated_at_utc": "2026-12-27T14:38:54.341858+00:00",
   "coins": {
     "ETH": {
+      "score": 70,
+      "color_band": "blue_70_79",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 0.187
+    },
+    "BNB": {
       "score": 55,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
@@ -11,45 +21,35 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.148
-    },
-    "BNB": {
-      "score": 60,
-      "color_band": "yellow_60_69",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 0.283
+      "risk_reward": 0.883
     },
     "SOL": {
-      "score": 48,
+      "score": 53,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 3.747
+      "risk_reward": 0.748
     },
     "LTC": {
-      "score": 45,
-      "color_band": "gray_below_60",
+      "score": 68,
+      "color_band": "yellow_60_69",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.088
+      "risk_reward": 0.067
     },
     "LINK": {
-      "score": 63,
-      "color_band": "yellow_60_69",
+      "score": 70,
+      "color_band": "blue_70_79",
       "original_tier": "tier_2_conditional_watch",
       "positive_publication_gate": "PASS",
       "reason_codes": [],
-      "risk_reward": 7.2
+      "risk_reward": 3.921
     },
     "XRP": {
       "score": 53,
@@ -59,27 +59,27 @@
       "reason_codes": [
         "xrp_btc_liquidity_unconfirmed"
       ],
-      "risk_reward": 22.826
+      "risk_reward": 0.287
     },
     "AVAX": {
-      "score": 35,
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.867
+      "risk_reward": 1.204
     },
     "SUI": {
-      "score": 30,
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.216
+      "risk_reward": 1.015
     },
     "AAVE": {
       "score": 65,
@@ -89,32 +89,34 @@
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.445
+      "risk_reward": 0.475
     },
     "ZEC": {
-      "score": 60,
-      "color_band": "yellow_60_69",
-      "original_tier": "below_threshold_watch_only",
+      "score": 80,
+      "color_band": "green_80_100",
+      "original_tier": "tier_1_priority_watch",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "zec_btc_cross_not_verified_okx"
       ],
-      "risk_reward": 1.41
+      "risk_reward": 3.004
     }
   },
   "bands": {
-    "green_80_100": [],
-    "blue_70_79": [],
-    "yellow_60_69": [
-      "BNB",
-      "LINK",
-      "AAVE",
+    "green_80_100": [
       "ZEC"
     ],
-    "gray_below_60": [
+    "blue_70_79": [
       "ETH",
-      "SOL",
+      "LINK"
+    ],
+    "yellow_60_69": [
       "LTC",
+      "AAVE"
+    ],
+    "gray_below_60": [
+      "BNB",
+      "SOL",
       "XRP",
       "AVAX",
       "SUI"
@@ -128,9 +130,9 @@
     "Scores are not probabilities or buy authorizations"
   ],
   "summary": {
-    "green": 0,
-    "blue": 0,
-    "yellow": 4,
+    "green": 1,
+    "blue": 2,
+    "yellow": 2,
     "publishable_new_events": 0
   }
 }

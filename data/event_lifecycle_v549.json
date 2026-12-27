@@ -1,18 +1,18 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-27T07:16:04.901961+00:00",
+  "generated_at_utc": "2026-12-27T14:38:54.373694+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [],
   "pending_unconfirmed": [
     {
-      "id": "BNB:approaching_resistance:1798329600",
-      "coin": "BNB",
+      "id": "LTC:approaching_resistance:1798358400",
+      "coin": "LTC",
       "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "LTC:approaching_support:1798329600",
-      "coin": "LTC",
+      "id": "AVAX:approaching_support:1798358400",
+      "coin": "AVAX",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     }
