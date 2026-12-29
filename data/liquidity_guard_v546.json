@@ -3,44 +3,49 @@
   "status": "BLOCK",
   "reason_codes": [
     "5m:thin_market_nonzero_frequency",
+    "5m:last_closed_candle_zero_volume",
+    "1h:relative_volume_not_confirmed",
     "4h:relative_volume_not_confirmed"
   ],
   "frames": {
     "5m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798479600",
-      "last_closed_age_seconds": 286.2,
-      "nonzero_fraction": 0.4592,
-      "relative_volume": 0.0158,
+      "last_candle_id": "1798508700",
+      "last_closed_age_seconds": 313.6,
+      "nonzero_fraction": 0.4206,
+      "relative_volume": 0.0,
       "status": "BLOCK",
       "reasons": [
-        "thin_market_nonzero_frequency"
+        "thin_market_nonzero_frequency",
+        "last_closed_candle_zero_volume"
       ]
     },
     "15m": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798479000",
-      "last_closed_age_seconds": 286.2,
-      "nonzero_fraction": 0.7253,
-      "relative_volume": 0.0153,
+      "last_candle_id": "1798507800",
+      "last_closed_age_seconds": 613.6,
+      "nonzero_fraction": 0.7296,
+      "relative_volume": 0.0276,
       "status": "PASS",
       "reasons": []
     },
     "1h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798473600",
-      "last_closed_age_seconds": 2986.2,
-      "nonzero_fraction": 0.9399,
-      "relative_volume": 98.6813,
-      "status": "PASS",
-      "reasons": []
+      "last_candle_id": "1798502400",
+      "last_closed_age_seconds": 3313.6,
+      "nonzero_fraction": 0.9442,
+      "relative_volume": 0.0394,
+      "status": "BLOCK",
+      "reasons": [
+        "relative_volume_not_confirmed"
+      ]
     },
     "4h": {
       "source": "Gate.io Spot",
-      "last_candle_id": "1798459200",
-      "last_closed_age_seconds": 6586.2,
+      "last_candle_id": "1798488000",
+      "last_closed_age_seconds": 6913.6,
       "nonzero_fraction": 1.0,
-      "relative_volume": 0.5863,
+      "relative_volume": 0.1825,
       "status": "BLOCK",
       "reasons": [
         "relative_volume_not_confirmed"
@@ -52,10 +57,7 @@
     "minimum_nonzero_fraction_5m_15m": 0.7,
     "minimum_relative_volume_1h_4h": 1.3
   },
-  "suppressed_event_ids": [
-    "XRP:approaching_support:1798459200"
-  ],
   "schema_version": "5.4.6",
-  "generated_at_utc": "2026-12-28T17:49:46.216117+00:00",
+  "generated_at_utc": "2026-12-29T01:55:13.595772+00:00",
   "mode": "research_only_fail_closed_no_orders"
 }

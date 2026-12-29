@@ -7613,6 +7613,29 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "SUI:4h_support_reclaim:1798488000": {
+      "event": {
+        "id": "SUI:4h_support_reclaim:1798488000",
+        "coin": "SUI",
+        "event_type": "4h_support_reclaim",
+        "status": "forming_watch",
+        "level_usdt": 0.5428,
+        "reference_price_usdt": 0.5525,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 1.787,
+        "volume_ratio_4h": 1.157,
+        "volume_ratio_1h": 1.113,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-29T00:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
