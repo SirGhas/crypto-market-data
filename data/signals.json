@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-29T01:54:12.400237+00:00",
-  "source_generated_at_utc": "2026-12-29T01:53:42.517676+00:00",
+  "generated_at_utc": "2026-12-29T02:23:12.239538+00:00",
+  "source_generated_at_utc": "2026-12-29T02:22:43.352576+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 54.458004,
-      "USDT.D": 9.342619
+      "BTC.D": 54.353099,
+      "USDT.D": 9.382573
     },
-    "historical_samples": 470,
+    "historical_samples": 471,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -15,11 +15,9 @@
   "evaluations": [
     {
       "coin": "ETH",
-      "status": "rejected",
+      "status": "blocked",
       "reasons": [
-        "btc_4h_below_sma233",
-        "no_closed_1h_breakout",
-        "insufficient_real_usd_volume"
+        "missing_or_stale_BTC_cross_4h"
       ]
     },
     {
@@ -36,12 +34,10 @@
     },
     {
       "coin": "SOL",
-      "status": "rejected",
+      "status": "blocked",
       "reasons": [
-        "btc_4h_below_sma233",
-        "4h_below_sma233",
-        "relative_strength_below_sma233",
-        "no_closed_1h_breakout"
+        "missing_or_stale_USD_4h",
+        "missing_or_stale_USD_1h"
       ]
     },
     {
@@ -69,14 +65,9 @@
     },
     {
       "coin": "XRP",
-      "status": "rejected",
+      "status": "blocked",
       "reasons": [
-        "btc_4h_below_sma233",
-        "4h_below_sma233",
-        "relative_strength_below_sma233",
-        "no_closed_1h_breakout",
-        "15m_not_confirmed",
-        "insufficient_real_usd_volume"
+        "missing_or_stale_USD_4h"
       ]
     },
     {
@@ -105,22 +96,16 @@
     },
     {
       "coin": "AAVE",
-      "status": "rejected",
+      "status": "blocked",
       "reasons": [
-        "btc_4h_below_sma233",
-        "no_closed_1h_breakout",
-        "insufficient_real_usd_volume"
+        "missing_or_stale_USD_4h"
       ]
     }
   ],
   "summary": {
     "evaluated": 9,
     "new_events": 0,
-    "blocked": 0,
-    "rejected": 9
-  },
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
+    "blocked": 4,
+    "rejected": 5
   }
 }

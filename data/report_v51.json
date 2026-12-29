@@ -1,82 +1,48 @@
 {
   "schema_version": 51,
-  "generated_at_utc": "2026-12-29T01:55:13.454069+00:00",
-  "source_generated_at_utc": "2026-12-29T01:54:12.451321+00:00",
+  "generated_at_utc": "2026-12-29T02:24:02.931580+00:00",
+  "source_generated_at_utc": "2026-12-29T02:23:12.285652+00:00",
   "status": "partial",
   "mode": "research_only_no_trade_or_push",
   "evaluations": [
     {
       "coin": "BTC",
-      "status": "watch_only",
-      "score": 10,
-      "reference_price_usdt": 48942.4,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 47680.0,
-      "resistance_4h": 50436.0,
-      "distance_above_support_percent": 2.648,
-      "distance_below_resistance_percent": 3.052,
-      "market_entry_rr": 1.183,
-      "risk_percent_to_support": 2.579,
-      "reward_percent_to_resistance": 3.052,
-      "relative_volume_1h": 0.873,
-      "above_4h_sma233": false,
-      "relative_strength_btc": null,
+      "status": "blocked",
       "reasons": [
-        "below_4h_sma233",
-        "volume_not_confirmed",
-        "market_entry_rr_below_2_5",
-        "15m_below_sma233"
+        "missing_spot_closed_candles"
       ],
       "sources": {
         "4h": "OKX Spot",
         "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
+        "15m": null
+      }
     },
     {
       "coin": "ETH",
-      "status": "watch_only",
-      "score": 65,
-      "reference_price_usdt": 1569.35,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 1521.63,
-      "resistance_4h": 1618.0,
-      "distance_above_support_percent": 3.136,
-      "distance_below_resistance_percent": 3.1,
-      "market_entry_rr": 1.019,
-      "risk_percent_to_support": 3.041,
-      "reward_percent_to_resistance": 3.1,
-      "relative_volume_1h": 0.823,
-      "above_4h_sma233": true,
-      "relative_strength_btc": true,
+      "status": "blocked",
       "reasons": [
-        "volume_not_confirmed",
-        "market_entry_rr_below_2_5"
+        "missing_spot_closed_candles"
       ],
       "sources": {
         "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
+        "1h": null,
+        "15m": null
+      }
     },
     {
       "coin": "BNB",
       "status": "watch_only",
       "score": 10,
-      "reference_price_usdt": 461.3,
+      "reference_price_usdt": 461.45,
       "reference_price_kind": "last_closed_1h_candle_not_live",
       "support_4h": 451.48,
       "resistance_4h": 473.0,
-      "distance_above_support_percent": 2.175,
-      "distance_below_resistance_percent": 2.536,
-      "market_entry_rr": 1.191,
-      "risk_percent_to_support": 2.129,
-      "reward_percent_to_resistance": 2.536,
-      "relative_volume_1h": 0.614,
+      "distance_above_support_percent": 2.208,
+      "distance_below_resistance_percent": 2.503,
+      "market_entry_rr": 1.158,
+      "risk_percent_to_support": 2.161,
+      "reward_percent_to_resistance": 2.503,
+      "relative_volume_1h": 0.82,
       "above_4h_sma233": false,
       "relative_strength_btc": false,
       "reasons": [
@@ -91,29 +57,130 @@
         "1h": "OKX Spot",
         "15m": "OKX Spot"
       },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
       "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
     },
     {
       "coin": "SOL",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": null,
+        "1h": "OKX Spot",
+        "15m": null
+      }
+    },
+    {
+      "coin": "LTC",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": "OKX Spot",
+        "1h": "OKX Spot",
+        "15m": null
+      }
+    },
+    {
+      "coin": "LINK",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": null,
+        "1h": "OKX Spot",
+        "15m": "OKX Spot"
+      }
+    },
+    {
+      "coin": "XRP",
       "status": "watch_only",
-      "score": 20,
-      "reference_price_usdt": 59.75,
+      "score": 30,
+      "reference_price_usdt": 0.7688,
       "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 58.05,
-      "resistance_4h": 62.48,
-      "distance_above_support_percent": 2.929,
-      "distance_below_resistance_percent": 4.569,
-      "market_entry_rr": 1.606,
-      "risk_percent_to_support": 2.845,
-      "reward_percent_to_resistance": 4.569,
-      "relative_volume_1h": 0.683,
+      "support_4h": 0.7556,
+      "resistance_4h": 0.8329,
+      "distance_above_support_percent": 1.747,
+      "distance_below_resistance_percent": 8.338,
+      "market_entry_rr": 4.856,
+      "risk_percent_to_support": 1.717,
+      "reward_percent_to_resistance": 8.338,
+      "relative_volume_1h": 0.741,
       "above_4h_sma233": false,
       "relative_strength_btc": false,
       "reasons": [
         "below_4h_sma233",
         "volume_not_confirmed",
         "weak_against_btc",
+        "15m_below_sma233"
+      ],
+      "sources": {
+        "4h": "OKX Spot",
+        "1h": "OKX Spot",
+        "15m": "OKX Spot"
+      },
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
+      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
+    },
+    {
+      "coin": "AVAX",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": null,
+        "1h": "OKX Spot",
+        "15m": "OKX Spot"
+      }
+    },
+    {
+      "coin": "SUI",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": null,
+        "1h": "OKX Spot",
+        "15m": "OKX Spot"
+      }
+    },
+    {
+      "coin": "AAVE",
+      "status": "blocked",
+      "reasons": [
+        "missing_spot_closed_candles"
+      ],
+      "sources": {
+        "4h": null,
+        "1h": "OKX Spot",
+        "15m": "OKX Spot"
+      }
+    },
+    {
+      "coin": "ZEC",
+      "status": "watch_only",
+      "score": 35,
+      "reference_price_usdt": 816.17,
+      "reference_price_kind": "last_closed_1h_candle_not_live",
+      "support_4h": 766.58,
+      "resistance_4h": 837.0,
+      "distance_above_support_percent": 6.469,
+      "distance_below_resistance_percent": 2.552,
+      "market_entry_rr": 0.42,
+      "risk_percent_to_support": 6.076,
+      "reward_percent_to_resistance": 2.552,
+      "relative_volume_1h": 0.331,
+      "above_4h_sma233": true,
+      "relative_strength_btc": null,
+      "reasons": [
+        "volume_not_confirmed",
+        "btc_pair_unavailable",
         "market_entry_rr_below_2_5"
       ],
       "sources": {
@@ -121,83 +188,54 @@
         "1h": "OKX Spot",
         "15m": "OKX Spot"
       },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
       "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
+    }
+  ],
+  "top_three_watchlist": [
     {
-      "coin": "LTC",
+      "coin": "ZEC",
       "status": "watch_only",
-      "score": 30,
-      "reference_price_usdt": 39.72,
+      "score": 35,
+      "reference_price_usdt": 816.17,
       "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 39.09,
-      "resistance_4h": 42.98,
-      "distance_above_support_percent": 1.612,
-      "distance_below_resistance_percent": 8.207,
-      "market_entry_rr": 5.175,
-      "risk_percent_to_support": 1.586,
-      "reward_percent_to_resistance": 8.207,
-      "relative_volume_1h": 0.585,
-      "above_4h_sma233": false,
-      "relative_strength_btc": false,
-      "reasons": [
-        "below_4h_sma233",
-        "volume_not_confirmed",
-        "weak_against_btc",
-        "15m_below_sma233"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "LINK",
-      "status": "watch_only",
-      "score": 30,
-      "reference_price_usdt": 7.511,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 7.403,
-      "resistance_4h": 8.043,
-      "distance_above_support_percent": 1.459,
-      "distance_below_resistance_percent": 7.083,
-      "market_entry_rr": 4.926,
-      "risk_percent_to_support": 1.438,
-      "reward_percent_to_resistance": 7.083,
-      "relative_volume_1h": 0.762,
-      "above_4h_sma233": false,
+      "support_4h": 766.58,
+      "resistance_4h": 837.0,
+      "distance_above_support_percent": 6.469,
+      "distance_below_resistance_percent": 2.552,
+      "market_entry_rr": 0.42,
+      "risk_percent_to_support": 6.076,
+      "reward_percent_to_resistance": 2.552,
+      "relative_volume_1h": 0.331,
+      "above_4h_sma233": true,
       "relative_strength_btc": null,
       "reasons": [
-        "below_4h_sma233",
         "volume_not_confirmed",
         "btc_pair_unavailable",
-        "15m_below_sma233"
+        "market_entry_rr_below_2_5"
       ],
       "sources": {
         "4h": "OKX Spot",
         "1h": "OKX Spot",
         "15m": "OKX Spot"
       },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
       "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
     },
     {
       "coin": "XRP",
       "status": "watch_only",
       "score": 30,
-      "reference_price_usdt": 0.7679,
+      "reference_price_usdt": 0.7688,
       "reference_price_kind": "last_closed_1h_candle_not_live",
       "support_4h": 0.7556,
       "resistance_4h": 0.8329,
-      "distance_above_support_percent": 1.628,
-      "distance_below_resistance_percent": 8.465,
-      "market_entry_rr": 5.285,
-      "risk_percent_to_support": 1.602,
-      "reward_percent_to_resistance": 8.465,
-      "relative_volume_1h": 0.555,
+      "distance_above_support_percent": 1.747,
+      "distance_below_resistance_percent": 8.338,
+      "market_entry_rr": 4.856,
+      "risk_percent_to_support": 1.717,
+      "reward_percent_to_resistance": 8.338,
+      "relative_volume_1h": 0.741,
       "above_4h_sma233": false,
       "relative_strength_btc": false,
       "reasons": [
@@ -211,29 +249,30 @@
         "1h": "OKX Spot",
         "15m": "OKX Spot"
       },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
       "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
     },
     {
-      "coin": "AVAX",
+      "coin": "BNB",
       "status": "watch_only",
-      "score": 30,
-      "reference_price_usdt": 5.594,
+      "score": 10,
+      "reference_price_usdt": 461.45,
       "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 5.508,
-      "resistance_4h": 6.036,
-      "distance_above_support_percent": 1.561,
-      "distance_below_resistance_percent": 7.901,
-      "market_entry_rr": 5.14,
-      "risk_percent_to_support": 1.537,
-      "reward_percent_to_resistance": 7.901,
-      "relative_volume_1h": 0.571,
+      "support_4h": 451.48,
+      "resistance_4h": 473.0,
+      "distance_above_support_percent": 2.208,
+      "distance_below_resistance_percent": 2.503,
+      "market_entry_rr": 1.158,
+      "risk_percent_to_support": 2.161,
+      "reward_percent_to_resistance": 2.503,
+      "relative_volume_1h": 0.82,
       "above_4h_sma233": false,
-      "relative_strength_btc": null,
+      "relative_strength_btc": false,
       "reasons": [
         "below_4h_sma233",
         "volume_not_confirmed",
-        "btc_pair_unavailable",
+        "weak_against_btc",
+        "market_entry_rr_below_2_5",
         "15m_below_sma233"
       ],
       "sources": {
@@ -241,181 +280,7 @@
         "1h": "OKX Spot",
         "15m": "OKX Spot"
       },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "SUI",
-      "status": "watch_only",
-      "score": 30,
-      "reference_price_usdt": 0.5525,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 0.5428,
-      "resistance_4h": 0.6014,
-      "distance_above_support_percent": 1.787,
-      "distance_below_resistance_percent": 8.851,
-      "market_entry_rr": 5.041,
-      "risk_percent_to_support": 1.756,
-      "reward_percent_to_resistance": 8.851,
-      "relative_volume_1h": 1.113,
-      "above_4h_sma233": false,
-      "relative_strength_btc": null,
-      "reasons": [
-        "below_4h_sma233",
-        "volume_not_confirmed",
-        "btc_pair_unavailable",
-        "15m_below_sma233"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "AAVE",
-      "status": "watch_only",
-      "score": 50,
-      "reference_price_usdt": 96.38,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 90.67,
-      "resistance_4h": 99.66,
-      "distance_above_support_percent": 6.298,
-      "distance_below_resistance_percent": 3.403,
-      "market_entry_rr": 0.574,
-      "risk_percent_to_support": 5.924,
-      "reward_percent_to_resistance": 3.403,
-      "relative_volume_1h": 3.022,
-      "above_4h_sma233": true,
-      "relative_strength_btc": null,
-      "reasons": [
-        "btc_pair_unavailable",
-        "market_entry_rr_below_2_5"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "ZEC",
-      "status": "watch_only",
-      "score": 35,
-      "reference_price_usdt": 813.43,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 766.58,
-      "resistance_4h": 837.0,
-      "distance_above_support_percent": 6.112,
-      "distance_below_resistance_percent": 2.898,
-      "market_entry_rr": 0.503,
-      "risk_percent_to_support": 5.76,
-      "reward_percent_to_resistance": 2.898,
-      "relative_volume_1h": 0.854,
-      "above_4h_sma233": true,
-      "relative_strength_btc": null,
-      "reasons": [
-        "volume_not_confirmed",
-        "btc_pair_unavailable",
-        "market_entry_rr_below_2_5"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    }
-  ],
-  "top_three_watchlist": [
-    {
-      "coin": "ETH",
-      "status": "watch_only",
-      "score": 65,
-      "reference_price_usdt": 1569.35,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 1521.63,
-      "resistance_4h": 1618.0,
-      "distance_above_support_percent": 3.136,
-      "distance_below_resistance_percent": 3.1,
-      "market_entry_rr": 1.019,
-      "risk_percent_to_support": 3.041,
-      "reward_percent_to_resistance": 3.1,
-      "relative_volume_1h": 0.823,
-      "above_4h_sma233": true,
-      "relative_strength_btc": true,
-      "reasons": [
-        "volume_not_confirmed",
-        "market_entry_rr_below_2_5"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "AAVE",
-      "status": "watch_only",
-      "score": 50,
-      "reference_price_usdt": 96.38,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 90.67,
-      "resistance_4h": 99.66,
-      "distance_above_support_percent": 6.298,
-      "distance_below_resistance_percent": 3.403,
-      "market_entry_rr": 0.574,
-      "risk_percent_to_support": 5.924,
-      "reward_percent_to_resistance": 3.403,
-      "relative_volume_1h": 3.022,
-      "above_4h_sma233": true,
-      "relative_strength_btc": null,
-      "reasons": [
-        "btc_pair_unavailable",
-        "market_entry_rr_below_2_5"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
-      "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
-    },
-    {
-      "coin": "ZEC",
-      "status": "watch_only",
-      "score": 35,
-      "reference_price_usdt": 813.43,
-      "reference_price_kind": "last_closed_1h_candle_not_live",
-      "support_4h": 766.58,
-      "resistance_4h": 837.0,
-      "distance_above_support_percent": 6.112,
-      "distance_below_resistance_percent": 2.898,
-      "market_entry_rr": 0.503,
-      "risk_percent_to_support": 5.76,
-      "reward_percent_to_resistance": 2.898,
-      "relative_volume_1h": 0.854,
-      "above_4h_sma233": true,
-      "relative_strength_btc": null,
-      "reasons": [
-        "volume_not_confirmed",
-        "btc_pair_unavailable",
-        "market_entry_rr_below_2_5"
-      ],
-      "sources": {
-        "4h": "OKX Spot",
-        "1h": "OKX Spot",
-        "15m": "OKX Spot"
-      },
-      "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+      "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
       "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
     }
   ],
@@ -423,16 +288,16 @@
     "coin": "ZEC",
     "status": "watch_only",
     "score": 35,
-    "reference_price_usdt": 813.43,
+    "reference_price_usdt": 816.17,
     "reference_price_kind": "last_closed_1h_candle_not_live",
     "support_4h": 766.58,
     "resistance_4h": 837.0,
-    "distance_above_support_percent": 6.112,
-    "distance_below_resistance_percent": 2.898,
-    "market_entry_rr": 0.503,
-    "risk_percent_to_support": 5.76,
-    "reward_percent_to_resistance": 2.898,
-    "relative_volume_1h": 0.854,
+    "distance_above_support_percent": 6.469,
+    "distance_below_resistance_percent": 2.552,
+    "market_entry_rr": 0.42,
+    "risk_percent_to_support": 6.076,
+    "reward_percent_to_resistance": 2.552,
+    "relative_volume_1h": 0.331,
     "above_4h_sma233": true,
     "relative_strength_btc": null,
     "reasons": [
@@ -445,13 +310,9 @@
       "1h": "OKX Spot",
       "15m": "OKX Spot"
     },
-    "closed_1h_at_utc": "2026-12-29T01:00:00+00:00",
+    "closed_1h_at_utc": "2026-12-29T02:00:00+00:00",
     "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
   },
   "new_events": [],
-  "disclaimer": "No verified static level, dominance trend, or 4h breakout/reclaim confirmation. Ranking is not a buy signal.",
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
-  }
+  "disclaimer": "No verified static level, dominance trend, or 4h breakout/reclaim confirmation. Ranking is not a buy signal."
 }
