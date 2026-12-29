@@ -1,33 +1,12 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-29T01:55:13.723999+00:00",
+  "generated_at_utc": "2026-12-29T09:36:50.820747+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
-  "new_publishable_events": [
-    {
-      "id": "SUI:4h_support_reclaim:1798488000",
-      "coin": "SUI",
-      "event_type": "4h_support_reclaim",
-      "status": "forming_watch",
-      "level_usdt": 0.5428,
-      "reference_price_usdt": 0.5525,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.787,
-      "volume_ratio_4h": 1.157,
-      "volume_ratio_1h": 1.113,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-29T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    }
-  ],
+  "new_publishable_events": [],
   "pending_unconfirmed": [
     {
-      "id": "LINK:approaching_support:1798488000",
-      "coin": "LINK",
+      "id": "XRP:approaching_support:1798516800",
+      "coin": "XRP",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     }
@@ -35,7 +14,7 @@
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 1,
+    "new_publishable_events": 0,
     "pending_unconfirmed": 1
   },
   "limitations": [

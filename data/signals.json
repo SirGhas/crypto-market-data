@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-29T02:23:12.239538+00:00",
-  "source_generated_at_utc": "2026-12-29T02:22:43.352576+00:00",
+  "generated_at_utc": "2026-12-29T09:35:51.992874+00:00",
+  "source_generated_at_utc": "2026-12-29T09:35:23.284240+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 54.353099,
-      "USDT.D": 9.382573
+      "BTC.D": 55.247849,
+      "USDT.D": 9.535654
     },
-    "historical_samples": 471,
+    "historical_samples": 472,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -15,9 +15,12 @@
   "evaluations": [
     {
       "coin": "ETH",
-      "status": "blocked",
+      "status": "rejected",
       "reasons": [
-        "missing_or_stale_BTC_cross_4h"
+        "btc_4h_below_sma233",
+        "no_closed_1h_breakout",
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -26,7 +29,6 @@
       "reasons": [
         "btc_4h_below_sma233",
         "4h_below_sma233",
-        "relative_strength_below_sma233",
         "no_closed_1h_breakout",
         "15m_not_confirmed",
         "insufficient_real_usd_volume"
@@ -34,10 +36,12 @@
     },
     {
       "coin": "SOL",
-      "status": "blocked",
+      "status": "rejected",
       "reasons": [
-        "missing_or_stale_USD_4h",
-        "missing_or_stale_USD_1h"
+        "btc_4h_below_sma233",
+        "4h_below_sma233",
+        "no_closed_1h_breakout",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -65,9 +69,14 @@
     },
     {
       "coin": "XRP",
-      "status": "blocked",
+      "status": "rejected",
       "reasons": [
-        "missing_or_stale_USD_4h"
+        "btc_4h_below_sma233",
+        "4h_below_sma233",
+        "relative_strength_below_sma233",
+        "no_closed_1h_breakout",
+        "15m_not_confirmed",
+        "insufficient_real_usd_volume"
       ]
     },
     {
@@ -96,16 +105,22 @@
     },
     {
       "coin": "AAVE",
-      "status": "blocked",
+      "status": "rejected",
       "reasons": [
-        "missing_or_stale_USD_4h"
+        "btc_4h_below_sma233",
+        "no_closed_1h_breakout",
+        "insufficient_real_usd_volume"
       ]
     }
   ],
   "summary": {
     "evaluated": 9,
     "new_events": 0,
-    "blocked": 4,
-    "rejected": 5
+    "blocked": 0,
+    "rejected": 9
+  },
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
   }
 }
