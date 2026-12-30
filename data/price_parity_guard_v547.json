@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.7",
-  "generated_at_utc": "2026-12-30T06:27:21.072938+00:00",
+  "generated_at_utc": "2026-12-30T15:11:57.857027+00:00",
   "mode": "fail_closed_research_only_no_trades",
   "max_deviation_percent": 1.5,
   "pairs": {
@@ -13,37 +13,37 @@
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798588800",
-          "observed_gate_btc": 0.0095,
-          "implied_okx_btc": 0.00949103359,
-          "max_deviation_percent": 0.4084
+          "latest_candle_id": "1798617600",
+          "observed_gate_btc": 0.009484,
+          "implied_okx_btc": 0.009482540759,
+          "max_deviation_percent": 0.2171
         },
         "1h": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798606800",
-          "observed_gate_btc": 0.00948,
-          "implied_okx_btc": 0.009451932934,
-          "max_deviation_percent": 0.2969
+          "latest_candle_id": "1798639200",
+          "observed_gate_btc": 0.009412,
+          "implied_okx_btc": 0.009386890886,
+          "max_deviation_percent": 0.2675
         },
         "15m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798610400",
-          "observed_gate_btc": 0.00946,
-          "implied_okx_btc": 0.009441272305,
-          "max_deviation_percent": 0.1984
+          "latest_candle_id": "1798641900",
+          "observed_gate_btc": 0.009412,
+          "implied_okx_btc": 0.009386890886,
+          "max_deviation_percent": 0.2817
         },
         "5m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798611600",
-          "observed_gate_btc": 0.00946,
-          "implied_okx_btc": 0.009434004814,
-          "max_deviation_percent": 0.2755
+          "latest_candle_id": "1798643100",
+          "observed_gate_btc": 0.009412,
+          "implied_okx_btc": 0.009397219439,
+          "max_deviation_percent": 0.2675
         }
       },
       "reasons": []
@@ -57,37 +57,37 @@
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798588800",
-          "observed_gate_btc": 1.558e-05,
-          "implied_okx_btc": 1.5619716e-05,
-          "max_deviation_percent": 0.3981
+          "latest_candle_id": "1798617600",
+          "observed_gate_btc": 1.548e-05,
+          "implied_okx_btc": 1.5541242e-05,
+          "max_deviation_percent": 0.3941
         },
         "1h": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798606800",
-          "observed_gate_btc": 1.552e-05,
-          "implied_okx_btc": 1.554401e-05,
-          "max_deviation_percent": 0.2543
+          "latest_candle_id": "1798639200",
+          "observed_gate_btc": 1.536e-05,
+          "implied_okx_btc": 1.5383206e-05,
+          "max_deviation_percent": 0.2484
         },
         "15m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798610400",
-          "observed_gate_btc": 1.552e-05,
-          "implied_okx_btc": 1.5532191e-05,
-          "max_deviation_percent": 0.1545
+          "latest_candle_id": "1798641900",
+          "observed_gate_btc": 1.536e-05,
+          "implied_okx_btc": 1.5383206e-05,
+          "max_deviation_percent": 0.1509
         },
         "5m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798611600",
-          "observed_gate_btc": 1.554e-05,
-          "implied_okx_btc": 1.5535756e-05,
-          "max_deviation_percent": 0.0878
+          "latest_candle_id": "1798643100",
+          "observed_gate_btc": 1.537e-05,
+          "implied_okx_btc": 1.5368827e-05,
+          "max_deviation_percent": 0.0858
         }
       },
       "reasons": []

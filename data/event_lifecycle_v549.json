@@ -1,62 +1,48 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-30T06:27:21.150150+00:00",
+  "generated_at_utc": "2026-12-30T15:11:57.919847+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "AAVE:4h_closed_breakdown:1798588800",
-      "coin": "AAVE",
-      "event_type": "4h_closed_breakdown",
+      "id": "ZEC:4h_resistance_rejection:1798617600",
+      "coin": "ZEC",
+      "event_type": "4h_resistance_rejection",
       "status": "technical_event_needs_context",
-      "level_usdt": 90.33,
-      "reference_price_usdt": 91.63,
+      "level_usdt": 960.94,
+      "reference_price_usdt": 958.62,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.439,
-      "volume_ratio_4h": 2.57,
-      "volume_ratio_1h": 2.822,
+      "distance_from_level_percent": -0.241,
+      "volume_ratio_4h": 1.464,
+      "volume_ratio_1h": 2.295,
       "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
+      "trend_4h_above_sma233": true,
+      "lower_tf_confirmed": true,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-30T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "AAVE:approaching_support:1798588800",
-      "coin": "AAVE",
-      "event_type": "approaching_support",
-      "status": "forming_watch",
-      "level_usdt": 90.33,
-      "reference_price_usdt": 91.63,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.439,
-      "volume_ratio_4h": 2.57,
-      "volume_ratio_1h": 2.822,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-30T04:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-30T12:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "AVAX:4h_support_reclaim:1798588800",
-      "coin": "AVAX",
-      "event_type": "4h_support_reclaim",
+      "id": "SOL:approaching_resistance:1798617600",
+      "coin": "SOL",
+      "event_type": "approaching_resistance",
+      "reason": "positive_publication_gate_not_passed"
+    },
+    {
+      "id": "ZEC:approaching_resistance:1798617600",
+      "coin": "ZEC",
+      "event_type": "approaching_resistance",
       "reason": "positive_publication_gate_not_passed"
     }
   ],
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 2,
-    "pending_unconfirmed": 1
+    "new_publishable_events": 1,
+    "pending_unconfirmed": 2
   },
   "limitations": [
     "No external notification transport configured",
