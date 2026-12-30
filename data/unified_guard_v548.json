@@ -1,97 +1,101 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2026-12-30T15:11:57.896984+00:00",
+  "generated_at_utc": "2026-12-30T21:24:53.671470+00:00",
   "coins": {
     "ETH": {
-      "score": 80,
-      "color_band": "green_80_100",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 0.179
-    },
-    "BNB": {
-      "score": 81,
-      "color_band": "green_80_100",
-      "original_tier": "tier_1_priority_watch",
-      "positive_publication_gate": "PASS",
-      "reason_codes": [],
-      "risk_reward": 3.16
-    },
-    "SOL": {
-      "score": 70,
-      "color_band": "blue_70_79",
-      "original_tier": "below_threshold_watch_only",
-      "positive_publication_gate": "BLOCK",
-      "reason_codes": [
-        "not_a_qualified_candidate"
-      ],
-      "risk_reward": 0.058
-    },
-    "LTC": {
-      "score": 60,
+      "score": 65,
       "color_band": "yellow_60_69",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 2.346
+      "risk_reward": 0.918
     },
-    "LINK": {
-      "score": 52,
+    "BNB": {
+      "score": 35,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 1.741
+      "risk_reward": 0.24
+    },
+    "SOL": {
+      "score": 55,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 9.456
+    },
+    "LTC": {
+      "score": 50,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 7.892
+    },
+    "LINK": {
+      "score": 56,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 7.852
     },
     "XRP": {
-      "score": 50,
+      "score": 56,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "xrp_btc_liquidity_unconfirmed"
       ],
-      "risk_reward": 1.029
+      "risk_reward": 3.55
     },
     "AVAX": {
-      "score": 47,
+      "score": 56,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.309
+      "risk_reward": 3.459
     },
     "SUI": {
-      "score": 67,
-      "color_band": "yellow_60_69",
-      "original_tier": "tier_2_conditional_watch",
-      "positive_publication_gate": "PASS",
-      "reason_codes": [],
-      "risk_reward": 3.148
-    },
-    "AAVE": {
-      "score": 68,
-      "color_band": "yellow_60_69",
+      "score": 30,
+      "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 0.479
+      "risk_reward": null
+    },
+    "AAVE": {
+      "score": 57,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 2.623
     },
     "ZEC": {
-      "score": 60,
-      "color_band": "yellow_60_69",
+      "score": 38,
+      "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
@@ -101,45 +105,43 @@
     }
   },
   "bands": {
-    "green_80_100": [
-      "ETH",
-      "BNB"
-    ],
-    "blue_70_79": [
-      "SOL"
-    ],
+    "green_80_100": [],
+    "blue_70_79": [],
     "yellow_60_69": [
+      "ETH"
+    ],
+    "gray_below_60": [
+      "BNB",
+      "SOL",
       "LTC",
+      "LINK",
+      "XRP",
+      "AVAX",
       "SUI",
       "AAVE",
       "ZEC"
-    ],
-    "gray_below_60": [
-      "LINK",
-      "XRP",
-      "AVAX"
     ],
     "blocked_gray": []
   },
   "eligible_positive_events": [
     {
-      "id": "ZEC:4h_resistance_rejection:1798617600",
-      "coin": "ZEC",
-      "event_type": "4h_resistance_rejection",
+      "id": "SUI:4h_closed_breakdown:1798646400",
+      "coin": "SUI",
+      "event_type": "4h_closed_breakdown",
       "status": "technical_event_needs_context",
-      "level_usdt": 960.94,
-      "reference_price_usdt": 958.62,
+      "level_usdt": 0.542,
+      "reference_price_usdt": 0.5337,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.241,
-      "volume_ratio_4h": 1.464,
-      "volume_ratio_1h": 2.295,
+      "distance_from_level_percent": -1.531,
+      "volume_ratio_4h": 1.789,
+      "volume_ratio_1h": 0.851,
       "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": true,
-      "lower_tf_confirmed": true,
+      "trend_4h_above_sma233": false,
+      "lower_tf_confirmed": false,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-30T12:00:00+00:00",
+      "closed_4h_at_utc": "2026-12-30T20:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
@@ -149,9 +151,9 @@
     "Scores are not probabilities or buy authorizations"
   ],
   "summary": {
-    "green": 2,
-    "blue": 1,
-    "yellow": 4,
+    "green": 0,
+    "blue": 0,
+    "yellow": 1,
     "publishable_new_events": 1
   }
 }
