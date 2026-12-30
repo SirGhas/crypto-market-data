@@ -7774,6 +7774,52 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "AAVE:4h_closed_breakdown:1798588800": {
+      "event": {
+        "id": "AAVE:4h_closed_breakdown:1798588800",
+        "coin": "AAVE",
+        "event_type": "4h_closed_breakdown",
+        "status": "technical_event_needs_context",
+        "level_usdt": 90.33,
+        "reference_price_usdt": 91.63,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 1.439,
+        "volume_ratio_4h": 2.57,
+        "volume_ratio_1h": 2.822,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-30T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "AAVE:approaching_support:1798588800": {
+      "event": {
+        "id": "AAVE:approaching_support:1798588800",
+        "coin": "AAVE",
+        "event_type": "approaching_support",
+        "status": "forming_watch",
+        "level_usdt": 90.33,
+        "reference_price_usdt": 91.63,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 1.439,
+        "volume_ratio_4h": 2.57,
+        "volume_ratio_1h": 2.822,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2026-12-30T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
