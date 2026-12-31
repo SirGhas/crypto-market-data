@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.7",
-  "generated_at_utc": "2026-12-30T21:24:53.621919+00:00",
+  "generated_at_utc": "2026-12-31T02:43:01.235756+00:00",
   "mode": "fail_closed_research_only_no_trades",
   "max_deviation_percent": 1.5,
   "pairs": {
@@ -13,37 +13,37 @@
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798646400",
-          "observed_gate_btc": 0.00943,
-          "implied_okx_btc": 0.00941038681,
+          "latest_candle_id": "1798660800",
+          "observed_gate_btc": 0.00929,
+          "implied_okx_btc": 0.009275789583,
           "max_deviation_percent": 0.2639
         },
         "1h": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798660800",
-          "observed_gate_btc": 0.009448,
-          "implied_okx_btc": 0.009431636944,
-          "max_deviation_percent": 0.2084
+          "latest_candle_id": "1798678800",
+          "observed_gate_btc": 0.009258,
+          "implied_okx_btc": 0.009254485572,
+          "max_deviation_percent": 0.1833
         },
         "15m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798664400",
-          "observed_gate_btc": 0.009448,
-          "implied_okx_btc": 0.009414025571,
-          "max_deviation_percent": 0.3609
+          "latest_candle_id": "1798683300",
+          "observed_gate_btc": 0.009263,
+          "implied_okx_btc": 0.009253494344,
+          "max_deviation_percent": 0.1027
         },
         "5m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798665300",
-          "observed_gate_btc": 0.009416,
-          "implied_okx_btc": 0.009412223893,
-          "max_deviation_percent": 0.3609
+          "latest_candle_id": "1798684500",
+          "observed_gate_btc": 0.009272,
+          "implied_okx_btc": 0.009277588951,
+          "max_deviation_percent": 0.1027
         }
       },
       "reasons": []
@@ -57,37 +57,37 @@
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798646400",
-          "observed_gate_btc": 1.538e-05,
-          "implied_okx_btc": 1.5388937e-05,
-          "max_deviation_percent": 0.3941
+          "latest_candle_id": "1798660800",
+          "observed_gate_btc": 1.514e-05,
+          "implied_okx_btc": 1.5144636e-05,
+          "max_deviation_percent": 0.1688
         },
         "1h": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798660800",
-          "observed_gate_btc": 1.534e-05,
-          "implied_okx_btc": 1.5340003e-05,
-          "max_deviation_percent": 0.1801
+          "latest_candle_id": "1798678800",
+          "observed_gate_btc": 1.505e-05,
+          "implied_okx_btc": 1.5077422e-05,
+          "max_deviation_percent": 0.2259
         },
         "15m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798664400",
-          "observed_gate_btc": 1.534e-05,
-          "implied_okx_btc": 1.5324342e-05,
-          "max_deviation_percent": 0.3135
+          "latest_candle_id": "1798683300",
+          "observed_gate_btc": 1.505e-05,
+          "implied_okx_btc": 1.5086942e-05,
+          "max_deviation_percent": 0.2449
         },
         "5m": {
           "status": "PASS",
           "errors": [],
           "matched_closed_candles": 3,
-          "latest_candle_id": "1798665300",
-          "observed_gate_btc": 1.534e-05,
-          "implied_okx_btc": 1.5327364e-05,
-          "max_deviation_percent": 0.1022
+          "latest_candle_id": "1798684500",
+          "observed_gate_btc": 1.507e-05,
+          "implied_okx_btc": 1.5098528e-05,
+          "max_deviation_percent": 0.1889
         }
       },
       "reasons": []
