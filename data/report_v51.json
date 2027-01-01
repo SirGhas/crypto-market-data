@@ -1,7 +1,7 @@
 {
   "schema_version": 51,
-  "generated_at_utc": "2027-01-01T08:12:34.635289+00:00",
-  "source_generated_at_utc": "2027-01-01T08:11:53.390624+00:00",
+  "generated_at_utc": "2027-01-01T08:20:15.200176+00:00",
+  "source_generated_at_utc": "2027-01-01T08:19:17.614961+00:00",
   "status": "partial",
   "mode": "research_only_no_trade_or_push",
   "evaluations": [
@@ -97,7 +97,7 @@
     {
       "coin": "SOL",
       "status": "watch_only",
-      "score": 20,
+      "score": 10,
       "reference_price_usdt": 60.18,
       "reference_price_kind": "last_closed_1h_candle_not_live",
       "support_4h": 58.47,
@@ -114,7 +114,8 @@
         "below_4h_sma233",
         "volume_not_confirmed",
         "weak_against_btc",
-        "market_entry_rr_below_2_5"
+        "market_entry_rr_below_2_5",
+        "15m_below_sma233"
       ],
       "sources": {
         "4h": "OKX Spot",
@@ -452,5 +453,9 @@
     "notes": "20 prior 4h candle range is provisional, not verified multi-touch static levels; RR excludes fees/slippage"
   },
   "new_events": [],
-  "disclaimer": "No verified static level, dominance trend, or 4h breakout/reclaim confirmation. Ranking is not a buy signal."
+  "disclaimer": "No verified static level, dominance trend, or 4h breakout/reclaim confirmation. Ranking is not a buy signal.",
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
+  }
 }
