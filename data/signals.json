@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2027-01-01T17:24:55.274322+00:00",
-  "source_generated_at_utc": "2027-01-01T17:24:20.470224+00:00",
+  "generated_at_utc": "2027-01-01T22:43:11.366353+00:00",
+  "source_generated_at_utc": "2027-01-01T22:42:33.610542+00:00",
   "mode": "screening_only_no_trades_no_notifications",
   "dominance": {
     "latest_percent": {
-      "BTC.D": 54.156517,
-      "USDT.D": 9.237116
+      "BTC.D": 53.7845,
+      "USDT.D": 9.474852
     },
-    "historical_samples": 489,
+    "historical_samples": 490,
     "trend_ready": true,
     "kind": "coingecko_market_cap_snapshots_not_ohlcv"
   },
@@ -19,7 +19,8 @@
       "reasons": [
         "btc_4h_below_sma233",
         "no_closed_1h_breakout",
-        "insufficient_real_usd_volume"
+        "15m_not_confirmed",
+        "invalid_or_wide_stop"
       ]
     },
     {
@@ -30,7 +31,8 @@
         "4h_below_sma233",
         "relative_strength_below_sma233",
         "no_closed_1h_breakout",
-        "insufficient_real_usd_volume"
+        "15m_not_confirmed",
+        "invalid_or_wide_stop"
       ]
     },
     {
@@ -39,7 +41,8 @@
       "reasons": [
         "btc_4h_below_sma233",
         "4h_below_sma233",
-        "no_closed_1h_breakout"
+        "no_closed_1h_breakout",
+        "15m_not_confirmed"
       ]
     },
     {
@@ -47,7 +50,8 @@
       "status": "rejected",
       "reasons": [
         "btc_4h_below_sma233",
-        "4h_below_sma233"
+        "no_closed_1h_breakout",
+        "15m_not_confirmed"
       ]
     },
     {
@@ -57,7 +61,9 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "relative_strength_below_sma233",
-        "no_closed_1h_breakout"
+        "no_closed_1h_breakout",
+        "15m_not_confirmed",
+        "invalid_or_wide_stop"
       ]
     },
     {
@@ -67,7 +73,8 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "relative_strength_below_sma233",
-        "no_closed_1h_breakout"
+        "no_closed_1h_breakout",
+        "15m_not_confirmed"
       ]
     },
     {
@@ -78,7 +85,7 @@
         "4h_below_sma233",
         "relative_strength_below_sma233",
         "no_closed_1h_breakout",
-        "insufficient_real_usd_volume"
+        "15m_not_confirmed"
       ]
     },
     {
@@ -88,14 +95,18 @@
         "btc_4h_below_sma233",
         "4h_below_sma233",
         "relative_strength_below_sma233",
-        "no_closed_1h_breakout"
+        "no_closed_1h_breakout",
+        "15m_not_confirmed"
       ]
     },
     {
       "coin": "AAVE",
       "status": "rejected",
       "reasons": [
-        "btc_4h_below_sma233"
+        "btc_4h_below_sma233",
+        "no_closed_1h_breakout",
+        "15m_not_confirmed",
+        "invalid_or_wide_stop"
       ]
     }
   ],
@@ -104,9 +115,5 @@
     "new_events": 0,
     "blocked": 0,
     "rejected": 9
-  },
-  "liquidity_guard_v546": {
-    "pair": "XRPBTC",
-    "status": "BLOCK"
   }
 }
