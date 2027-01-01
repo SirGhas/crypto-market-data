@@ -1,58 +1,38 @@
 {
   "schema_version": "5.4.9",
-  "generated_at_utc": "2026-12-31T18:46:44.872211+00:00",
+  "generated_at_utc": "2027-01-01T00:36:12.111058+00:00",
   "mode": "event_only_research_queue_no_push_no_orders",
   "new_publishable_events": [
     {
-      "id": "SOL:4h_resistance_rejection:1798718400",
-      "coin": "SOL",
-      "event_type": "4h_resistance_rejection",
-      "status": "technical_event_needs_context",
-      "level_usdt": 62.15,
-      "reference_price_usdt": 59.39,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -4.441,
-      "volume_ratio_4h": 5.446,
-      "volume_ratio_1h": 0.593,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": false,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-31T16:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "LINK:approaching_support:1798718400",
+      "id": "LINK:approaching_support:1798747200",
       "coin": "LINK",
       "event_type": "approaching_support",
       "status": "forming_watch",
       "level_usdt": 7.303,
-      "reference_price_usdt": 7.362,
+      "reference_price_usdt": 7.41,
       "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.808,
-      "volume_ratio_4h": 1.471,
-      "volume_ratio_1h": 1.956,
+      "distance_from_level_percent": 1.465,
+      "volume_ratio_4h": 1.33,
+      "volume_ratio_1h": 1.184,
       "volume_confirmed_4h": true,
       "trend_4h_above_sma233": false,
       "lower_tf_confirmed": false,
       "relative_strength_vs_btc": null,
       "source_4h": "OKX Spot",
       "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2026-12-31T16:00:00+00:00",
+      "closed_4h_at_utc": "2027-01-01T00:00:00+00:00",
       "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
     }
   ],
   "pending_unconfirmed": [
     {
-      "id": "XRP:approaching_support:1798718400",
+      "id": "XRP:approaching_support:1798747200",
       "coin": "XRP",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
     },
     {
-      "id": "AVAX:approaching_support:1798718400",
+      "id": "AVAX:approaching_support:1798747200",
       "coin": "AVAX",
       "event_type": "approaching_support",
       "reason": "positive_publication_gate_not_passed"
@@ -61,7 +41,7 @@
   "summary": {
     "scanned_coins": 11,
     "blocked_scans": 0,
-    "new_publishable_events": 2,
+    "new_publishable_events": 1,
     "pending_unconfirmed": 2
   },
   "limitations": [

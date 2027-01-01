@@ -1,7 +1,7 @@
 {
   "schema_version": 52,
-  "generated_at_utc": "2027-01-01T00:29:04.431807+00:00",
-  "source_generated_at_utc": "2027-01-01T00:28:05.807273+00:00",
+  "generated_at_utc": "2027-01-01T00:36:11.934221+00:00",
+  "source_generated_at_utc": "2027-01-01T00:35:15.886723+00:00",
   "mode": "event_screening_only_no_push_no_orders",
   "observations": [
     {
@@ -104,78 +104,21 @@
       "observations": 0
     }
   ],
-  "new_events": [
-    {
-      "id": "LINK:approaching_support:1798747200",
-      "coin": "LINK",
-      "event_type": "approaching_support",
-      "status": "forming_watch",
-      "level_usdt": 7.303,
-      "reference_price_usdt": 7.41,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.465,
-      "volume_ratio_4h": 1.33,
-      "volume_ratio_1h": 1.184,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-01T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "XRP:approaching_support:1798747200",
-      "coin": "XRP",
-      "event_type": "approaching_support",
-      "status": "forming_watch",
-      "level_usdt": 0.7323,
-      "reference_price_usdt": 0.7399,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.038,
-      "volume_ratio_4h": 0.898,
-      "volume_ratio_1h": 1.158,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": false,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-01T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "AVAX:approaching_support:1798747200",
-      "coin": "AVAX",
-      "event_type": "approaching_support",
-      "status": "forming_watch",
-      "level_usdt": 5.451,
-      "reference_price_usdt": 5.514,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 1.156,
-      "volume_ratio_4h": 0.386,
-      "volume_ratio_1h": 0.203,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-01T00:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    }
-  ],
+  "new_events": [],
   "summary": {
     "scanned": 11,
     "blocked": 0,
-    "new_events": 3,
-    "forming": 3
+    "new_events": 0,
+    "forming": 0
   },
   "limitations": [
     "Levels are prior 20 4h high/low, not multi-touch validated",
     "Not a TradingView or Binance feed",
     "No automatic notification is connected",
     "Missing BTC crosses must not be treated as strength confirmation"
-  ]
+  ],
+  "liquidity_guard_v546": {
+    "pair": "XRPBTC",
+    "status": "BLOCK"
+  }
 }
