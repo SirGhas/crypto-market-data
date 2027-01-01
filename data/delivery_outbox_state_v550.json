@@ -8004,6 +8004,52 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "SOL:approaching_support:1798819200": {
+      "event": {
+        "id": "SOL:approaching_support:1798819200",
+        "coin": "SOL",
+        "event_type": "approaching_support",
+        "status": "forming_watch",
+        "level_usdt": 58.47,
+        "reference_price_usdt": 58.92,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.77,
+        "volume_ratio_4h": 0.372,
+        "volume_ratio_1h": 1.558,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-01T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "LTC:approaching_support:1798819200": {
+      "event": {
+        "id": "LTC:approaching_support:1798819200",
+        "coin": "LTC",
+        "event_type": "approaching_support",
+        "status": "forming_watch",
+        "level_usdt": 39.06,
+        "reference_price_usdt": 39.28,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.563,
+        "volume_ratio_4h": 0.981,
+        "volume_ratio_1h": 3.555,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": true,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": false,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-01T20:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
