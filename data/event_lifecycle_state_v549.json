@@ -349,6 +349,11 @@
     "LINK:approaching_support:1798718400",
     "LINK:approaching_support:1798747200",
     "SOL:approaching_support:1798819200",
-    "LTC:approaching_support:1798819200"
+    "LTC:approaching_support:1798819200",
+    "ETH:approaching_support:1798848000",
+    "SOL:4h_closed_breakdown:1798848000",
+    "LTC:4h_closed_breakdown:1798848000",
+    "AVAX:4h_closed_breakdown:1798848000",
+    "SUI:4h_closed_breakdown:1798848000"
   ]
 }

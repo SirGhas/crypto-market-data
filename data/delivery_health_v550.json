@@ -1,6 +1,6 @@
 {
   "schema_version": "5.5.0",
-  "generated_at_utc": "2027-01-01T23:38:31.171075+00:00",
+  "generated_at_utc": "2027-01-02T06:14:54.943544+00:00",
   "mode": "research_only_no_transport_no_orders",
   "freshness": {
     "summary": {
@@ -35,8 +35,8 @@
     ]
   },
   "outbox": {
-    "pending_delivery": 350,
-    "new_events_in_lifecycle": 2,
+    "pending_delivery": 355,
+    "new_events_in_lifecycle": 5,
     "delivered_in_this_run": 0
   },
   "limitations": [

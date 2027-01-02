@@ -8050,6 +8050,121 @@
         "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
       },
       "status": "PENDING_DELIVERY"
+    },
+    "ETH:approaching_support:1798848000": {
+      "event": {
+        "id": "ETH:approaching_support:1798848000",
+        "coin": "ETH",
+        "event_type": "approaching_support",
+        "status": "forming_watch",
+        "level_usdt": 1524.08,
+        "reference_price_usdt": 1526.61,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": 0.166,
+        "volume_ratio_4h": 1.157,
+        "volume_ratio_1h": 2.073,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": true,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": true,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "SOL:4h_closed_breakdown:1798848000": {
+      "event": {
+        "id": "SOL:4h_closed_breakdown:1798848000",
+        "coin": "SOL",
+        "event_type": "4h_closed_breakdown",
+        "status": "forming_watch",
+        "level_usdt": 58.35,
+        "reference_price_usdt": 57.43,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -1.577,
+        "volume_ratio_4h": 1.053,
+        "volume_ratio_1h": 1.102,
+        "volume_confirmed_4h": false,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": false,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "LTC:4h_closed_breakdown:1798848000": {
+      "event": {
+        "id": "LTC:4h_closed_breakdown:1798848000",
+        "coin": "LTC",
+        "event_type": "4h_closed_breakdown",
+        "status": "technical_event_needs_context",
+        "level_usdt": 38.76,
+        "reference_price_usdt": 38.26,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -1.29,
+        "volume_ratio_4h": 2.064,
+        "volume_ratio_1h": 2.16,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": false,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "AVAX:4h_closed_breakdown:1798848000": {
+      "event": {
+        "id": "AVAX:4h_closed_breakdown:1798848000",
+        "coin": "AVAX",
+        "event_type": "4h_closed_breakdown",
+        "status": "technical_event_needs_context",
+        "level_usdt": 5.354,
+        "reference_price_usdt": 5.321,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -0.616,
+        "volume_ratio_4h": 1.419,
+        "volume_ratio_1h": 1.409,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
+    },
+    "SUI:4h_closed_breakdown:1798848000": {
+      "event": {
+        "id": "SUI:4h_closed_breakdown:1798848000",
+        "coin": "SUI",
+        "event_type": "4h_closed_breakdown",
+        "status": "technical_event_needs_context",
+        "level_usdt": 0.5314,
+        "reference_price_usdt": 0.5218,
+        "reference_price_kind": "last_closed_1h_not_live",
+        "distance_from_level_percent": -1.807,
+        "volume_ratio_4h": 1.396,
+        "volume_ratio_1h": 1.586,
+        "volume_confirmed_4h": true,
+        "trend_4h_above_sma233": false,
+        "lower_tf_confirmed": false,
+        "relative_strength_vs_btc": null,
+        "source_4h": "OKX Spot",
+        "source_1h": "OKX Spot",
+        "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
+        "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
+      },
+      "status": "PENDING_DELIVERY"
     }
   },
   "delivered_ids": []
