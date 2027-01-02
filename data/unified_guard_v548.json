@@ -1,28 +1,30 @@
 {
   "schema_version": "5.4.8",
   "mode": "research_only_no_orders_no_push",
-  "generated_at_utc": "2027-01-02T06:14:54.857233+00:00",
+  "generated_at_utc": "2027-01-02T13:47:36.104879+00:00",
   "coins": {
     "ETH": {
-      "score": 81,
-      "color_band": "green_80_100",
-      "original_tier": "tier_1_priority_watch",
-      "positive_publication_gate": "PASS",
-      "reason_codes": [],
-      "risk_reward": 21.537
-    },
-    "BNB": {
-      "score": 45,
+      "score": 50,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": null
+      "risk_reward": 23.703
+    },
+    "BNB": {
+      "score": 56,
+      "color_band": "gray_below_60",
+      "original_tier": "below_threshold_watch_only",
+      "positive_publication_gate": "BLOCK",
+      "reason_codes": [
+        "not_a_qualified_candidate"
+      ],
+      "risk_reward": 4.825
     },
     "SOL": {
-      "score": 31,
+      "score": 15,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -32,7 +34,7 @@
       "risk_reward": null
     },
     "LTC": {
-      "score": 40,
+      "score": 18,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -42,7 +44,7 @@
       "risk_reward": null
     },
     "LINK": {
-      "score": 31,
+      "score": 25,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -52,7 +54,7 @@
       "risk_reward": null
     },
     "XRP": {
-      "score": 35,
+      "score": 15,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -62,7 +64,7 @@
       "risk_reward": null
     },
     "AVAX": {
-      "score": 40,
+      "score": 26,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -72,7 +74,7 @@
       "risk_reward": null
     },
     "SUI": {
-      "score": 40,
+      "score": 18,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -82,17 +84,17 @@
       "risk_reward": null
     },
     "AAVE": {
-      "score": 48,
+      "score": 45,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
       "reason_codes": [
         "not_a_qualified_candidate"
       ],
-      "risk_reward": 2.103
+      "risk_reward": 3.014
     },
     "ZEC": {
-      "score": 49,
+      "score": 41,
       "color_band": "gray_below_60",
       "original_tier": "below_threshold_watch_only",
       "positive_publication_gate": "BLOCK",
@@ -103,12 +105,11 @@
     }
   },
   "bands": {
-    "green_80_100": [
-      "ETH"
-    ],
+    "green_80_100": [],
     "blue_70_79": [],
     "yellow_60_69": [],
     "gray_below_60": [
+      "ETH",
       "BNB",
       "SOL",
       "LTC",
@@ -121,117 +122,16 @@
     ],
     "blocked_gray": []
   },
-  "eligible_positive_events": [
-    {
-      "id": "ETH:approaching_support:1798848000",
-      "coin": "ETH",
-      "event_type": "approaching_support",
-      "status": "forming_watch",
-      "level_usdt": 1524.08,
-      "reference_price_usdt": 1526.61,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": 0.166,
-      "volume_ratio_4h": 1.157,
-      "volume_ratio_1h": 2.073,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": true,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": true,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "SOL:4h_closed_breakdown:1798848000",
-      "coin": "SOL",
-      "event_type": "4h_closed_breakdown",
-      "status": "forming_watch",
-      "level_usdt": 58.35,
-      "reference_price_usdt": 57.43,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -1.577,
-      "volume_ratio_4h": 1.053,
-      "volume_ratio_1h": 1.102,
-      "volume_confirmed_4h": false,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": false,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "LTC:4h_closed_breakdown:1798848000",
-      "coin": "LTC",
-      "event_type": "4h_closed_breakdown",
-      "status": "technical_event_needs_context",
-      "level_usdt": 38.76,
-      "reference_price_usdt": 38.26,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -1.29,
-      "volume_ratio_4h": 2.064,
-      "volume_ratio_1h": 2.16,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": false,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "AVAX:4h_closed_breakdown:1798848000",
-      "coin": "AVAX",
-      "event_type": "4h_closed_breakdown",
-      "status": "technical_event_needs_context",
-      "level_usdt": 5.354,
-      "reference_price_usdt": 5.321,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -0.616,
-      "volume_ratio_4h": 1.419,
-      "volume_ratio_1h": 1.409,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    },
-    {
-      "id": "SUI:4h_closed_breakdown:1798848000",
-      "coin": "SUI",
-      "event_type": "4h_closed_breakdown",
-      "status": "technical_event_needs_context",
-      "level_usdt": 0.5314,
-      "reference_price_usdt": 0.5218,
-      "reference_price_kind": "last_closed_1h_not_live",
-      "distance_from_level_percent": -1.807,
-      "volume_ratio_4h": 1.396,
-      "volume_ratio_1h": 1.586,
-      "volume_confirmed_4h": true,
-      "trend_4h_above_sma233": false,
-      "lower_tf_confirmed": false,
-      "relative_strength_vs_btc": null,
-      "source_4h": "OKX Spot",
-      "source_1h": "OKX Spot",
-      "closed_4h_at_utc": "2027-01-02T04:00:00+00:00",
-      "reason_not_buy_signal": "Requires BTC structure, dominance trend, validated levels and risk/reward; cross may be missing"
-    }
-  ],
+  "eligible_positive_events": [],
   "limitations": [
     "No verified BTC.D/USDT.D in scoring",
     "No alert delivery configured",
     "Scores are not probabilities or buy authorizations"
   ],
   "summary": {
-    "green": 1,
+    "green": 0,
     "blue": 0,
     "yellow": 0,
-    "publishable_new_events": 5
+    "publishable_new_events": 0
   }
 }
